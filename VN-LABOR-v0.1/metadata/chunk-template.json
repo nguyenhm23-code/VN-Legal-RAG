@@ -1,0 +1,20 @@
+{
+  "chunk_id": "TEMPLATE",
+  "document_id": "",
+  "variant_id": "",
+  "language": "vi",
+  "chapter": null,
+  "section": null,
+  "article": null,
+  "clause": null,
+  "point": null,
+  "parent_node_id": null,
+  "source_locator": {
+    "pdf_page_start_1_based": null,
+    "pdf_page_end_1_based": null,
+    "html_anchor": null
+  },
+  "effective_from": null,
+  "effective_to_exclusive": null,
+  "content": ""
+}

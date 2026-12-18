@@ -1,0 +1,15 @@
+{
+  "name": "VN-LABOR",
+  "version": "0.1",
+  "created_on": "2026-12-18",
+  "scope": "historical research corpus for labour contracts, wages, working hours, rest and termination; not comprehensive current legal database",
+  "languages": [
+    "vi",
+    "en"
+  ],
+  "document_count": 5,
+  "variant_count": 10,
+  "raw_policy": "preserve source bytes",
+  "effectivity_policy": "validate per provision and as_of date; null end is unknown",
+  "translation_policy": "reference translations only; cite Vietnamese original for legal authority"
+}

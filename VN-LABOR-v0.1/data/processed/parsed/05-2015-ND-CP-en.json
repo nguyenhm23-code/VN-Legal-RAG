@@ -1,0 +1,2680 @@
+{
+  "document_id": "05-2015-ND-CP",
+  "variant_id": "05-2015-ND-CP-en",
+  "language": "en",
+  "legal_role": "reference_translation",
+  "source_path": "raw/05-2015-ND-CP/en/decree-05-2015-en.html",
+  "source_url": "https://dulieuphapluat.vn/en/van-ban/lao-dong-van-ban/decree-052015nd-cp-guiding-the-labor-code-1005761.html",
+  "source_sha256": "050d97bc459712a2b9454f8138764e04c8eea9b419fbd28a0f31a3aca2cdd621",
+  "extraction_method": "beautifulsoup_html",
+  "page_count": null,
+  "units": [
+    {
+      "unit_type": "table_row",
+      "content": "GOVERNMENT\n\n------- | SOCIALIST REPUBLIC OF VIETNAM\n\nIndependence - Freedom - Happiness\n\n------------------",
+      "cells": [
+        "GOVERNMENT\n\n-------",
+        "SOCIALIST REPUBLIC OF VIETNAM\n\nIndependence - Freedom - Happiness\n\n------------------"
+      ],
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(1)",
+        "html_table_row_1_based": 1
+      }
+    },
+    {
+      "unit_type": "table_row",
+      "content": "No: 05/2015/ND-CP | Hanoi, January 12, 2015",
+      "cells": [
+        "No: 05/2015/ND-CP",
+        "Hanoi, January 12, 2015"
+      ],
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(1)",
+        "html_table_row_1_based": 2
+      }
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "DECREE",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(2)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "DEFINING AND PROVIDING GUIDANCE ON THE IMPLEMENTATION OF A NUMBER OF CONTENTS OF THE LABOR CODE",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(3)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Pursuant to the Government's Law on Government Organization dated December 25, 2001;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(4)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Pursuant to the Labor Code dated June 18, 2012;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(5)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Pursuant to the opinion of the Standing committee of the National Assembly in Document No. 716 / UBTVQH13-CVDXH dated August 13, 2014, providing guidance on implementation of a number of articles and clauses of the Labor Code;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(6)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "At the request of the Minister of Labor, War Invalids and Social Affairs,",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(7)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "The government promulgates the Decree providing guidance on the implementation of a number of the contents of the Labor Code.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(8)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Chapter I",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(9)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "GENERAL PROVISIONS",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(10)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 1. Scope of regulation",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(11)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "This Decree defines the rights and responsibilities of employers, employees , representative organizations of labor collectives, agencies, organizations and individuals involved in the implementation of some provisions of the Labor Code on employment contracts, collective bargaining, collective bargaining agreements, salaries, labor discipline, material liabilities and labor dispute settlement.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(12)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 2. Regulated entities",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(13)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "The employees; the employer; other agencies, organizations and individuals directly related to labor relation as prescribed in Article 2 of the Labor Code.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(14)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Chapter II",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(15)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "EMPLOYMENT CONTRACT",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(16)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Section 1: CONCLUSION OF EMPLOYMENT CONTRACT",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(17)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 3: Entities concluding employment contracts",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(18)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. The person concluding employment contracts on the employer side (hereinafter referred to as the employer’s authorized signatory) is either:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(19)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) The legal representative specified in the regulations of the enterprise or cooperative;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(20)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) The head of the agency, unit or organization as prescribed in law;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(21)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "c) The family householder",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(22)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "d) The individual directly using the employee",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(23)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "If the persons specified at Points a, b and c, Clause 1 of this Article do not directly conclude contracts, they shall legally authorize in writing others to conclude the contracts using the form issued by the Ministry of Labor, War Invalids and Social Affairs.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(24)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. The person concluding employment contracts on the employee side (hereinafter referred to as the employee’s authorized signatory) is one of the followings:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(25)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) The employee from 18 years of age or older;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(26)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) The underage employee from 15 to under 18 years of age obtaining the written consent from their legal representatives;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(27)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "c) The legal representative of persons under 15 years of age obtaining the written consent from those persons.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(28)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "d) The employee legally authorized to conclude employment contracts by other employees of the same group .",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(29)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. The person authorized to conclude employment contracts as prescribed in Clauses 1 and 2 of this Article shall not be allowed to proceed to authorize others to conclude contracts.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(30)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 4: Contents of employment contract",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(31)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "The main contents of the employment contract in Clause 1 of Article 23 of the Labor Code shall be defined as follows:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(32)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. With regard to name and address of the employer :",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(33)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) Name of businesses, agencies, organizations, cooperatives, households, who hire, use the employers under employment contracts, as shown in the Certificate of Enterprise Registration ,Certificate of cooperative registration or investment certificate or decision on establishment of agencies and organizations; if individuals hire or use the employees, the full names of such individuals as shown in their identity cards or passports are required;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(34)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) Address of businesses, agencies, organizations, cooperatives, households, individuals, who hire and use the employees, as shown in the Certificate of Enterprise registration ,Certificate of cooperative registration or investment certificate or decision on establishment of agencies and organizations in accordance with law;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(35)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "c) Full name, date of birth, ID or passport number, residence address, title of the employer’s authorized signatory at businesses, organizations, cooperatives, households hiring and using the employees under the provisions of Clause 1 of Article 3 hereof.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(36)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. With regard to ID number or other legal documents of employees:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(37)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) The employee’s ID or passport number granted by the competent authorities;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(38)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) Number, issuance date and place of work permits granted by the competent authorities to foreign employees working in Vietnam;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(39)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "c) The written consent to conclusion of the employment contract that the legal representative of the employees from 15 years of age to under 18 years of age keeps;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(40)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "d) Full name, date of birth, gender, place of residence, ID or passport number of the legal representative of the person under 15 years of age",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(41)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "dd) The written consent of under-15-years-old persons to their legal representatives’ conclusion of their employment contracts.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(42)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. With regard to work description and work places:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(43)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) Work description: The details of work that the employee must perform;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(44)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) Workplace of employees: Scope of agreed work and location where the employees work ; if the employees work in many different places, the main workplace shall be provided.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(45)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "4. The term of the employment contract shall include: The number of months and days of employment contract execution , time of the employment contract commencement and termination (for fixed-term employment contracts or casual employment contract or piece work); time of the employment contract commencement (for indefinite term employment contract).",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(46)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "5. With regard to salary rate, form of payment, payment duration, allowances and other additional payment:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(47)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) Salary rate, allowances and other additional payments shall be determined under the provisions of Clause 1 of Article 21 hereof;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(48)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) Form of payment shall be determined in accordance with the provisions of Article 94 of the Labor Code;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(49)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "c) Payment duration shall be determined by both parties in accordance with the provisions of Article 95 of the Labor Code.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(50)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "6. With regard to promotion and wage raise regulations : requirements, schedule, specific time, salary rate that has been raised under the mutual agreement",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(51)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "7. With regard to the working time, rest time :",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(52)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) Working hours per a day and a week; shift; start or end of a working day, week or shift ; working days per week; overtime and overtime-related provisions;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(53)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) Start and end of break time; weekly , annual days-off, holidays, personal leaves, unpaid leaves.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(54)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "8. With regard to personal protective equipment provided for employees : Specific quantity, type, quality and service life of each type of personal protective equipment as prescribed by the employers.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(55)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "9. With regard to social insurance, unemployment insurance and medical insurance :",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(56)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) Percentage of the monthly salary shall be paid for social insurance, unemployment insurance, medical insurance by employers and employees as prescribed in the law on social insurance, unemployment insurance and medical insurance",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(57)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) Methods time of payments for social insurance, unemployment insurance and medical insurance, made by employers and employees.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(58)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "10. With regard to training and refresher courses for employees: The rights and obligations of employers and employees to schedule and budget these courses.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(59)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "11. Other issues relating to both parties’ compliance with contractual terms and conditions.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(60)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 5: Amendment to the term of employment contracts with the appendix",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(61)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "The term of the employment contract shall be amended only once in employment contract Appendix and not be changed in the type of the signed contract, except when the term of employment contracts with elderly employees and those who are part-time unionists are extended as specified in Clause 6 of Article 192 of the Labor Code.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(62)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 6: Employment contract with elderly employees",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(63)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. If the employers have a need and elderly employees are healthy enough in accordance with the conclusions of healthcare establishments established and operated under the provisions of the law, both parties shall agree to extend the term of employment contracts or enter into new employment contracts.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(64)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. If the employers have no need or the elderly employees are not healthy enough, both parties shall terminate the employment contracts.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(65)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 7. Notice of probation results",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(66)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. Within 03 days before the end of the probation period for the employee whose probation period is stipulated in Clauses 1 and 2 of Article 27 of the Labor Code, the employer must notify the employee of the probation results; if the results meet the requirements, the employer shall immediately conclude the employment contract with the employee at the end of the probation period.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(67)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. At the end of the probation period of employees whose probation period is specified in Clause 3 of Article 27 of the Labor Code, the employer must notify the employee of the probation results; if the results meet the requirements, the employer must immediately conclude a employment contract with the employee.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(68)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Section 2: IMPLEMENTATION OF EMPLOYMENT CONTRACTS",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(69)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 8. Temporary job transfer",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(70)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Temporary transfer of employees to perform jobs which are not stated in employment contracts in Clause 1, article 31 of the Labor Code shall be prescribed as follows :",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(71)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. The employer shall be entitled to temporarily transfer the employee to perform jobs other than those in the employment contract in the following cases:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(72)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) Natural disasters, conflagration, epidemics;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(73)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) Application of preventive and remedial measures against occupational accidents and diseases;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(74)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "c) Electricity and water supply failure;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(75)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "d) Operating demands.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(76)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. The employer shall specify in the corporate rules that the employer may temporarily transfer the employee to jobs other than those in the employment contract due to production and business demands.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(77)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. If employers have temporarily transferred their employees to perform jobs other than those in the employment contract for 60 cumulative working days in a year, and they continue to temporarily transfer the employees to perform jobs other than those defined in the employment contract, the written consent shall be obtained from the employees.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(78)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "4. If the employees do not agree to be temporarily transferred to the jobs other than those in the employment contracts as specified in Clause 3 of this Article and quit their jobs, the employers shall pay them salary for such quit as prescribed in Clause 1 of Article 98 of the Labor Code.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(79)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 9. Agreement on temporary suspension of employment contracts when employees are appointed or assigned as representative of the State contributed capital",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(80)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. The employer and the employee in a state-owned single member limited companies, single member limited companies owned by state-owned economic corporations, state-owned corporations, parent companies in the parent -subsidiary company relationship shall agree to temporarily suspend the employment contracts in the following cases:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(81)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) The employee is appointed as the member of Member assembly or President, comptroller, General Director (Director), Deputy General Director (Deputy Director)or Chief Accountant of the company by competent authorities ;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(82)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) The employee is assigned as the representative of the capital and works in an enterprise to which the State or a parent company in parent company-subsidiary company relationship contributes their capital by competent authorities.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(83)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. The period of temporary suspension of the employment contract shall be the time when the employee is appointed or assigned as the representative of the capital and works in an enterprise to which the State or the parent company in parent company-subsidiary company relationship contributes their capital.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(84)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 10. Reinstatement of employees upon expiry of the period of temporary suspension of employment contracts",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(85)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Reinstatement of employees upon expiry of the period of temporary suspension of employment contracts as prescribed in Article 33 of the Labor Code shall be as follows:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(86)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. Within 15 days after the date of expiration of the employment contract suspension, the employee must be present at the workplace and the employer must reinstate the employee . If the employee can not be present at the workplace in accordance with the regulated time, the employee shall agree with the employer on the time of their presence.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(87)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. The employer shall be responsible for arranging the employee to perform the job defined in the employment contract ; in case the employer fails to arrange the job defined in the employment contract, both parties shall be agreed on a new job and amend, supplement the existing employment contract or conclude a new one.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(88)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Section 3: CONTRACT AMENDMENT, SUPPLEMENTATION AND TERMINATION",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(89)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 11: Employee’s unilateral termination of employment contracts",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(90)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. The employee shall have the right to unilaterally terminate the employment contract as stipulated at Point c, Clause 1, Article 37 of the Labor Code if they suffer from the employer’s illegal acts like violent, aggressive behaviors, disrespect and humiliating acts, acts affecting the employee’s health, dignity, honor, and use of coercive measures or sexual harassment in the workplace.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(91)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. The employee shall have the right to unilaterally terminate the employment contract at Point d, Clause 1, Article 37 of the Labor Code in the following cases:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(92)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) Quit the job to take care of their spouse, father , mother, father-in-law, mother-in-law, natural children and adopted children who are sick or involved in accidents;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(93)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) Leave for foreign countries to live or work;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(94)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "c) Help their families that are in trouble with natural disasters, conflagration, hostility, enemy-inflicted destruction, epidemics or relocation which the employee tries to overcome but can not continue to execute the employment contract.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(95)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 12. Employer’s unilateral termination of the employment contract",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(96)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "The right to unilaterally terminate the employment contract that the employer is granted at the points a and c, Clause 1, Article 38 of the Labor Code shall be prescribed as follows:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(97)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. The employer must specify the criteria for assessing the work completion under the regulations of enterprises, as a basis for assessing the employees who often do not complete the work according to contract labor. Such assessment regulations shall be issued by the employer after consultation with the representative organizations of labor collectives at the company.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(98)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. Other force majeure in one of the following cases",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(99)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) Enemy-inflicates destruction, epidemics",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(100)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) Relocation or narrowing of the production and business sites, at the request of competent State agencies.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(101)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 13. Change of structure, technology and economic reasons",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(102)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. Changes of structure, technology in clause 1 of Article 44 of the Labor Code shall include the following cases",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(103)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) Changes of organizational structure, re-organization of employments",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(104)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) Changes of products, product structure;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(105)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "c) Changes of technology process, machinery, business manufacturing equipment, associated with production, business activities of the employer.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(106)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. The economic reason in clause 2 of Article 44 of the Labor Code shall be one of the following cases:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(107)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) Economic crisis or recession;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(108)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) Implementation of the governmental policy on restructuring the economy or implementation of international commitments.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(109)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. If technological, structural changes, or economic reasons affect the jobs or risk the employee losing their jobs, lead to dismissal of 02 or more employees, the employer shall fulfill their obligations as prescribed in Article 44 of the Labor Code.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(110)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 14. Severance pay and redundancy pay",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(111)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. The employer shall pay employment severance pay as prescribed in Article 48 of the Labor Code to employees regularly working for 12 months or more if employment contracts are terminated as specified in Clauses 1, 2, 3, 5, 6, 7, 9 of Article 36 and the employers shall unilaterally terminate the employment contract in accordance with the provisions of Article 38 of the Labor Code.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(112)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. The employer shall give redundancy pay as prescribed in Article 49 of the Labor Code to employees regularly working for 12 months or more but losing their jobs due to technological, structural change or economic reasons or a merger, amalgamation, split or separation of enterprises or cooperatives as specified in Clause 10, Article 36, Article 44 and Article 45 of the Labor Code.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(113)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. Working time serving as the basis for calculating severance pay, redundancy pay shall be the total of actual working time subtracting the time when the employees pay unemployment insurance contributions as prescribed by law, and the working time when severance pay is offered by the employer. Of which:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(114)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) The actual time when employees work for employers shall include the following periods such as time of employee’s working for the employer; probation, internship and apprenticeship that take place at the employer’s enterprise; time of the employer’s sending employees on courses; paid leaves of the insured employees under the provisions of the Law on Social Insurance; weekly days-off in accordance with Article 110, fully paid leaves in accordance with the Articles 111, 112,115 and Clause 1 of Article 116 of the Labor Code; time of employee’s staying away from work to join Trade Union activities in accordance with the law on trade unions; time of employee’s quitting or being kept away from work by no fault of the employees; time of employee’s being temporarily suspended, detained or jailed away from work after which the employees are permitted to come back to work on account of the competent authority’s reaching the conclusion that they are not guilty;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(115)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) The time when employees pay for unemployment insurance shall include: the time when employers have paid for the unemployment insurance in accordance with the law, and the abovementioned time corresponding to the time when employees are paid a sum of salary equal to such unemployment insurance premiums in accordance with laws;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(116)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "c) Working time serving as the basis for calculating severance pay and redundancy pay to employees shall be in years (full 12 months)and the period from 01 full month to under 06 months shall be rounded to a half of year; the period from full 06 months to 01 year shall be rounded to 1 year.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(117)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "4. Severance pay and redundancy pay in some special cases:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(118)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) If the employees who have actually worked for the employers for full 12 months or more are made redundant but working time serving as the basis for calculating the redundancy pay is less than 18 months, the employers shall offer the amount of redundancy pay equal to at least 02 months of salary to the employees ;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(119)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) If employees terminate the employment contract after a merger, amalgamation, split, separation of business or cooperative, employment contract, the employers shall offer severance pay or redundancy pay for the time when the employees have worked for them and the time when the employees have worked for the previous employers .",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(120)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "5. Within 07 working days after the date of termination of the employment contracts, the employers shall be responsible for providing severance pay or redundancy pay to the employers. This deadline may be extended but for up to 30 days after the date of termination of the employment contract in one of the following circumstances:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(121)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) Business operation is not terminated by the employer;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(122)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) The employer or the employee suffers from natural disasters, conflagration, hostile acts or infectious diseases;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(123)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "c) The employer changes their technology, organization structure, or is affected by economic reasons as prescribed in Article 13 of this Decree",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(124)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "6. Funding for making severance pay and redundancy pay shall be included in the production and business costs or operating budget of the employers.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(125)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 15. Responsibilities for setting up the planning for using employees, calculation and provision of severance pay and redundancy pay, assumed by employers, in case of transfer of the right to own or use assets of enterprises",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(126)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. In case of transfer of the right to own or use assets of business, the previous employer shall develop the plans to use employees under the provisions of Article 46 of the Labor Code.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(127)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. The employees must terminate the employment contracts under the plan for to use the employees as specified in Clause 1 of this Article, the employers shall make provide severance pay as prescribed in Article 49 of the Labor Code.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(128)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. The employees continuing to work, the employees sent to retraining courses to continue to work, the employees assigned to work part-time at employer’s enterprises after the transfer of the right to own and use assets under the plan to use the employees as specified in clause 1 of this Article, upon termination of the employment contract, the next employers shall be responsible for calculation and provision of severance pay as prescribed in Article 48 or redundancy pay under the provisions of Article 49 of the Labor Code for the time when the employees have actually worked for them, and severance pay for the time when the employees actually have worked at these enterprises before the transfer of the right to own and use assets, including the time of working in the state sector and being last recruited into the business before January 01, 1995.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(129)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "4. If the business’ employers continue to transfer the right to own and use a part of assets or the whole enterprises after the transfer of the right to own or use assets of business, the employers shall implement the provisions of Clauses 1, 2 and 3 of this Article before and after the right to own and use the assets .",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(130)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Chapter III",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(131)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "COLLECTIVE BARGAINING, COLLECTIVE BARGAINING AGREEMENT",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(132)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 16. Periodic collective bargaining",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(133)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Periodic collective bargaining as specified in clause 2 of Article 67 of the Labor Code shall be conducted at least once a year. Time of conducting periodic collective bargaining shall be agreed by both parties",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(134)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 17. Responsibilities of trade unions, organizations representing employers and regulatory agencies in charge of labor issues for attending collective bargaining sessions",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(135)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1.On receipt of the written request made by either collective bargaining party, Vietnam General Confederation of Labor, Confederation of Labor of central-affiliated cities and provinces, Trade Union as the immediate superior at grassroots level, central and local organizations representing employers , the Ministry of Labor – War Invalids and Social Affairs, the People's Committee of a province and district shall appoint officials to attend collective bargaining sessions",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(136)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. Officials appointed to attend the collective bargaining sessions by agencies, organizations shall provide information related to the negotiation contents, guidance on laws on labor for participants in such collective bargaining process.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(137)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 18. Signatory of business collective bargaining agreements",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(138)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. Signatory of the business collective bargaining agreement in clause 1 of Article 83 of the Labor Code shall be prescribed as follows",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(139)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) Signatory on the collective side shall be the chairman of the trade unions at grassroots level or the chairman of the immediate superior of such trade unions at places where trade unions at grassroots level have not been founded ;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(140)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) Signatory on the employer side shall be legal representatives as prescribed in the regulations of the enterprise, cooperative, the head of the agency, organization or individual using the employees according to the employment contracts.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(141)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. If signatory of the collective bargaining agreement as prescribed in clause 1 of this Article does not directly sign the collective bargaining agreement, he or she shall legally authorize in writing others to conclude such agreement. The authorized person shall not be allowed to authorize another person to conclude the collective bargaining agreement .",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(142)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 19. Responsibilities for receiving the collective bargaining agreement of agencies in charge of State management of labor",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(143)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Responsibilities of the agencies in charge of State management of labor for receiving the collective bargaining agreement shall be prescribed as follows:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(144)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. Make management books of collective bargaining agreement in the form provided by the Ministry of Labor, War Invalids and Social Affairs",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(145)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. Within 15 days from the receipt of the collective bargaining agreement, if collective bargaining agreements are detected with unlawful contents or ultra vires conclusion, the State management agencies shall request in writing the People's Court to declare the collective bargaining agreement is null and void, and send this request to two contracting parties .",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(146)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "If the collective bargaining agreement is not in effect, the state management agencies shall request in writing the two parties to negotiate the amendments and supplements to the collective bargaining agreement and send this request to the state management agencies as prescribed.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(147)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 20. Petition for declaring that collective bargaining agreement becomes invalid",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(148)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "During the time of inspection or settlement of labor complaints and denunciation, if collective bargaining agreement is detected with one of the cases prescribed in Article 78 of the Labor Code, inspection delegation leaders or self-employed inspectors or persons assigned to perform the specialized inspection tasks shall make a report on the invalid collective bargaining agreement, and request in writing the People’s Court to declare that collective bargaining agreement becomes invalid.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(149)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Chapter IV",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(150)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "SALARY",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(151)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 21. SALARY",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(152)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Salaries in clauses 1 and 2 of Article 90 of the Labor Code shall be prescribed as follows:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(153)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. Salary identified in the employment contract shall be agreed with the employer by the employee to perform certain jobs, including:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(154)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) Work- or position-based salary shall be the salary rates in salary scale, salary table defined by the employer under the provisions of Article 93 of the Labor Code. Salary for the most simple jobs in normal working conditions and business hours (exclusive of extra payments for overtime and overnight work) shall not be less than the region-based minimum salary defined by the Government;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(155)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b)Salary allowance shall be the amounts offset against the working conditions, the complexity of jobs, the living conditions, the employee attraction level which is not included or incompletely included in work- and position-based salary ;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(156)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "c) Other extra payments shall be the sums in addition to salary rates, salary allowances, and shall be related to job performance or working position in the employment contract, excluding bonuses, meal- between- shift allowances, benefits, contributions of employers which are not related to job performance or position in the employment contract.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(157)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. Salary paid to employees shall be based on the contractual salary, productivity, workload and quality of work that the employees have done.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(158)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. The salary in the employment contract and the salary paid to employees shall be specified in Vietnam Dong except salaries and allowances paid to non-residents, foreigner residents under provisions of the law on foreign exchange.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(159)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 22. Form of payment",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(160)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Form of payment under clause 1 of Article 94 of the Labor Code shall be prescribed as follows:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(161)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. The time-based salary paid to employees shall be based on actual working time in specific months, weeks, days, hours:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(162)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) The monthly salary paid for a working month shall be determined on the basis of employment contracts;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(163)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) The weekly salary paid for a working week shall be determined on the basis of the monthly salary multiplied by 12 months and divided by 52 weeks;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(164)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "c) The daily salary paid for a working day shall be determined on the basis of the monthly wage divided by the number of normal working days in the month under the provisions of the law that businesses choose;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(165)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "d) The hourly salary paid for a working hour shall be determined on the basis of the daily salary divided by the number of normal working hours in the day as prescribed in Article 104 of the Labor Code.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(166)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. The product-based salary shall be paid with the basis of the degree of completion of the quantity and quality of the product according to the labor requirement and deliveried product unit price.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(167)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. Piecework salary shall be paid with reference to the quantity and quality of work and completion time .",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(168)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 23. Salary payment period for employees paid monthly salary",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(169)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. An employee enjoying monthly salary shall be paid on monthly or semi-monthly basis.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(170)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. The payment time shall be agreed by the two parties and fixed at a specific date of a month.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(171)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 24. Payment principles",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(172)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. The employee shall be paid directly, fully and punctually .",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(173)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. In case natural disaster, conflagration or other force majeure events take place, and employers have sought all remedial measures but can not make payment on time as agreed in the employment contract, the payment shall be made within 01 month. The employer shall make additional payment to the employee due to their late payment in the following cases:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(174)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) If such late payment is made within less than 15 days, additional payments are not required;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(175)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) If the late payment is made for 15 days or more, an extra amount shall be at least equal to the arrears of salary multiplied by the ceiling of interest rate for 1-month deposits announced by the State bank of Vietnam at the time when the payment is made. If the State Bank of Vietnam does not specify the ceiling interest rate, 1-month deposit interest rate of commercial banks, where businesses and agencies open trading accounts at the time of payment, shall be applied.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(176)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 25. Overtime and nightshift salary",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(177)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. The employee paid for their overtime work in accordance with clause 1 of Article 97 of the Labor Code shall be prescribed as follows:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(178)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) Employees paid time-based salary shall be paid for their overtime work if their working hours exceed normal working hours defined by the employers in accordance with the provisions in Article 104 of the Labor Code;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(179)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) Employees paid product-based salary shall be paid for their overtime work if they work overtime to increase the product quantity, volume and their overtime work helps to increase product quantity and volume, work according to requirements agreed with employers.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(180)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. Overtime salary defined in clause 1 of this Article shall be calculated according to the salary unit price or actual salary paid on the basis of the current job as follows:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(181)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) On weekdays, minimum payment equals 150%;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(182)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) On the weekly days-off minimum payment equals 200%;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(183)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "c) On public holidays, paid days-off, minimum payment equals 300%, which is not included in public holiday pays, paid leave pays under the provisions of the Labor Code with respect to employees paid daily salary.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(184)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. If employees work at night under clause 2 of Article 97 of the Labor Code, they shall be paid at least 30% of the salary calculated in salary unit price or actual salary paid for the work of normal working days .",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(185)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "4. If employees work overnight under clause 3 of Article 97 of the Labor Code, they shall be paid an additional 20% of salary calculated by salary unit price or actual salary paid by the work done on the day of the normal working day or the weekly rest days or holidays.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(186)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "5. Employees who work overtime on holidays falling on the weekly days-off as prescribed in Article 110 of the Labor Code shall be paid overtime salary. Employees who work overtime on compensation days off for the holidays falling on a weekly rest days under the provisions of clause 3 of Article 115 of the Labor Code shall be paid overtime salary on weekly rest days.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(187)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "6. Salary paid to workers for overtime work, night work as prescribed in Clauses 2, 3, 4 and 5 of this Article shall be calculated in proportion to the form of payment specified in Article 22 of this Decree .",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(188)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 26. Salary used as the basis for calculating the pay for employees in work suspension time, annual, public holiday , paid leaves, salary advance and deduction",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(189)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. The salary used as the basis for calculating the pay for employees in work suspension time in clause 1 of Article 98 of the Labor Code shall be the salary in the employment contract when employees have to stop their work, which shall be calculated in proportion to the salary paid according to the form of payment of time-based salary as specified in clause 1 of Article 22 of this Decree.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(190)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. The salary used as the basis for calculating the pay for employees in the annual leave days in Article 111; increased annual leave days according to their seniority in Article 112; public holidays in Article 115 and the paid leave in clause 1 of Article 116 of the Labor Code shall be the salary in the employment contract of the preceding month, divided by the number of normal working days in months defined by employers, multiplied by the number of days employees take annual leave, increased annual leave according to seniority, public holidays, paid leave days.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(191)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. The salary on which employers base to pay for employees in untaken leave days or fully untaken annual leave days in Article 114 of the Labor Code shall be prescribed as follows:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(192)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) If employees have worked for 06 months or more, it shall be the average salary of the employment contract of the preceding 06 months before the employees terminate or lose their jobs. If employees have not taken or fully not taken annual leave due to other reasons, it shall be the average salary of the employment contract of the preceding 06 months before the employers pay annual untaken leave day;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(193)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) If employees have worked less than 06 months, it shall be the average salary under employment contracts of full working time .",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(194)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "4. The salary paid to employees in untaken leave days or fully untaken annual leave days shall be the salary prescribed in clause 3 of this Article divided by the number of normal working days prescribed by employers of the preceding month before the employers pay , and multiplied by the number of annual untaken leave days or fully untaken annual leave days",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(195)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "5. The salary used as the basis for calculating salary advance paid to the employee during the temporary leave to perform civic duties as prescribed in clause 2 of Article 100 or temporary suspension prescribed in Article 129 of the Labor Code shall be the salary in the employment contracts of the preceding month before the employees temporarily cease their jobs or are suspended from work and shall be calculated in proportion to the pay paid in the form of payment specified in clause 1 Article 22 of this Decree.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(196)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "6. The salary used as the basis for calculating salary deduction paid to indemnify the damage caused by damaging the tools and equipment in clause 1 of Article 130 of the Labor Code shall be the actual salary employees received on the monthly basis after deducting compulsory social insurance, health insurance, unemployment insurance and paying personal income tax (if any) as prescribed",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(197)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Chapter V",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(198)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "LABOR DISCIPLINE, MATERIAL RESPONSIBILITIES",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(199)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Section 1: LABOR DISCIPLINE",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(200)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 27: Contents of labor regulations",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(201)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "The main contents of labor regulations under clause 2 of Article 119 of the Labor Code shall be prescribed as follows ::",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(202)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. Working time and rest time : regulations on normal working hours in 01 day, 01 week; shift; starting and ending time of the work shift; overtime (if any); overtime in special cases; short breaks beside break time; shift exchange breaks; weekly leave; annual leave, personal leave, unpaid leave .",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(203)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. Order at workplace : Regulations on work scope, moving around in work time; behavioral culture, costumes; compliance with assignment, appointment of the employers (unless obvious risk of occupational accidents, occupational diseases, serious threat the lives and health of the employees).",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(204)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. Labor safety, labor hygiene at workplace : Responsibilities for mastering the labor hygiene and safety, fire prevention ; compliance with measures to ensure labor hygiene and safety, prevention against occupational accidents and occupational diseases; compliance with rules, procedures, regulations and standards of labor hygiene and safety; use and maintenance of personal safety equipment; hygiene, decontamination, sterilization at work.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(205)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "4. Protection of assets and technological and business secrets and intellectual property of the employer : List of assets, documents, technological and business secrets and intellectual property that must be protected within the scope of the assigned responsibilities",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(206)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "5. Employees’ violations against labor discipline, forms of dealing with violations against labor discipline, and material responsibilities shall include: List of violations, the degree of violation in proportion to the form of handling the labor discipline; extent of the damage, liability for indemnity of damages.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(207)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 28. Registration of labor regulations and the effect of labor regulations",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(208)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. Within 10 days after the date of issue of labor regulations, the employers must submit labor regulation registration dossiers to the state management agencies of the province where their business is registered.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(209)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. Upon receipt of full registration dossiers of labor regulations, the provincial agencies in charge of State management of labor shall issue the confirmation of receipt of the registration dossiers to employers.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(210)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. Within 7 working days from the date of receipt of a dossier for registration of the labor regulations, if the labor regulations have contents contrary to law, the provincial agencies in charge of State management of labor shall notify in writing and provide guidance for the employer to make necessary amendments and supplements and the regulations must be re-submitted for registration. .",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(211)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "4. If receiving a written notification of labor working regulations contrary to the law, the employers shall amend and supplement the labor regulations , consult with representatives of the labor collective at the facilities and re-register the labor regulations",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(212)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "5. If amending and supplementing the effective labor regulations, the employers must consult with organizations representing labor collective at the facilities and re-regist the labor regulations.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(213)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "6. The re-registration dossiers of the labor regulations specified in clauses 4 and 5 of this Article shall be made in the same manner as labor regulations dossiers",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(214)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "7. The labor regulation shall take effect after 15 days after the provincial State management agencies receive the registration dossiers or re-registration dossiers of the labor regulations.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(215)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "8. The employer having branches, units, business production facilities in many central-affiliated cities and provinces shall submit the effective labor regulations to the provincial State management agencies where branches, units, business production facilities are located .",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(216)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "9. The employer hiring less than 10 employees shall not be required to register the labor regulations.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(217)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 29. Handling violations against labor discipline imposed on the employees raising children under 12 months of age",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(218)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. The employer shall not handle violations against labor discipline for the employees being the fathers or mothers or legal adoptive fathers or mother raising children under 12 months of age.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(219)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. When the time of raising children under 12 months old has run out, if the statute on limitations to such handling has expired, it shall be prolonged, but not exceeding 60 days after the time of raising children under 12 months of age runs out.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(220)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 30. Procedures for handling violations against the labor discipline",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(221)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "The procedures foe handling of violations against labor discipline in Article 123 of the Labor Code shall be prescribed as follows",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(222)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. The employer shall give a written notice of the participation in the meeting of handling violations against labor discipline to the executive board of the primary trade unions or trade union at the higher levels of grassroots one at the place where the primary trade union has not been yet established, employees, parents or legal representatives of the employees under 18 years of age at least 5 working days prior to the meeting.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(223)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. The meeting about handling of violations against labor discipline shall be conducted in the presence of sufficient participants notified under the provisions of clause 1 of this Article. If the employer has noticed in writing 03 times, but one of the participants is absent, the employer shall conduct the meeting unless the employee is in time that labor disciplinary measures may not applied as specified in clause 4 of Article 123 of the Labor Code.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(224)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. The meetings for labor discipline must be made in minutes and such minutes must be agreed by the participants before the end of the meeting. The minutes must be signed by all meeting participants prescribed in clause 1 of this Article and the minutes writer. If one of the participants attended the meeting without signing the minutes, the reason for such refusal must be clearly provided.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(225)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "4. The persons concluding contracts prescribed at Points a, b, c and d, Clause 1, Article 3 of this Decree shall be the persons entitled to make decision on handling violations against labor discipline imposed on employees. Persons authorized to conclude contracts may only handle violations against labor discipline in the form of reprimands.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(226)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "5. The decision to handle violations of labor discipline to employees must be issued within the statute of limitations of handling violations of labor discipline or prolonged duration of the statute of limitations of handling violations of labor discipline under Article 124 of the Labor Code, such decision must be sent to the participants of meeting of handling violations of labor discipline.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(227)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 31. Dismissal imposed on employees being absent from work without permission",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(228)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. Dismissal may be applied by an employer as a form of discipline for an employee who has been absent from work without permission for a total of 5 working days within 30 days or 20 days within 365 days since the first day of being absent from the work without permission without plausible reasons",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(229)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. Dismissal may be applied by an employer as a form of discipline for an employee quitting jobs with the following plausible reasons :",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(230)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) Natural disasters, conflagration;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(231)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) Illness of employees or their mother, father, adoptive mother, adoptive father, mother-in-law, father-in-law, husband, wife, children or adopted children with certification by a health facility founded and operated as prescribed in law",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(232)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "c) Other cases defined in the labor regulations.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(233)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Section 2: MATERIAL RESPONSIBILITIES",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(234)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 32. Compensation for damage",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(235)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Compensation for damage under the provisions of Article 130 of the Labor Code shall be prescribed as follows:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(236)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. In case due to negligence, an employee causes damage to tools and equipment valued at least 10 months’ regional minimum wage announced by the Government and this damage is applied at the employee’s workplace, the employee shall pay compensation of no more than 3 months’ wage which is written in the employment contract of the preceding month before the damage that happens and this compensation shall be deducted monthly from his/her wage in accordance with Clause 3, Article 101 of this Code.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(237)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. The employee must pay compensation for damage in whole or in part in accordance with the market price in one of the following cases:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(238)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) An employee, due to negligence, causes damage to tools and equipment valued at no more than 10 months’ regional minimum wage announced by the Government and this damage amount is applied at the employee’s workplace,",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(239)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "An employee causes loss of tools, equipment or assets of the employer or other assets provided by the employer",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(240)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "c) An employee consumes materials in excess of the permitted level defined by the employer.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(241)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. If the employee causes any damage as prescribed in clause 2 of this Article and has been bound by the liability contract with the employer, such employee must compensate according to the liability contract .",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(242)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "4. In case the damage is caused by a natural disaster, conflagration, enemy-inflictes destruction, epidemic diseases, calamity or other objective events which are unforeseeable and irremediable and every necessary measure has been taken to full ability, no compensation is required.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(243)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "5. The process and effective term of payment for compensation for damages shall be applied in the procedures and statute of limitations of handling violations of labor discipline.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(244)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 33. Complaints about labor discipline and material responsibilities",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(245)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. If an employee subject to penalties for violations against labor disciplines, work suspension, or pay compensation requirements in accordance with the regulations on material responsibilities does not agree with the handling decision, he/she shall file a appeal against the employer’s decision to a competent agency prescribed by law, or request settlement of a labor dispute according to the procedures prescribed by law.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(246)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. The employer must cancel or issue a decision to replace the issued decision and notice to employee in the enterprise when competent authorities who have the authority to hear such appeals draw conclusions which are different from the content of decision on handling violation against labor discipline or decision to temporarily suspend the work or decision on compensation under the regulations of material responsibility of the employer.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(247)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. The employer must restore the violated rights and interests of the employee due to their decision on handling violation against labor discipline or decision on temporarily suspending the work or decision on compensation for damage paid by employers. If disciplinary measures in the form of unlawful dismissal is taken, the employer must implement the provisions of clauses 1, 2, 3 and 4 of Article 42 of the Labor Code.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(248)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Chapter VI",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(249)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "SETTLEMENT OF LABOR DISPUTES",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(250)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 34. Labor arbitration council",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(251)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. Labor arbitration council in article 199 of the Labor Code shall include:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(252)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) A chairperson who is the head of the state management agency of labor",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(253)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) A secretary",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(254)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "c) Members who are the representatives of the provincial-level trade union and the employers’ representative organization",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(255)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. The Chairman and members of the arbitration council shall hold part-time office with 05-year tenure.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(256)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. The Secretary of the council shall be on the payroll of the Services of Labor, War Invalids and Social Affairs and work full time and be entitled to the responsibility allowance equivalent to the position-based allowance paid to the Head of the Department.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(257)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "4. Chairperson of the labor arbitration council shall define working regulations of the council",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(258)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 35. Handling of labor strikes that does not follow the regulatory procedures",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(259)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Handling of strikes that does not follow the regulatory procedures in Article 222 of the Labor Code shall be prescribed as follows",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(260)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. Declaring that a strike violates the regulatory procedures permitted by the provincial People’s Committee shall be carried out as follows :",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(261)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) Whereas organizing and leading the strike do not comply with the provisions of Articles 212 and 213 of the Labor Code, the employer shall immediately gives notification to the Chairman of the district-level People's Committee and provincial Confederation of Labor or Trade Union of industrial zones, processing and exporting zones, economic zones, hi-tech zones at the places where the strike takes place;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(262)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) Immediately after receiving the notice of the employer, the Chairman of the district People's Committee shall direct the Division of Labor - Invalids and Social Affairs in collaboration with the provincial Confederation of Labor or Trade Union of industrial zones, processing and exporting zones, economic zones, hi-tech zones at the place of the strike, within 24 hours after receiving the direction, The Division of Labor - Invalids and Social Affairs Committee Chairman shall report the Presidents of People’s Committees of districts on test results;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(263)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "c) If the strike does not follow the prescribed procedures, within 12 hours after receiving the report of the Department of Labor - Invalids and Social Affairs, the Chairman of the district –level People's Committee shall request in writing the Chairman of the provincial People's Committee to make decision on declaring that the strike violates the prescribed procedures;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(264)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "d) Within 12 hours after receiving the request of the Chairman of the district-level People's Committee, the Chairman of the provincial People's Committee shall issue a decision on declaring that the strike violates the prescribed procedures and immediately inform the Chairman of the district-level People's Committee.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(265)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. Within 12 hours after receiving the decision to declare the strike violates the prescribed procedures of the Chairman of the provincial People's Committee, Chairman of the district-level People's Committee shall direct the Division of Labor - Invalids and Social Affairs to take charge and cooperate with the provincial Confederation of Labor or Trade Union of industrial zones, processing and exporting zones, economic zones, hi-tech zones at the place of the strike, involved agencies and organizations shall directly meet the employer, the Executive board of The primary trade unions or the Trade Union as the immediate superior to the grassroots level where the trade unions at grassroots level have not been established to get the opinions from and give support to parties for the purpose of strike settlement.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(266)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. Participants in strikes that do not follow the prescribed procedures shall not be paid salary and other benefits under the provisions of the law in the time of participating in the strike. Employees who do not participate in the strike but have to stop working because of the strike shall be paid salary for such stop in accordance with clause 2 of Article 98 of the Labor Code and other benefits under the provisions of legislation on labor.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(267)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 36. Compensation for damage caused by illegal strikes",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(268)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Compensation for damage in case of illegal strikes in clause 1 of Article 233 of the Labor Code shall be prescribed as follows:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(269)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. The employer shall determine the value of the damage caused by the illegal strike, including:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(270)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) Damage to machinery, equipment, raw materials, fuel, semi-finished products and finished products damaged after deducting the residual value due to liquidation and recycling (if any);",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(271)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) Remedial costs due to illegal strike including: Operation of machinery used to meet technology demand ; repair and replacement of damaged machinery and equipment ; recycling of damaged raw materials, fuel, semi-finished products and finished products; preservation of natural materials, fuel, semi-finished products, finished products during the strike; sanitation; customer compensation or handling of contract violations that arise from the strike.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(272)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. The employer shall request in writing the trade union organization leading the illegal strike to pay damage. A written request shall have some main contents as follows:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(273)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) Value of damage due to illegal strike specified in clause 1 of this Article;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(274)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) The value of compensation claims;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(275)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "c) The deadline for compensation",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(276)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. Based on the content of the written request for damage compensation from the employer, trade union representatives directly leading the strike shall compensate for damage as prescribed.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(277)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "In case of disagreement with the value of damage, compensation value, compensation duration at the request of the employer, within 05 working days from receipt of the written request, the representative of the trade union directly leading the strike shall send a written request to the employer to negotiate the disagreed contents.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(278)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "After negotiation, if agreement is reached, both parties shall have the responsibility to implement the agreed content. If disagreement arises, either of two parties shall in accordance with the law.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(279)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Chapter VII",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(280)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "IMPLEMENTATION",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(281)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 37. Effect",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(282)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. This Decree takes effect from March 1, 2015.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(283)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. The Government’s Decree No. 196 / CP of December 31, 1994, detailing and guiding the implementation of a number of articles of the Labor Code on collective bargaining agreements; the Government’s Decree No. 93/2002 / ND-CP of November 11, 2002, amending and supplementing a number of articles of the Government’s Decree No. 196 / CP of December 31, 1994, detailing and guiding the implementation of some articles of the Labor Code on collective bargaining agreements; the Government’s Decree No. 41 / CP of July 6, 1995, detailing and guiding the implementation of some provisions of the Labor Code on labor discipline and material responsibility; the Government’s Decree No. 33/2003 / ND-CP of April 2, 2003, amending and supplementing a number of articles of the Government’s Decree No. 41 / CP of July 6, 1995, detailing and guiding the implementation of some articles of the Labor Code on labor discipline and material responsibility; the Government’s Decree No. 11/2008 / ND-CP dated January 30, 2008, defining compensation for damages if the illegal strike causes damage or loss suffered by the employer and the previous provisions contrary to the provisions of this Decree shall become ineffective from the effective date of this Decree.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(284)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 38. Transitional provisions",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(285)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. If the employment contracts, collective bargaining agreements , labor regulations and regulations of the employer are signed or issued before the effective date of this Decree, the parties involved shall revise, amend, supplement and implement procedures promulgated in accordance with the provisions of this Decree.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(286)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. If 100% state-owned enterprises or enterprises equitized from the state-owned enterprises terminate the employment contract that the employees have the time to work in agencies, organizations, units and business in the state sector and transfer to another work at the enterprise before January 01, 1995 but have not received a severance allowance or redundancy pay, the employer shall pay the severance allowance or redundancy pay for the time when the employee has worked for him/ her and pay severance allowance for the time when the employee has worked for previous agencies, organizations, units and enterprises in the state sector.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(287)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. If employees working in a state-owned single member limited companies are appointed by competent authorities to be the members of the Member assembly or the company president, General Director (Director), Deputy general director (Deputy director), Supervisor, chief Accountant or assigned to be representatives of the contributed capital and work in other businesses before the effective date of this Decree, the period of postponement of the employment contract under the provisions of Article 9 of this Decree shall be counted from the date on which these employees are appointed or assigned to represent the contributed capital",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(288)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 39. Responsibility for implementation",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(289)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. The Minister of Labor, War Invalids and Social Affairs shall provide the guidance on implementation of this Decree",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(290)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. Minister, Heads of ministerial-level agencies, Heads of Governmental agencies, the president of the People’s Committee in central-affiliated cities and provinces and agencies, organizations, businesses and individuals involved shall be responsible to implement this Decree",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(291)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "table_row",
+      "content": " | PP.THE GOVERNMENT \n\nPRIME MINISTER \n\n\n\n\n\n\n\n\n\nNguyen Tan Dung",
+      "cells": [
+        "",
+        "PP.THE GOVERNMENT \n\nPRIME MINISTER \n\n\n\n\n\n\n\n\n\nNguyen Tan Dung"
+      ],
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(292)",
+        "html_table_row_1_based": 1
+      }
+    },
+    {
+      "unit_type": "separator",
+      "content": "---------------",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(294)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "publisher_note",
+      "content": "This document is handled by Vinas Doc. Document reference purposes only. Any comments, please send to email: info@vinaseco.vn",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(295)"
+      },
+      "starts_bold": false
+    }
+  ]
+}

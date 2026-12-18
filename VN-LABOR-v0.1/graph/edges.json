@@ -1,0 +1,50 @@
+[
+  {
+    "edge_id": "doc-edge-01",
+    "source_id": "45-2019-QH14",
+    "relation": "REPLACES",
+    "target_id": "10-2012-QH13",
+    "effective_from": "2021-01-01",
+    "effective_to_exclusive": null,
+    "scope": "document_level",
+    "evidence": "Điều 220 khoản 1, Bộ luật Lao động 2019",
+    "source_url": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/110469/VNM110469%20Eng.pdf",
+    "provision_mapping_pending": true
+  },
+  {
+    "edge_id": "doc-edge-02",
+    "source_id": "05-2015-ND-CP",
+    "relation": "IMPLEMENTS",
+    "target_id": "10-2012-QH13",
+    "effective_from": "2015-03-01",
+    "effective_to_exclusive": null,
+    "scope": "document_level",
+    "evidence": "Trích yếu 05/2015/NĐ-CP và liên kết basic text của NATLEX",
+    "source_url": "https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=99190",
+    "provision_mapping_pending": true
+  },
+  {
+    "edge_id": "doc-edge-03",
+    "source_id": "148-2018-ND-CP",
+    "relation": "AMENDS",
+    "target_id": "05-2015-ND-CP",
+    "effective_from": "2018-12-15",
+    "effective_to_exclusive": null,
+    "scope": "document_level",
+    "evidence": "Trích yếu 148/2018/NĐ-CP",
+    "source_url": "https://vanban.chinhphu.vn/default.aspx?docid=195111&pageid=27160",
+    "provision_mapping_pending": true
+  },
+  {
+    "edge_id": "doc-edge-04",
+    "source_id": "145-2020-ND-CP",
+    "relation": "IMPLEMENTS",
+    "target_id": "45-2019-QH14",
+    "effective_from": "2021-02-01",
+    "effective_to_exclusive": null,
+    "scope": "document_level",
+    "evidence": "Trích yếu 145/2020/NĐ-CP; căn cứ Bộ luật Lao động 2019",
+    "source_url": "https://vanban.chinhphu.vn/?docid=201967&pageid=27160",
+    "provision_mapping_pending": true
+  }
+]

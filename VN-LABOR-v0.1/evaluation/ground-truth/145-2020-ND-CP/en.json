@@ -1,0 +1,947 @@
+[
+  {
+    "id": "145-2020-ND-CP-en-001",
+    "question": "How soon after commencing operations must an employer create employee management books?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "Within 30 days from the date operations commence.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "3",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 2,
+        "verbatim_span": "Within 30 days from the date of operation commencement, an employer\nshall make employee management books at the places where its/his/her head\noffice, branches and representative offices are located.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "145-2020-ND-CP-en-002",
+    "question": "If an employer pays wages into employees' personal bank accounts, who must pay the account-opening and bank-transfer charges?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "The employer must pay the charges related to account opening and bank transfers.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "54",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 42,
+        "verbatim_span": "Employees’ wages which are paid in the forms specified in Clause 1 of\nthis Article shall be paid in cash or via employees’ personal bank accounts. In\ncase wages are paid via personal bank accounts, employers shall pay charges\nrelated to account opening and bank transfer.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "145-2020-ND-CP-en-003",
+    "question": "On what date did Decree No. 145/2020/ND-CP take effect?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "February 1, 2021.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "114",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 91,
+        "verbatim_span": "This Decree takes effect on February 1, 2021.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "145-2020-ND-CP-en-004",
+    "question": "A flight dispatcher has an eight-month fixed-term employment contract. If the dispatcher unilaterally terminates the contract in a case requiring prior notice, what is the minimum notice period?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "At least two months. Flight dispatchers are among the special occupations listed in Article 7(1)(a). For contracts shorter than 12 months, Article 7(2)(b) requires notice equal to at least one-quarter of the contract term (8 / 4 = 2 months).",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "7",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 6,
+        "verbatim_span": "Special occupations, professions and jobs include:",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "7",
+        "clause": "1",
+        "point": "a",
+        "pdf_page_1_based": 6,
+        "verbatim_span": "Aircrew; aircraft maintenance technicians and aviation repairmen\nspecialists; and flight dispatchers;",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "7",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 7,
+        "verbatim_span": "When an employee who performs the occupation(s), profession(s) or\njob(s) specified in Clause 1 of this Article unilaterally terminates his/her labor\ncontract or the employer unilaterally terminates the labor contract with such\nemployee, the period of prior notification must be:",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "7",
+        "clause": "2",
+        "point": "b",
+        "pdf_page_1_based": 7,
+        "verbatim_span": "At least equal to one-fourth of the term of the labor contract, for labor\ncontracts of a term of under 12 months.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "145-2020-ND-CP-en-005",
+    "question": "An employee has regularly worked for the same employer for three years. The employer lawfully terminates the contract because the employee abandoned work without a plausible reason for six consecutive working days. Is the employee entitled to severance allowance under Article 8?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "No. Although the employee has worked for at least 12 months, abandonment of work without a plausible reason for five or more consecutive days is an express exception to the severance allowance requirement.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "exception"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "8",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 7,
+        "verbatim_span": "An employer shall pay severance allowance under Article 46 of the\nLabor Code to the employee who has regularly worked for it/him/her for at least\n12 months by the time of termination of the labor contract as specified in Clause\n1, 2, 3, 4, 6, 7, 9 or 10, Article 34 of the Labor Code, except the following cases:",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "8",
+        "clause": "1",
+        "point": "b",
+        "pdf_page_1_based": 7,
+        "verbatim_span": "The employee has given up work at his/her own discretion without a\nplausible reason for 5 or more consecutive days as specified at Point e, Clause 1,\nArticle 36 of the Labor Code. Cases in which an employee is regarded as having\na plausible reason are specified in Clause 4, Article 125 of the Labor Code.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "145-2020-ND-CP-en-006",
+    "question": "A company applies normal working time on a weekly basis and schedules 10 normal working hours on a particular day. Can it add four overtime hours on that day by relying on the 50% daily overtime rule? Consider only the daily overtime limits.",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "No. For normal working time organized on a weekly basis, normal hours plus overtime cannot exceed 12 hours in a day. With 10 normal hours, only two additional overtime hours are permitted under that daily limit.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "exception",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "60",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 47,
+        "verbatim_span": "The total number of overtime working hours must not exceed 50% of the\nnormal working hours in a day, for cases of overtime work on normal workdays,\nexcept the cases specified in Clauses 2 and 3 of this Article.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "60",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 48,
+        "verbatim_span": "In case of application of normal working time on a weekly basis, the total\nnumber of normal working hours and overtime working hours in a day must not\nexceed 12.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "145-2020-ND-CP-en-007",
+    "question": "A time-paid employee receives VND 8,000,000 in actual pay for the current job for 160 normal working hours in a month, plus a separate VND 1,000,000 bonus under Article 104 of the Labor Code. On an ordinary workday the employee works overtime during the daytime and then works two overtime hours at night. What is the minimum pay for the two night overtime hours alone?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "VND 210,000. Excluding the bonus and overtime hours, the ordinary hourly wage is VND 8,000,000 / 160 = VND 50,000. Because daytime overtime was performed on the same ordinary workday, the daytime wage for the additional 20% component is at least 150% of the ordinary hourly wage. The minimum night overtime rate is 150% + 30% + (20% x 150%) = 210%. The two night overtime hours therefore pay VND 50,000 x 2.10 x 2 = VND 210,000.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "multi_hop",
+      "cross_reference",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "55",
+        "clause": "1",
+        "point": "a",
+        "pdf_page_1_based": 43,
+        "verbatim_span": "Hourly wage actually paid for the employee’s current job on normal\nworkdays shall be determined as equaling the wage actually paid for the\nemployee’s current job in the month or week or day when the employee works\novertime (exclusive of overtime pay, night work pay, pay for working on public\nholidays, new year festivals and paid day-offs specified in the Labor Code;\nbonuses specified in Article 104 of the Labor Code, rewards for innovations;\nshift meals, petrol, telephone, travel, accommodation, childcare and child raising\nallowances; supports upon death or marriage of employees’ next of kin,\nemployees’ birthday anniversaries, and occupational diseases, and other supports\nand allowances not related to performance of jobs or titles stated in labor\ncontracts) divided by the total number of actual working hours in the month or\nweek or day when the employee works overtime (which must not exceed the\nnumber of normal workdays in a month and the number of normal working hours\nin a day or a week in accordance with law as selected by enterprises and be\nexclusive of the number of overtime hours);",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "55",
+        "clause": "1",
+        "point": "b",
+        "pdf_page_1_based": 43,
+        "verbatim_span": "A minimum rate of 150% of the hourly wage actually paid for the\nemployee’s current job on normal workdays  shall be applied to overtime hours\non normal workdays; a minimum rate of 200% of the hourly wage actually paid\nfor the employee’s current job on normal workdays shall be applied to overtime\nhours on weekly day-offs; and a minimum rate of 300% of the hourly wage\nactually paid for the employee’s current job on normal workdays, exclusive of\nthe pay for working on public holidays, new year festivals and paid day-offs,\nshall be applied to overtime hours on public holidays, new year festivals and paid\nday-offs, for employees enjoying daily wage.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "57",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 45,
+        "verbatim_span": "For an employee who enjoys time-based wage, pay for overtime work at\nnight shall be calculated as follows:\nHourly\nwage for\ndaytime of\nHourly\nMinimum\nHourly wage\nactually paid\nMinimum\nnormal\nworkdays or\nweekly day-\nPay for\novertime\nx +\nfor the\nemployee’s x rate of + 20% x\nNumber\nhours of\novertime\nwork at\nwage\nactually\npaid for the\nemployee’s\nrate of\n150% or\n200% or current job 30% work at\n= { } x\nnight current job\n300% on normal night\non normal\nworkdays\nworkdays\noffs or\npublic\nholidays,\nnew year\nfestivals or\npaid day-\noffs\n\nIn which:",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "57",
+        "clause": "1",
+        "point": "a",
+        "pdf_page_1_based": 45,
+        "verbatim_span": "Hourly wage actually paid for the employee’s current job on normal\nworkdays shall be determined according to Point a, Clause 1, Article 55 of this\nDecree;",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "57",
+        "clause": "1",
+        "point": "b",
+        "pdf_page_1_based": 45,
+        "verbatim_span": "Hourly wage for daytime of normal workdays or weekly day-offs or\npublic holidays, new year festivals or paid day-offs shall be determined as\nfollows:\n\nb1/ Hourly wage for daytime of normal workdays must at least equal hourly\nwage actually paid for the employee’s current job on normal workdays in case\nthe employee does not work overtime during the daytime of that day (before\nworking overtime at night); or at least equal 150% of hourly wage actually paid\nfor the employee’s current job on normal workdays in case the employee works\novertime during the daytime of that day (before working overtime at night);\n\nb2/ Hourly wage for daytime of weekly day-offs must at least equal 200%\nof hourly wage actually paid for the employee’s current job on normal workdays;\n\nb.3/ Hourly wage for daytime of public holidays, new year festivals and\npaid day-offs must at least equal 300% of hourly wage actually paid for the\nemployee’s current job on normal workdays.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "145-2020-ND-CP-en-008",
+    "question": "An enterprise applies a normal working week of 44 hours and wants its employees in direct production jobs to work 250 overtime hours in a year. Assuming all other overtime requirements are satisfied, is this category covered by the decree's permission for overtime above 200 hours, and what notification must the enterprise make if its head office is in a different province from the overtime workplace?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "Yes. Direct production jobs at enterprises with normal working time not exceeding 44 hours per week are covered. The employer must notify the provincial-level Departments of Labor, Invalids and Social Affairs both where the overtime is organized and where its head office is located, using Form No. 02/PLIV. The deadline is no later than 15 days after the start of overtime work above 200 hours and up to 300 hours per year.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "multi_hop",
+      "conditional",
+      "procedure"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "61",
+        "clause": null,
+        "point": null,
+        "pdf_page_1_based": 48,
+        "verbatim_span": "In addition to the cases specified at Points a, b, c, and d, Clause 3, Article\n107 of the Labor Code, the organization of overtime work of between over 200\nhours and 300 hours per year shall be permitted in the following cases:",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "61",
+        "clause": "3",
+        "point": null,
+        "pdf_page_1_based": 48,
+        "verbatim_span": "Direct production and business jobs at enterprises applying the regime of\nnormal working time not exceeding 44 hours per week.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "62",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 48,
+        "verbatim_span": "When organizing overtime work of between over 200 hours and 300\nhours per year, an employer shall notify thereof to provincial-level Departments\nof Labor, Invalids and Social Affairs of:",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "62",
+        "clause": "1",
+        "point": "a",
+        "pdf_page_1_based": 48,
+        "verbatim_span": "The locality where the employer organizes overtime work of between\nover 200 hours and 300 hours per year;",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "62",
+        "clause": "1",
+        "point": "b",
+        "pdf_page_1_based": 49,
+        "verbatim_span": "The locality where the employer’s  head office is located, in case such\nlocality is other than the locality where the employer organizes overtime work of\nbetween over 200 hours and 300 hours per year.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "62",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 49,
+        "verbatim_span": "The notification shall be conducted no later than 15 days after the starting\nof overtime work of between over 200 hours and 300 hours per year.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "62",
+        "clause": "3",
+        "point": null,
+        "pdf_page_1_based": 49,
+        "verbatim_span": "The notice shall be made according to Form No. 02/PLIV provided in\nAppendix IV to this Decree.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "145-2020-ND-CP-en-009",
+    "question": "Two teams take turns working at the same position within a 24-hour day. Each shift lasts eight hours, the interval between consecutive shifts is 30 minutes, and one employee works four hours during statutory night working hours. Is the employee entitled to a paid mid-shift break of at least 45 consecutive minutes? If the break occurs during overtime, should it be included in the monthly or annual overtime total used to check the statutory limits?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "Yes. The arrangement meets the consecutive-shift conditions because each shift is at least six hours and the interval between shifts is no more than 45 minutes. An employee working at least six hours in a day with at least three hours at night is entitled to a break of at least 45 consecutive minutes. This break is included in paid working time. It must be deducted when calculating the monthly or annual overtime total for checking the statutory limits.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "multi_hop",
+      "cross_reference",
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "63",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 49,
+        "verbatim_span": "Organization of shift-based work means the arrangement of at least 2\npersons or 2 groups of persons to take turns working in the same position in a\nday (24 consecutive hours).",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "63",
+        "clause": "3",
+        "point": null,
+        "pdf_page_1_based": 49,
+        "verbatim_span": "Cases of organization of consecutive shift-based work for entitlement to\nthe break in the middle of working time specified in Clause 1, Article 109 of the\nLabor Code are cases of organization of shift-based work under Clause 2 of this\nArticle, provided these working shifts meet the following conditions:",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "63",
+        "clause": "3",
+        "point": "a",
+        "pdf_page_1_based": 49,
+        "verbatim_span": "Employees work for 6 or more hours in each shift;",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "63",
+        "clause": "3",
+        "point": "b",
+        "pdf_page_1_based": 49,
+        "verbatim_span": "The interval between 2 consecutive working shifts must not exceed 45\nminutes.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "64",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 49,
+        "verbatim_span": "The break of at least 45 consecutive minutes in the middle of working\ntime specified in Clause 1, Article 109 of the Labor Code shall be applied to\nemployees who work for 6 or more hours in a day, including at least 3 hours of\nworking during the night working hours specified in Article 106 of the Labor\nCode.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "64",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 49,
+        "verbatim_span": "The period of break in the middle of working time to be included in\nworking time for cases of working in consecutive shifts specified in Clause 3,\nArticle 63 of this Decree must be at least 30 minutes or at least 45 minutes for\nthose working at night.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "58",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 46,
+        "verbatim_span": "Breaks in the middle of working time specified in Clause 2, Article 64 of\nthis Decree.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "60",
+        "clause": "5",
+        "point": null,
+        "pdf_page_1_based": 48,
+        "verbatim_span": "The time periods specified in Clause 1, Article 58 of this Decree shall be\nsubtracted when calculating the total number of overtime working hours in a\nmonth or a year serving ascertainment of the observance of Points b and c,\nClause 2, Article 107 of the Labor Code.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "145-2020-ND-CP-en-010",
+    "question": "An employee whose full-year annual leave entitlement is 12 days, with no seniority increment, completes two full months of probation and then continues working for the same employer for four full months. In a final partial month before leaving, the employee works 12 of the 22 agreed normal working days. There are no other absences or relevant leave periods. How many annual leave days has the employee earned?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "Seven days. The two probation months count because the employee continued working for the same employer. The final partial month counts as a full working month because 12 of 22 agreed normal working days is at least 50%. The total qualifying period is 2 + 4 + 1 = 7 months, so the annual leave entitlement is 12 / 12 x 7 = 7 days.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "multi_hop",
+      "conditional",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "65",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 50,
+        "verbatim_span": "The probation period, if the employee continues working for the\nemployer after the expiration of the probation period.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "66",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 50,
+        "verbatim_span": "The number of annual leave days of an employee who has worked for\nless than 12 months specified in Clause 2, Article 113 of the Labor Code shall be\ncalculated as follows: To add the number of annual leave days and the number of\nleave days increased based on working seniority (if any) then divide by 12\nmonths and multiply by the actual number of working months in the year.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "66",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 51,
+        "verbatim_span": "In case an employee has not yet worked for a full month, if the total\nnumber of working days and paid day-offs of the employee (leaves on public\nholidays, new year festivals, annual leaves and paid personal leaves under\nArticles 112, 113, 114 and 115 of the Labor Code) accounts for 50% or more of\nthe normal workdays in a month as agreed upon, such month shall be regarded as\n1 working month when calculating the number of annual leave days.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "145-2020-ND-CP-en-011",
+    "question": "What is the maximum validity period of a newly granted labor lease license?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "60 months.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "23",
+        "clause": "3",
+        "point": "a",
+        "pdf_page_1_based": 19,
+        "verbatim_span": "The maximum validity period of labor lease licenses is 60 months;",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "145-2020-ND-CP-en-012",
+    "question": "What is the ordinary statute of limitations for handling compensation when an employee damages the employer's tools or equipment?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "Six months from the date the employee causes the damage.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "72",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 56,
+        "verbatim_span": "The statute of limitations for handling of compensation for damage is 6\nmonths after an employee causes damage to or loses tools and equipment or\nloses assets of the employer or other assets assigned to him/her by the employer\nor commits other acts causing damage to the employer’s assets, or uses supplies\nin excess of the law-prescribed norms.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "145-2020-ND-CP-en-013",
+    "question": "Which authority must an employer notify when hiring or terminating the employment of a domestic worker, which notice forms apply, and what is the deadline?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "The employer must notify the commune-level People's Committee using Form No. 02/PLV for employment and Form No. 03/PLV for termination of employment, within 10 days after entering into or terminating the labor contract, respectively.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct",
+      "procedure"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "90",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 69,
+        "verbatim_span": "Employers shall send to People’s Committees of communes, wards and\ntownships (below referred to as commune-level People’s Committees) a notice\nof the employment of domestic workers and a notice of the termination of\nemployment of domestic workers, made according to Forms No. 02/PLV and\nNo. 03/PLV, respectively, provided in Appendix V to this Decree within 10 days\nafter entering into or terminating labor contracts.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "145-2020-ND-CP-en-014",
+    "question": "A company has exactly 100 female employees out of 350 total employees. Does it qualify as an employer that employs intensive female employees under the decree?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "No. With exactly 100 female employees, the applicable category requires female employees to account for at least 30% of the total workforce. The company's proportion is 100 / 350, or approximately 28.57%, which is below that threshold.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "74",
+        "clause": null,
+        "point": null,
+        "pdf_page_1_based": 57,
+        "verbatim_span": "Employers that employ intensive female employees are employers falling in\none of the following cases:",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "74",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 57,
+        "verbatim_span": "Employing between 10 female employees and fewer than 100 female\nemployees, of which the number of female employees makes up 50% or higher\nof the total employees.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "74",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 57,
+        "verbatim_span": "Employing between 100 female employees and fewer than 1,000 female\nemployees, of which the number of female employees makes up 30% or higher\nof the total employees.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "74",
+        "clause": "3",
+        "point": null,
+        "pdf_page_1_based": 57,
+        "verbatim_span": "Employing 1,000 or more female employees.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "145-2020-ND-CP-en-015",
+    "question": "A live-in domestic worker's agreed monthly job-based wage is VND 6,000,000. The employer proposes monthly accommodation expenses of VND 3,200,000. Under the decree's accommodation-expense limit, is that amount permitted, and what is the maximum?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "No. Monthly accommodation expenses agreed with the domestic worker must not exceed 50% of the job-based wage stated in the labor contract. The maximum is VND 6,000,000 x 50% = VND 3,000,000.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "89",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 67,
+        "verbatim_span": "The domestic worker and employer shall reach agreement on wage,\nbonus, and payment of wage and bonus in accordance with Chapter VI (except\nArticle 93) of the Labor Code, specifically, the domestic worker’s wage agreed\nupon in the labor contract under Clauses 1 and 2, Article 90 of the Labor Code\nincludes job-based wage, wage-based allowances and other additional amounts\n(if any). Job-based wage, including also accommodation expenses in case the\ndomestic worker lives together with the employer’s family (if any), must not be\nlower than the region-based minimum wage level announced by the\nGovernment. The employer and domestic worker shall agree on the latter’s\nmonthly accommodation expenses (if any), which must not exceed 50% of the\njob-based wage stated in the labor contract.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "145-2020-ND-CP-en-016",
+    "question": "An employer properly notifies all compulsory attendees of a labor disciplinary meeting at least five working days in advance. One compulsory attendee cannot attend at the notified time and place, and the employer and employee cannot agree on a change. Who decides the time and place, and may the meeting proceed if that attendee is absent?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "The employer decides the time and place when no agreement can be reached. The employer then holds the meeting at the notified time and place even if a compulsory attendee fails to confirm attendance or is absent, provided the applicable disciplinary procedure is followed.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "procedure"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "70",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 54,
+        "verbatim_span": "Within the statute of limitations for handling a breach of labor discipline\nprescribed in Clauses 1 and 2, Article 123 of the Labor Code, the employer shall\nhold a meeting about the handling of the breach of labor discipline as follows:",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "70",
+        "clause": "2",
+        "point": "a",
+        "pdf_page_1_based": 54,
+        "verbatim_span": "At least 5 working days before the meeting is held, the employer shall\nnotify the contents, time and place of the meeting, full name of the employee\nsubject to the handling of the breach, and the breach subject to the handling to\nthe compulsory attendances at the meeting as prescribed at Points b and c, Clause\n1, Article 122 of the Labor Code, ensuring that the latter receive the notice prior\nto the meeting;",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "70",
+        "clause": "2",
+        "point": "b",
+        "pdf_page_1_based": 54,
+        "verbatim_span": "After receiving the employer’s notice of the meeting, the compulsory\nattendances at the meeting prescribed at Points b and c, Clause 1, Article 122 of\nthe Labor Code shall confirm their attendance with the employer. In case one of\nthem cannot attend the meeting at the notified time and place, the employer and\nemployee shall reach agreement on the change of the meeting’s place and time;\nif no agreement can be reached, the employer shall decide on the meeting’s time\nand place;",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "70",
+        "clause": "2",
+        "point": "c",
+        "pdf_page_1_based": 54,
+        "verbatim_span": "The employer shall hold the meeting at the notified time and place\nmentioned at Points a and b of this Clause. In case one of the compulsory\nattendances at the meeting as prescribed at Points b and c, Clause 1, Article 122\nof the Labor Code fails to confirm his/her attendance or is absent, the employer\nshall still hold the meeting.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "145-2020-ND-CP-en-017",
+    "question": "A labor leasing enterprise has VND 1,250,000,000 left in its deposit account after funds are deducted under Article 19 to pay leased employees. How much must it add to restore the legally required deposit, by when, and what procedure follows if it misses the replenishment deadline?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "It must add VND 750,000,000 to restore the required VND 2,000,000,000 deposit, within 30 days after the withdrawal. If the enterprise fails to restore the deposit, the deposit-receiving bank must notify the provincial-level Department of Labor, Invalids and Social Affairs and the chairperson of the provincial-level People's Committee where the enterprise is headquartered within 30 days after the replenishment deadline expires. Within 15 days after receiving that notice, the Department must propose revocation of the enterprise's labor lease license to the chairperson.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "multi_hop",
+      "cross_reference",
+      "calculation",
+      "procedure"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "20",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 18,
+        "verbatim_span": "Within 30 days after withdrawing deposits for making payments in the\ncase specified at Point a or b, Clause 1, Article 18, and Article 19, of this Decree,\nleasing enterprises shall additionally pay deposits to ensure the deposit level\nspecified in Clause 2, Article 21 of this Decree.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "20",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 18,
+        "verbatim_span": "Within 30 days from the date of expiration of the time limit specified in\nClause 1 of this Article, if a leasing enterprise fails to additionally pay deposit to\nensure the law-required level, the deposit-receiving bank shall send a notice\nthereof to the provincial-level Department of Labor, Invalids and Social Affairs\nand chairperson of the provincial-level People’s Committee of the locality where\nthe leasing enterprise’s head office is located. Within 15 days after receiving the\ndeposit-receiving bank’s notice, the provincial-level Department of Labor,\nInvalids and Social Affairs shall propose to the provincial-level People’s\nCommittee chairperson the revocation of the leasing enterprise’s labor lease\nlicense under Clause 4, Article 28 of this Decree.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "21",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 19,
+        "verbatim_span": "A leasing enterprise has paid a deposit of VND 2,000,000,000 (two\nbillion).",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "145-2020-ND-CP-en-018",
+    "question": "A labor contract is declared wholly null and void because its signer lacked authority. The employee has worked for four full months at VND 4,000,000 per month, below an applicable statutory and collectively agreed wage of VND 5,000,000 per month. The wage clause does not affect other contract contents. If the parties re-sign the contract at the lawful monthly wage of VND 5,000,000, how much additional wage must the employer refund for the past four months?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "VND 4,000,000. Under Article 10, the parties re-sign the contract in accordance with law. Article 10(2)(b) refers back to Article 9(2) for unlawful terms that do not affect other contract contents. Article 9(2) requires the employer to refund the wage difference for the employee's actual working period. The difference is VND 1,000,000 per month, or (VND 5,000,000 - VND 4,000,000) x 4 = VND 4,000,000.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "multi_hop",
+      "cross_reference",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "10",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 11,
+        "verbatim_span": "When a labor contract is declared to be wholly null and void, the\nemployee and employer shall re-sign the labor contract in accordance with law.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "10",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 11,
+        "verbatim_span": "Rights, obligations and interests of the employee from the time he/she\nstarts working under the labor contract which is declared to be null and void to\nthe time the contract is re-signed shall be settled:",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "10",
+        "clause": "2",
+        "point": "b",
+        "pdf_page_1_based": 12,
+        "verbatim_span": "Under Clause 2, Article 9 of this Decree, if the contract’s contents on\nrights, obligations and interests of each party are illegal but do not affect other\ncontents of the contract;",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "9",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 11,
+        "verbatim_span": "Rights, obligations and interests of the two parties from the time the\nemployee starts working under the labor contract which is declared to be\npartially null and void to the time the contract is modified and supplemented\nshall be settled under the currently applied collective labor agreement or under\nlaw if such an agreement is not available.\n\nIn case the wage stated in the labor contract which is declared to be null and\nvoid is lower than that provided by the labor law and currently applied collective\nlabor agreement, the two parties shall re-agree on the wage level as provided by\nlaw while the employer shall determine the difference between the re-agreed\nwage and the wage stated in the labor contract which is declared null and void\nfor refunding to the employee an amount corresponding to his/her actual working\nperiod under such contract.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "145-2020-ND-CP-en-019",
+    "question": "A company with 120 employees selects eight employee representatives and three employer representatives, including its at-law representative, for workplace dialogues. At a regular dialogue, the employer's at-law representative and only five employee representatives attend. Are the selected numbers of representatives compliant, and what is the minimum number of employee representatives who must attend for the regular dialogue to proceed?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "The selected numbers are compliant with the prescribed numerical requirements: an employer must have at least three representatives including its at-law representative, and a workforce of 50 to fewer than 150 employees requires four to eight employee representatives. The regular dialogue cannot proceed with five of eight employee representatives, as attendance must be over 70% of the listed employee representatives. At least six of the eight must attend (6/8 = 75%), together with the employer's at-law representative or authorized person.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "multi_hop",
+      "cross_reference",
+      "conditional",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "38",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 31,
+        "verbatim_span": "For employers\n\nDepending on production, business and labor organization conditions, an\nemployer may decide on the number and composition of its/his/her\nrepresentatives to participate in dialogues, which must be at least 3 persons,\nincluding its/his/her at-law representative, and stated in regulations on grassroots\ndemocracy in the workplace.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "38",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 31,
+        "verbatim_span": "For employees",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "38",
+        "clause": "2",
+        "point": "a",
+        "pdf_page_1_based": 31,
+        "verbatim_span": "a2/ Between 4 persons and 8 persons, in case the employer has between 50\nemployees and under 150 employees;",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "38",
+        "clause": "3",
+        "point": null,
+        "pdf_page_1_based": 32,
+        "verbatim_span": "A list of representatives of employers and employees to participate in\ndialogues specified in Clauses 1 and 2 of this Article shall be drawn up at least\nonce every 2 years and publicly notified in the workplace. In the interval\nbetween two periods of determination of representatives to participate in\ndialogues, if any representative can no longer participate in dialogues, the\nemployer or each employees’ representative organization or employees’\nrepresentative group in dialogues shall consider and decide on replacement in its\nmembership and publicly notify it in the workplace.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "39",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 32,
+        "verbatim_span": "Regular dialogue participants are representatives of the two parties\nspecified in Clause 3, Article 38 of this Decree. The time, venue and method of\nholding a regular dialogue shall be determined by the two parties to suit practical\nconditions and conform to regulations on grassroots democracy in the workplace.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "39",
+        "clause": "4",
+        "point": null,
+        "pdf_page_1_based": 33,
+        "verbatim_span": "A regular dialogue may only be held when it is participated by the\nemployer’s at-law representative or authorized person and over 70% of total\nemployees’ representatives as specified in Clause 3, Article 38 of this Decree.\nDialogue proceedings shall be recorded in minutes bearing signatures of the at-\nlaw representative or authorized person of the employer and representatives of\nemployees’ representative organizations (if any) and of employees’\nrepresentative groups in dialogues (if any).",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "145-2020-ND-CP-en-020",
+    "question": "An employer has exactly 1,000 female employees and designates a restroom with a refrigerator as the only place for pumping and storing breast milk. An employee nursing a ten-month-old child also asks for a daily break to pump milk. Is the room adequate under the decree, and what paid break must the employee be given?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "No. An employer with 1,000 or more female employees must arrange a breastfeeding, breast milk pumping and storage room in the workplace. The room must be a private, conveniently located space other than a bathroom or restroom, equipped with electricity, water, tables, chairs, hygienic refrigerators and fans or air conditioning, and shielded from intrusion and view. An employee nursing a child under 12 months is entitled to a 60-minute paid break per day during working hours.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "multi_hop",
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "76",
+        "clause": null,
+        "point": null,
+        "pdf_page_1_based": 57,
+        "verbatim_span": "A room for breast milk pump and storage means a private space, other than\na bathroom or restroom, that is equipped with electricity, water, tables, chairs,\nhygienic refrigerators, and fans or air conditioners; and arranged in a place\nconvenient for use, and shielded from intrusion and view of coworkers and the\npublic so that female employees can breastfeed her baby or pump and store\nbreast milk.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "80",
+        "clause": "5",
+        "point": null,
+        "pdf_page_1_based": 60,
+        "verbatim_span": "Employers are encouraged to arrange a room for breast milk pump and\nstorage suitable to practical conditions in the workplace, female employees’\nneeds and their capacity. An employer that employs 1,000 or more female\nemployees shall arrange a room for breast milk pump and storage in the\nworkplace.",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      },
+      {
+        "document_id": "145-2020-ND-CP",
+        "variant_id": "145-2020-ND-CP-en",
+        "article": "80",
+        "clause": "4",
+        "point": "a",
+        "pdf_page_1_based": 60,
+        "verbatim_span": "A female employee in the period of nursing a child under 12 months old\nis entitled to a 60-minute break per day during working hours to breastfeed,\npump and store breast milk and rest with full pay as stated in the labor contract;",
+        "source_url": "https://apolatlegal.com/wp-content/uploads/2025/04/Decree-145-2020-ND-CP.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  }
+]

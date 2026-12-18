@@ -1,0 +1,5563 @@
+{
+  "document_id": "148-2018-ND-CP",
+  "variant_id": "148-2018-ND-CP-vi",
+  "language": "vi",
+  "legal_role": "original_vi",
+  "source_path": "raw/148-2018-ND-CP/vi/148.signed.pdf",
+  "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/10/148.signed.pdf",
+  "source_sha256": "8e84dca126f256d1e05681bf2e98c42a905bb7176fa03e84d796bf65fe53cce5",
+  "extraction_method": "pymupdf_ocr",
+  "page_count": 7,
+  "units": [
+    {
+      "unit_type": "line",
+      "content": "le",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          72.48,
+          3.6,
+          120.5,
+          31.23
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Ký bởi: Cổng Thông tin điện tửChính phủ",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          151.2,
+          3.6,
+          291.06,
+          31.23
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Email: thongtinchinhphu@chinhphu.vn",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          151.2,
+          12.96,
+          284.18,
+          22.33
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Cơ quan: Văn phòng Chính phủ",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          150.72,
+          21.84,
+          257.16,
+          38.66
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "____ fdir0amnnwrarnmmi_ Lhời gian ký: 25.10.2018 10:56:23 +07:00",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          50.4,
+          21.84,
+          287.49,
+          38.66
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "—.-—",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 6,
+        "bbox": [
+          533.28,
+          30.24,
+          551.43,
+          37.69
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "¬",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 7,
+        "bbox": [
+          67.2,
+          55.2,
+          101.23,
+          76.1
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Ti",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 8,
+        "bbox": [
+          519.84,
+          55.2,
+          554.71,
+          76.1
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "CHÍNH PHỦ",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          166.8,
+          104.64,
+          232.23,
+          117.61
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "CỘNG HÒA XÃ HỘI CHỦNGHĨA VIỆT NAM",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          282.48,
+          104.64,
+          519.55,
+          117.61
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "————",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          181.44,
+          119.76,
+          217.91,
+          133.69
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Độc lập - Tựdo - Hạnh phúc",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          324.72,
+          119.76,
+          475.94,
+          133.69
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Số: 148/2018/NĐ-CP",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          150.72,
+          144.72,
+          248.35,
+          159.37
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Hà Nội, ngày 24 tháng 10 năm 2018",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          310.56,
+          144.72,
+          490.28,
+          159.37
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Ngày: 251.40 |2 ơi",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          111.36,
+          197.52,
+          170.34,
+          215.54
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "§.",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          179.52,
+          197.52,
+          180.42,
+          215.54
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "NGHỊĐỊNH",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          291.84,
+          197.52,
+          359.28,
+          215.54
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Sửa đổi, bốsung một sốđiều của Nghịđịnh số05/2015/NĐ-CP",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          165.84,
+          215.76,
+          485.21,
+          230.9
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "ngày 12 tháng 01 năm 2015 của Chính phủquy định chỉtiêt và",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          164.64,
+          231.12,
+          486.6,
+          246.01
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "hướng dẫn thi hành một sốnội dung của Bộluật lao động",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 6,
+        "bbox": [
+          179.52,
+          244.8,
+          475.4,
+          257.53
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Căn cứLuật tổchức Chỉnh phủngày 19 tháng 6 năm 2015;",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          158.64,
+          295.92,
+          451.89,
+          309.13
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Căn cứBộluật lao động ngày 18 tháng 6 năm 2012;",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          158.64,
+          321.36,
+          417.21,
+          333.13
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "'Theo đềnghịcủa Bộtrưởng BộLao động - Thương bình và Xã hội,",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 7,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          154.8,
+          341.76,
+          490.42,
+          357.38
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "-",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          96.48,
+          366.48,
+          98.08,
+          384.26
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Chính phủban hành Nghịđịnh sửa đổi, bổSung một sốđiểu của Nghị",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          158.88,
+          366.48,
+          519.27,
+          384.26
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "định số05/2015/NĐ-CP ngày 12 tháng 01 năm 2015 của Chính phủquy định",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          133.68,
+          382.56,
+          518.93,
+          397.7
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "chỉtiết và hướng dân thi hành một sô nội dung của Bộluật lao động.",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          133.68,
+          396.48,
+          472.3,
+          408.97
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Điều 1. Sửa đối, bổsung một sốđiều của Nghịđịnh số05/2015/NĐ-CP",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          158.64,
+          442.08,
+          518.96,
+          457.7
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "ngày 12 tháng 01 năm 2015 của Chính phủquy định chỉtiệt và hướng",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          134.4,
+          458.16,
+          519.24,
+          471.37
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "dẫn thi hành một sốnội dung của Bộluật lao động",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          134.4,
+          471.12,
+          398.02,
+          484.57
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "1. Sửa đổi Khoản 1 Điều 3 như sau:",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          160.32,
+          494.64,
+          333.48,
+          506.41
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "“1, Người giao kết hợp đồng lao động bên phía người sửdụng lao động",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 11,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          159.36,
+          518.4,
+          519.91,
+          532.57
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "là người thuộc một trong các trường hợp sau:",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 11,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          134.64,
+          533.52,
+          356.1,
+          546.49
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": ":",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 12,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          448.8,
+          572.4,
+          449.52,
+          572.88
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "a) Người đại diện theo pháp luật quy định tại điều lệcủa doanh nghiệp,",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 13,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          159.6,
+          555.36,
+          519.8,
+          570.74
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "hợp tác xã;",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 13,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          134.64,
+          573.6,
+          188.14,
+          584.89
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "b) Người đứng đầu cơ quan, đơn vị, tổchức có tư cách pháp nhân theo",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 14,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          159.6,
+          593.76,
+          520.42,
+          608.9
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "quy định của pháp luật;",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 14,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          135.36,
+          611.04,
+          250.2,
+          623.05
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "c) Người được các thành viên của hộgia đình, tổhợp tác, tổchức khác",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 15,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          160.32,
+          630.96,
+          521.21,
+          648.02
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": ":",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 15,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          554.16,
+          630.96,
+          556.55,
+          648.02
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "_ không có tựcách pháp nhân ủy quyên làm người đại điện theo quy định của.",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 16,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          123.84,
+          646.56,
+          527.4,
+          662.9
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "-",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 16,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          538.8,
+          646.56,
+          539.21,
+          662.9
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "pháp luật;",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 16,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          135.6,
+          663.84,
+          183.14,
+          674.89
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": ".",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 16,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          376.56,
+          663.84,
+          377.72,
+          674.89
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "đ) Cá nhân trực tiếp sửdụng lao động;",
+      "source_locator": {
+        "pdf_page_1_based": 1,
+        "pdf_block_1_based": 17,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          160.8,
+          684.72,
+          349.22,
+          698.89
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "2",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          338.4,
+          54.96,
+          343.17,
+          64.33
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "\"",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          524.16,
+          54.96,
+          541.9,
+          64.33
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "e) Người được người đại diện theo pháp luật quy định tại Điểm a hoặc",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          174.0,
+          90.48,
+          531.92,
+          104.17
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "người đứng đầu cơ quan, đơn vị, tổchức quy định tại Điêm b Khoản này ủy",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          148.8,
+          104.16,
+          532.04,
+          120.02
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "quyền bằng văn bản vềviệc giao kết hợp đồng lao động.”",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          149.04,
+          119.04,
+          429.91,
+          134.18
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "2. Sửa đổi Khoản 6, Khoản 7, Khoản 8 và Khoản 9 Điều 4 như sau:",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          173.52,
+          144.96,
+          503.04,
+          158.17
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "“6. Chếđộnâng bậc, nâng lương: theo nội dung thỏa thuận của hai bên",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          173.04,
+          170.16,
+          531.13,
+          196.11
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "vềđiều kiện, thời gian, mức tiền lương sau khi nâng bậc, nâng lương hoặc",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          148.08,
+          170.16,
+          530.91,
+          201.14
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "thỏa thuận thực hiện theo quy chê của người sửdụng lao động, thỏa ước lao",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          147.84,
+          202.56,
+          530.81,
+          215.53
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "động tập thê.",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          147.84,
+          217.44,
+          210.24,
+          228.97
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "7. Thời giờlàm việc, thời giờnghỉngơi: theo nội dung thỏa thuận của",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          172.56,
+          242.16,
+          530.7,
+          256.33
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "hai bên hoặc thỏa thuận thực hiện theo nội quy lao động, quy chếcủa người",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          147.12,
+          258.0,
+          530.15,
+          273.14
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "sửdụng lao động, thỏa ước lao động tập thểvà theo quy định của pháp luật.",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          147.12,
+          272.16,
+          517.41,
+          286.81
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "8. Trang bịbảo hộlao động cho người lao động: theo nội quy lao động,",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          171.84,
+          298.08,
+          529.44,
+          312.49
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "quy chếcủa người sửdụng lao động, thỏa ước lao động tập thểvà theo quy",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          146.64,
+          310.56,
+          529.77,
+          327.86
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "định của pháp luật vềan toàn, vệsinh lao động.",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          146.16,
+          326.4,
+          378.31,
+          341.05
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "9. Bảo hiểm xã hội, bảo hiểm thất nghiệp và bảo hiểm y tế: theo quy",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 7,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          170.88,
+          351.36,
+          528.84,
+          378.51
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "định của pháp luật vềlao động, bảo hiểm xã hội, bảo hiểm thất nghiệp và bảo",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 7,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          145.68,
+          351.36,
+          528.72,
+          391.22
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "hiểmy tế.”",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 7,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          145.44,
+          366.48,
+          198.51,
+          394.82
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "3. Sửa đôi Khoản 2 Điều 6 như sau:",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          169.92,
+          406.08,
+          344.28,
+          418.33
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "“2. Khi người sửdụng lao động không có nhu cầu hoặc người lao động",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          169.68,
+          433.44,
+          528.0,
+          448.82
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "cao tuôi không có đủsức khỏe thì hai bên thỏa thuận chấm dứt hợp đồng lao",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          144.72,
+          448.32,
+          527.93,
+          463.46
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "động.”",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          144.48,
+          462.0,
+          176.36,
+          474.97
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": ":",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          363.6,
+          462.0,
+          365.48,
+          474.97
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "4. Bồsung Khoản 4 Điều 13 như sau:",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          168.72,
+          486.24,
+          352.44,
+          499.93
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "“4. Việc thông báo cho cơ quan quản lý nhà nước vềlao động cấp tỉnh",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 11,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          168.48,
+          513.84,
+          527.01,
+          536.9
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "theo",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 11,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          143.04,
+          513.84,
+          163.78,
+          536.9
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "quy định tại Khoản 3 Điều 44 của Bộluật lao động phải bằng văn bản",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 11,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          168.72,
+          528.96,
+          526.96,
+          552.02
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "với những nội dung chủyếu sau:",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 11,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          142.8,
+          528.96,
+          307.19,
+          555.85
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "a) Tên, địa chỉcủa người sửdụng lao động và người đại diện theo pháp",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 12,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          167.76,
+          569.04,
+          526.7,
+          594.27
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "luật của người sửdụng lao động:",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 12,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          142.8,
+          569.04,
+          303.19,
+          596.89
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "_b) Tổng sốlao động; sốlao động phải thôi việc;",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 13,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          161.52,
+          607.2,
+          401.45,
+          623.06
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "c) Lý do người lao động thôi việc;",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 14,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          166.8,
+          634.8,
+          334.06,
+          647.29
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "l",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 14,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          369.36,
+          634.8,
+          370.05,
+          647.29
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": ".",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 14,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          532.32,
+          634.8,
+          533.01,
+          647.29
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "đ) Thời điểm người lao động thôi việc;",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 15,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          166.56,
+          658.08,
+          356.29,
+          672.97
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "đ) Sốtiền phải chỉtrảtrợcấp mắt việc làm.”",
+      "source_locator": {
+        "pdf_page_1_based": 2,
+        "pdf_block_1_based": 16,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          165.84,
+          683.04,
+          383.71,
+          698.42
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "5. Sửa đối Khoản 3 Điều 14 như sau:",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          158.64,
+          104.16,
+          337.8,
+          115.93
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "__",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          138.96,
+          143.76,
+          140.86,
+          145.92
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "“3. Thời gian làm việc đểtính trợcấp thôi việc, trợcấp mắt việc làm là",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          158.4,
+          129.6,
+          517.09,
+          143.53
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "tông thời gian người lao động đã làm việc thực tếcho người sửdụng lao động",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          133.2,
+          144.48,
+          516.79,
+          158.65
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "trừđi thời gian người lao động đã tham gia bảo hiểm thất nghiệp theo quy",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          133.2,
+          159.12,
+          516.37,
+          172.81
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "định của pháp luật và thời gian làm việc đã được người sửdụng lao động chi",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          133.44,
+          175.44,
+          516.42,
+          187.45
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "trảtrợcấp thôi việc, trợcấp mắt việc làm trước đó (nếu có). Trong đó:",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 6,
+        "bbox": [
+          132.96,
+          188.16,
+          476.55,
+          201.61
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "a) Thời gian người lao động đã làm việc thực tếcho người sửdụng lao",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          158.16,
+          212.88,
+          515.83,
+          226.81
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "động bao gồm: thời gian người lao động đã làm việc thực tếcho người sử",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          133.2,
+          227.76,
+          516.46,
+          241.21
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "dụng lao động theo hợp đồng lao động: thời gian được người sửdụng lao",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          133.2,
+          242.16,
+          516.0,
+          255.85
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "động cửđi học; thời gian nghỉhưởng chếđộốm đau, thai sản theo quy định",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          133.2,
+          256.56,
+          516.25,
+          271.21
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "_",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          528.24,
+          256.56,
+          528.9,
+          271.21
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "của pháp luật vềbảo hiểm xã hội; thời gian nghỉviệc đểđiều trị, phục hồi",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 6,
+        "bbox": [
+          133.2,
+          271.2,
+          516.17,
+          285.37
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "chức năng lao động khi bịtai nạn lao động, bệnh nghềnghiệp mà được người",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 7,
+        "bbox": [
+          132.96,
+          285.6,
+          516.22,
+          299.53
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "sửdụng lao động trảlương theo quy định của pháp luật vềan toàn, vệsinh lao",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 8,
+        "bbox": [
+          133.2,
+          300.24,
+          515.88,
+          314.65
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "động; thời gian nghỉhàng tuần theo Điều 110, nghỉviệc hưởng nguyên lương",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 9,
+        "bbox": [
+          132.96,
+          315.12,
+          516.38,
+          328.57
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "theo Điều 111, Điều 112, Điều 115 và Khoản 1 Điều 116 của Bộluật lao",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 10,
+        "bbox": [
+          132.72,
+          329.52,
+          516.08,
+          342.49
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "động: thời gian nghỉviệc đểhoạt động công đoàn theo quy định của pháp luật",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 11,
+        "bbox": [
+          132.96,
+          344.16,
+          516.3,
+          357.85
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "vềcông đoàn; thời gian nghỉviệc đểthực hiện nghĩa vụcông dân theo quy",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 12,
+        "bbox": [
+          132.48,
+          358.56,
+          516.18,
+          372.01
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": ",",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          97.68,
+          373.92,
+          98.82,
+          386.65
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "định của pháp luật mà được người sửdụng lao động trảlương; thời gian phải",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          132.96,
+          373.92,
+          516.24,
+          386.65
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "ngừng việc, nghỉviệc không do lỗi của người lao động: thời gian bịtạm đình",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          132.48,
+          387.84,
+          516.38,
+          401.29
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "chỉcông việc theo Điều 129 của Bộluật lao động.",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          132.96,
+          402.0,
+          377.04,
+          415.45
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "b) Thời gian người lao động đã tham gia bảo hiểm thất nghiệp bao gồm:",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          157.44,
+          426.0,
+          515.38,
+          440.41
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Thời gian người sửdụng lao động đã đóng bảo hiểm thất nghiệp, thời gian",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          132.48,
+          440.64,
+          516.23,
+          454.81
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "được tính là thời gian đã đóng bảo hiểm thất nghiệp theo quy định của pháp",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          132.96,
+          455.28,
+          516.25,
+          468.97
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "luật vềbảo hiểm thất nghiệp, thời gian người sửdụng lao động đã chỉtrảcùng",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          132.96,
+          470.16,
+          516.85,
+          483.61
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "lúc với kỳtrảlương của người lao động một khoản tiền tương đương với mức",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          132.96,
+          484.08,
+          516.36,
+          498.25
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "đóng bảo hiểm thất nghiệp theo quy định của pháp luật vềlao động, bảo hiểm",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 6,
+        "bbox": [
+          132.48,
+          498.24,
+          516.43,
+          512.65
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "thất nghiệp;",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 7,
+        "bbox": [
+          132.96,
+          514.08,
+          189.89,
+          527.29
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "c) Thời gian làm việc đểtính trợcấp thôi việc, trợcấp mắt việc làm của",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          157.68,
+          537.36,
+          517.12,
+          552.25
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "người lao động được tính theo năm (đủ12 tháng); trường hợp có tháng lẻthì",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          132.96,
+          554.4,
+          516.91,
+          566.65
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "từđủ01 tháng đến dưới 06 tháng được tính bằng 1/2 năm; từđủ06 tháng trở",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          132.96,
+          567.36,
+          517.4,
+          581.05
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "lên được tính bằng 01 năm làm việc.”",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          133.2,
+          582.48,
+          316.68,
+          595.69
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": ":",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          526.8,
+          582.48,
+          527.26,
+          595.69
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "6. Bãi bỏKhoản 5 Điều 14.",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 7,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          158.16,
+          606.96,
+          291.98,
+          618.25
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "7. Sửa đổi Khoản 6 Điều 14 như sau:",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          158.16,
+          631.68,
+          338.7,
+          644.41
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "càNG",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          387.36,
+          631.68,
+          413.05,
+          644.41
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "cư",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          427.92,
+          631.68,
+          433.9,
+          644.41
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "¬",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          503.04,
+          631.68,
+          527.46,
+          644.41
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "“5, Kinh phí chỉtrảtrợcấp thôi việc, trợcấp mất việc làm được hạch",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          157.2,
+          656.16,
+          518.01,
+          670.81
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "z",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          558.96,
+          656.16,
+          561.81,
+          670.81
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "toán vào chịphí sản xuất, kinh doanh hoặc kinh phí hoạt động của người sử",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          133.2,
+          671.28,
+          518.36,
+          685.21
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "dụng lao động.”",
+      "source_locator": {
+        "pdf_page_1_based": 3,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          133.44,
+          689.04,
+          211.98,
+          700.09
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "ˆ",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          300.0,
+          80.88,
+          301.2,
+          81.36
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "4",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          317.76,
+          68.16,
+          322.79,
+          76.09
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": ",",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          537.36,
+          68.16,
+          540.92,
+          76.09
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "8. Bồsung Điều 14a sau Điều 14 như sau:",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          140.88,
+          105.6,
+          361.59,
+          120.98
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "“Điều 14a. Thời hạn thanh toán quyền lợi của người sửdụng lao",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          140.64,
+          129.6,
+          526.71,
+          147.14
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "động và người lao động khi chấm dứt hợp đồng lao động",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          114.24,
+          145.44,
+          431.42,
+          160.33
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Trong thời hạn 07 ngày làm việc, kểtừngày chấm dứt hợp đồng lao",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          140.64,
+          167.76,
+          526.86,
+          184.1
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "động, người sửdụng lao động và người lao động có trách nhiệm thanh toán",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          114.48,
+          185.52,
+          527.62,
+          202.34
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "đầy đủcác khoản có liên quan đền quyên lợi của môi bên. Trường hợp đặc",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          114.24,
+          199.44,
+          527.4,
+          216.02
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "biệt, thời hạn thanh toán có thê kéo dài nhưng không được quá 30 ngày, kê từ",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          114.24,
+          216.0,
+          527.7,
+          231.14
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "-",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          43.2,
+          228.96,
+          44.37,
+          243.61
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "ngày chấm dứt hợp đồng lao động, thuộc một trong các trường hợp sau:",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          114.24,
+          228.96,
+          491.4,
+          243.61
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "1. Người sửdụng lao động không phải là cá nhân chấm dứt hoạt động:",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          142.08,
+          252.72,
+          511.85,
+          267.86
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "2. Người sửdụng lao động hoặc người lao động gặp thiên tai, hỏa hoạn,",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 7,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          140.64,
+          279.36,
+          526.43,
+          305.55
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "địch họa hoặc dịch bệnh truyền nhiễm nguy hiểm;",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 7,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          114.24,
+          279.36,
+          376.7,
+          306.49
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "3. Người sửdụng lao động thay đổi cơ cấu, công nghệhoặc lý do kinh tế",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          140.64,
+          316.08,
+          527.4,
+          342.51
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "theo Điều 44 của Bộluật lao động hoặc sáp nhập, hợp nhât, chia, tách doanh",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          113.76,
+          316.08,
+          528.18,
+          349.7
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "nghiệp, hợp tác xã, chuyên quyên sởhữu, quyên sửdụng tài sản theo Điêu 45",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          113.76,
+          348.0,
+          526.29,
+          360.49
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "của Bộluật lao động.”",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          113.76,
+          362.88,
+          231.36,
+          374.41
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "9. Sửa đổi Khoản 2 Điều 26 như sau:",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          140.4,
+          383.04,
+          334.9,
+          396.25
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Ộ",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          522.96,
+          383.04,
+          524.61,
+          396.25
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "“2. Tiền lương làm căn cứđểtrảcho người lao động trong ngày nghỉ",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          139.92,
+          405.6,
+          526.64,
+          437.07
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "hãng năm tại Điêu 111; ngày nghỉhẳng năm tăng thêm theo thâm niên làm",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          113.04,
+          405.6,
+          526.74,
+          450.99
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "việc tại Điêu I12; ngày nghỉ",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          113.28,
+          425.04,
+          285.98,
+          454.82
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "lê, tết tại Điêu 115 và ngày nghỉviệc riêng có",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          272.4,
+          439.2,
+          526.79,
+          468.75
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "hưởng lương tại Khoản | Điêu 116 của Bộluật lao động là tiên lương theo",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          113.04,
+          439.2,
+          525.84,
+          481.23
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "hợp đông lao động chia cho sô ngày làm việc bình thường trong tháng theo",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 6,
+        "bbox": [
+          113.04,
+          454.8,
+          526.05,
+          484.58
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "quy định của người sửdụng lao động, nhân với sô ngày người lao động nghỉ",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 7,
+        "bbox": [
+          113.04,
+          483.84,
+          526.25,
+          498.49
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "hãng năm, nghỉhăng năm tăng thêm theo thâm niên làm việc, nghỉlễ, tết,",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 8,
+        "bbox": [
+          112.8,
+          498.24,
+          526.03,
+          512.17
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "nghỉviệc riêng có hưởng lương.”",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 9,
+        "bbox": [
+          112.8,
+          513.6,
+          287.38,
+          525.85
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "10. Bốsung Điều 26a sau Điều 26 như sau:",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 11,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          140.64,
+          534.48,
+          367.62,
+          549.13
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "“Điều 26a. Tiền lương làm căn cứbồi thường khi đơn phương chấm",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 12,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          139.2,
+          558.48,
+          525.51,
+          576.02
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "dứt hợp đồng lao động trái pháp luật",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 12,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          112.8,
+          576.48,
+          320.92,
+          590.41
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Tiền lương làm căn cứbồi thường khi đơn phương chấm dứt hợp đồng",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 13,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          138.96,
+          597.36,
+          525.72,
+          629.55
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "lao động trái pháp luật theo quy định tại Khoản 5 Điêu 42 hoặc Khoản 2",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 13,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          112.56,
+          597.36,
+          525.79,
+          631.22
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "|",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 13,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          45.6,
+          615.12,
+          45.76,
+          631.22
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Điêu 43 của Bộluật lao động là tiên lương theo hợp đồng lao động tại thời",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 13,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          112.56,
+          629.76,
+          525.68,
+          646.1
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "điêm người sửdụng lao động hoặc người lao động đơn phương chấm dứt hợp",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 13,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          112.08,
+          644.4,
+          525.82,
+          659.29
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "đông lao động trái pháp luật.”",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 13,
+        "pdf_line_1_based": 6,
+        "bbox": [
+          112.08,
+          659.28,
+          269.19,
+          672.25
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "11. Sửa đổi Khoản 2, Khoản 3 Điều 28 nhưsau:",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 14,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          139.68,
+          681.36,
+          392.09,
+          695.77
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": ".",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 14,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          422.64,
+          681.36,
+          423.36,
+          695.77
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "`",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 14,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          528.24,
+          681.36,
+          534.43,
+          695.77
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "“2. Khi nhận được đầy đủhỗ-sơ đăng ký nội quy.lao động,Cơ:quan quản",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 15,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          138.24,
+          705.84,
+          525.8,
+          734.19
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "lý nhà nước vềlao động câp tỉnh xác nhận ngày, tháng, năm tiếp nhận hồsơ",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 15,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          111.84,
+          705.84,
+          526.08,
+          737.78
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "_..",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 15,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          539.28,
+          721.2,
+          548.47,
+          737.78
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "đăng ký nội quy lao đông của người sửdung lao đông.",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 15,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          111.84,
+          737.28,
+          399.42,
+          748.09
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "\"¬",
+      "source_locator": {
+        "pdf_page_1_based": 4,
+        "pdf_block_1_based": 15,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          561.36,
+          737.28,
+          572.81,
+          748.09
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": ": °",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          67.68,
+          59.76,
+          87.83,
+          75.37
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "`",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          101.76,
+          59.76,
+          102.71,
+          74.41
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Ề",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          324.0,
+          59.76,
+          328.32,
+          74.41
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "3. Trong thời hạn 07 ngày làm việc, kếtừngày nhận được hồsơ đăng ký",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          159.12,
+          101.76,
+          517.43,
+          126.74
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "nội quy lao động, trường hợp nội quy lao động có quy định trái với pháp luật",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          133.92,
+          101.76,
+          517.25,
+          138.98
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "thì cơ quan quản lý nhà nước vệlao động cấp tỉnh thông báo cho người sử",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          133.92,
+          116.4,
+          517.42,
+          146.18
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "dụng lao động biết và hướng dẫn người sửdụng lao động sửa đổi, bổsung và",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          133.92,
+          144.72,
+          517.14,
+          160.34
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "đăng ký lại nội quy lao động.”",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          133.44,
+          159.6,
+          281.31,
+          171.85
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "|",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          120.72,
+          179.76,
+          120.96,
+          180.48
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "12. Sửa đổi Điều 30 như sau:",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          159.12,
+          182.64,
+          300.0,
+          194.65
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "\"",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          405.36,
+          182.64,
+          420.96,
+          194.65
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "“Điều 30. Trình tựxửlý kỷluật lao động",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          157.44,
+          207.12,
+          369.22,
+          222.01
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Trình tựxửlý kỷluật lao động tại Điều 123 của Bộluật lao động được",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          157.2,
+          233.04,
+          515.57,
+          247.93
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "quy định như sau:",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          132.48,
+          248.64,
+          219.67,
+          259.45
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "1.Khi phát hiện người lao động có hành vi vi phạm kỷluật lao động tại",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          158.16,
+          273.6,
+          515.2,
+          295.7
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "thời",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          132.0,
+          273.6,
+          150.55,
+          295.7
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "điêm xảy ra hành vi vi phạm, người sửdụng lao động tiên hành lập biên",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          155.28,
+          287.04,
+          515.19,
+          309.14
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "bản vi phạm, thông báo đên tô chức đại diện tập thê lao động tại cơ sở; cha,",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          132.0,
+          287.04,
+          514.85,
+          315.13
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "mẹhoặc người đại diện theo pháp luật trong trường hợp người lao động là",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          131.52,
+          314.64,
+          515.64,
+          328.33
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "người dưới 18 tuôi đê tiên hành họp xửlý kỷluật lao động.",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 6,
+        "bbox": [
+          131.52,
+          328.32,
+          421.15,
+          340.81
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "r",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 7,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          94.8,
+          352.32,
+          96.44,
+          366.01
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "2. Trường hợp người sửdụng lao động phát hiện hành vi vi phạm kỷ",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 7,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          156.24,
+          352.32,
+          514.98,
+          366.01
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "luật lao động sau thời điêm hành vi phạm đã xảy ra, có đủcăn cứchứng",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 7,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          131.52,
+          365.52,
+          514.99,
+          379.45
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": ", minh được lỗi của người lao động và trong thời hiệu xửlý kỷluật thì thực",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          120.96,
+          377.28,
+          514.8,
+          392.65
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "hiện như sau:",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          131.04,
+          392.88,
+          195.73,
+          403.45
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "|",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          549.12,
+          408.96,
+          549.6,
+          409.44
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": ":",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          73.92,
+          416.88,
+          74.63,
+          432.74
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "a) Người sửdụng lao động thông báo nội dung, thời gian, địa điểm cuộc",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          155.52,
+          416.88,
+          514.49,
+          432.74
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "họp xửlý kỷluật lao động đên thành phân tham dựquy định tại điểm b, c",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          130.8,
+          430.8,
+          514.8,
+          444.01
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "khoản I Điều 123 của Bộluật lao động, đảm bảo các thành phân này nhận",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          130.56,
+          444.24,
+          514.66,
+          458.65
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "được thông báo trước khi diễn ra cuộc họp và tiên hành cuộc họp xửlý ký luật",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          130.8,
+          457.68,
+          514.77,
+          472.33
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "lao động khi có sựtham gia của các thành phân thông báo.",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 6,
+        "bbox": [
+          130.32,
+          471.6,
+          417.27,
+          483.85
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "b) Khi nhận được thông báo của người sửdụng lao động, trong thời hạn",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 11,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          155.04,
+          495.6,
+          513.87,
+          517.7
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": ":",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 11,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          545.04,
+          495.6,
+          545.48,
+          517.7
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "tôi đa 03 ngày làm việc kê từngày nhận được thông báo, thành phân tham dự",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 11,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          130.08,
+          495.6,
+          513.96,
+          523.69
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "quy định tại điêm b, c khoản I Điêu 123 của Bộluật lao động phải xác nhận",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 11,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          130.32,
+          522.96,
+          513.87,
+          535.93
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "tham dựcuộc họp. Trường hợp không tham dựphải thông báo cho người sử",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 11,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          129.84,
+          536.88,
+          514.32,
+          549.85
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "dụng lao động và nêu rõ lý do.",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 11,
+        "pdf_line_1_based": 6,
+        "bbox": [
+          130.08,
+          550.32,
+          279.07,
+          561.61
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "_ Trường hợp một trong các thành phần quy định tại điểm b, c khoản 1",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 12,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          143.28,
+          572.88,
+          512.36,
+          587.77
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Điều 123 của Bộluật lao động không xác nhận tham dựcuộc họp, hoặc nêu lý",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 12,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          129.84,
+          588.0,
+          513.77,
+          603.62
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "do không chính đáng, hoặc đã xác nhận tham dựnhưng không đên họp thì",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 12,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          129.84,
+          601.92,
+          513.65,
+          616.09
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "người sửdụng lao động vân tiên hành xửlý ký luật lao động.",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 12,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          129.36,
+          616.08,
+          429.51,
+          628.81
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "3. Cuộc họp xửlý kỷluật lao động phải được. lập thành biên bản và được...",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 13,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          154.32,
+          635.04,
+          539.88,
+          653.3
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": ":",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 13,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          556.56,
+          635.04,
+          558.2,
+          653.3
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "thông qua các thành viên tham dựtrước khi kêt thúc cuộc họp. Biên bản phải",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 13,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          129.12,
+          654.96,
+          513.68,
+          667.45
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": ":",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 13,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          521.28,
+          654.96,
+          521.97,
+          667.45
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "có đầy đủchữký của các thành viên tham",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 13,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          129.36,
+          666.72,
+          369.97,
+          680.41
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "dựcuộc họp. Trường hợp một",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 13,
+        "pdf_line_1_based": 6,
+        "bbox": [
+          357.12,
+          665.76,
+          515.32,
+          681.62
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "1",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 13,
+        "pdf_line_1_based": 7,
+        "bbox": [
+          550.32,
+          665.76,
+          558.95,
+          681.62
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "trong các thành viên đã tham dựcuộc họp mà không ký vào biên bản thì phải",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 13,
+        "pdf_line_1_based": 8,
+        "bbox": [
+          129.12,
+          683.28,
+          513.67,
+          695.77
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "ghi rõ lý do.",
+      "source_locator": {
+        "pdf_page_1_based": 5,
+        "pdf_block_1_based": 13,
+        "pdf_line_1_based": 9,
+        "bbox": [
+          129.36,
+          697.68,
+          188.0,
+          708.73
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "4. Người giao kết hợp đồng lao động bên phía người sửdụng lao động",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          149.76,
+          110.4,
+          525.53,
+          136.11
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "là người có thẩm quyền ra quyết định xửlý kỷluật lao động đối với người",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          124.32,
+          110.4,
+          525.1,
+          139.45
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "lao động.",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          124.32,
+          141.6,
+          170.44,
+          153.37
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "5, Quyết định xửlý ký luật lao động phải được ban hành trong thời",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          150.0,
+          164.16,
+          525.1,
+          179.78
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "hạn của thời hiệu xửlý kỷluật lao động hoặc thời hạn kéo dài thời hiệu xửlý",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          123.6,
+          181.2,
+          525.0,
+          196.58
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "kỷluật lao động theo Điều 124 của Bộluật lao động. Quyết định xửlý kỷ",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          123.6,
+          196.08,
+          525.36,
+          210.49
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "luật lao động phải được gửi đên người lao động, cha, mẹhoặc người đại diện",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          123.84,
+          210.0,
+          525.15,
+          225.86
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "theo pháp luật của người dưới 18 tuôi và tô chức đại diện tập thểlao động tại",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          123.6,
+          224.4,
+          524.99,
+          238.33
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "cỡSở.”",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 6,
+        "bbox": [
+          123.6,
+          239.04,
+          158.98,
+          247.93
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "13. Sửa đổi Khoản 1 Điều 31 như sau:",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          150.48,
+          261.6,
+          344.52,
+          274.33
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "“1. Người sửdụng lao động áp dụng hình thức xửlý kỷluật sa thải trong",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          149.04,
+          289.68,
+          524.56,
+          303.85
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "trường hợp người lao động tựý bỏviệc mà không có lý do chính đáng quy",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          122.88,
+          303.84,
+          524.39,
+          318.49
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "định tại Khoản 3 Điều 126 của Bộluật lao động như sau:",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          122.88,
+          318.0,
+          414.07,
+          331.21
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": ".",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          88.8,
+          341.76,
+          89.48,
+          358.82
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "a) 05 ngày làm việc cộng dồn trong khoảng thời gian tối đa 0I tháng",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          148.32,
+          341.76,
+          524.25,
+          358.82
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": ":",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          571.68,
+          341.76,
+          573.55,
+          358.82
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "(30 ngày), kê từngày đâu tiên tựý bỏviệc;",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          122.64,
+          357.12,
+          342.94,
+          370.09
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "_ b)20 ngày làm việc cộng dồn trong khoảng thời gian tối đa 01 năm",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          139.2,
+          368.88,
+          523.53,
+          408.03
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "(365 ngày), kê từngày đâu tiên tựý bỏviệc.”",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          122.4,
+          381.12,
+          353.96,
+          414.98
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "|",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          575.28,
+          396.72,
+          575.74,
+          414.98
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Điều 2. Hiệu lực thi hành",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          147.36,
+          419.52,
+          284.3,
+          433.93
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "1. Nghịđịnh này có hiệu lực thi hành từngày 15 tháng I2 năm 2018.",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 7,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          148.8,
+          446.64,
+          500.88,
+          460.57
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "2. Bãi bỏĐiều 7 và Khoản 1, Khoản 3 Điều 10 Thông tư số47/2015/TT-",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          147.36,
+          469.44,
+          522.56,
+          485.54
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "BLĐTXH ngày 16 thángI1 năm 2015 của Bộtrưởng BộLao động - Thương",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          121.2,
+          485.52,
+          522.56,
+          509.3
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "binh",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          121.2,
+          485.52,
+          143.06,
+          509.3
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "và Xã hội hướng dẫn thực hiện một sô điêu vê hợp đông lao động, kỷ",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          148.32,
+          500.64,
+          522.59,
+          525.38
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": ".",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          536.4,
+          500.64,
+          537.02,
+          525.38
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "luật lao động, trách nhiệm vật chât của Nghịđịnh sô 05/2015/NĐ-CP ngày 12",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 6,
+        "bbox": [
+          121.2,
+          500.64,
+          522.45,
+          533.06
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "tháng 01 năm 2015 của Chính phủquy định chỉtiết và hướng dẫn thi hành",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 7,
+        "bbox": [
+          120.72,
+          528.72,
+          522.23,
+          543.61
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "một sô nội dung của Bộluật lao động.",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 8,
+        "bbox": [
+          120.72,
+          543.6,
+          315.24,
+          556.81
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "3. Trường hợp hợp đồng lao động chấm dứt trước ngày Nghịđịnh này có",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          146.4,
+          566.88,
+          521.62,
+          593.55
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "hiệu",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          120.24,
+          566.88,
+          141.55,
+          593.55
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "lực thi hành mà người sửdụng lao động chưa tính trảtrợcâp thôi việc",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          146.88,
+          582.96,
+          522.07,
+          607.94
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "hoặc",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          120.0,
+          582.96,
+          143.46,
+          607.94
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "trợcập mật việc làm cho người lao động thì thời gian làm việc thực tê",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          148.32,
+          597.6,
+          521.56,
+          620.42
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "cho",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 6,
+        "bbox": [
+          120.24,
+          597.6,
+          137.68,
+          620.42
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "người sửdụng lao động làm căn cứtính trợcấp thôi việc, trợcâpmật việc",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 7,
+        "bbox": [
+          141.36,
+          611.76,
+          521.38,
+          635.06
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "l",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 8,
+        "bbox": [
+          569.76,
+          611.76,
+          572.09,
+          635.06
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "làm",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 9,
+        "bbox": [
+          120.0,
+          611.76,
+          138.51,
+          635.06
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "được xác định theo văn bản quy phạm pháp luật hiện hành tại thời điểm",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 10,
+        "bbox": [
+          142.8,
+          625.92,
+          521.35,
+          652.11
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "hợp đồng lao động châm dứt.",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 11,
+        "bbox": [
+          119.76,
+          625.92,
+          268.92,
+          652.81
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "4. Trường hợp hợp đồng lao động có hiệu lực trước ngày Bộluật lao",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          145.44,
+          664.56,
+          520.92,
+          682.58
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "¬",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          51.84,
+          680.16,
+          88.32,
+          696.5
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "động năm 2012 có hiệu lực thi hành mà hợp đông lao động có thỏa thuận thời",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          119.76,
+          680.16,
+          520.77,
+          696.5
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "gian thửviệc thì thời gian làm việc thực tê cho người sửdụng lao động làm",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          119.28,
+          694.32,
+          520.89,
+          711.62
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "căn cứtính trợ: câp thôi việc, trợcâp mất việc làm bao gồm cảthời gian thử",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          119.28,
+          708.0,
+          521.35,
+          724.58
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "x",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 6,
+        "bbox": [
+          44.64,
+          723.12,
+          51.83,
+          736.09
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "'",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 7,
+        "bbox": [
+          76.32,
+          723.12,
+          78.91,
+          736.09
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "-việc trong hợp đông lao động.",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 8,
+        "bbox": [
+          115.44,
+          723.12,
+          272.1,
+          736.09
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "-",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 9,
+        "bbox": [
+          285.36,
+          723.12,
+          286.98,
+          736.09
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "_",
+      "source_locator": {
+        "pdf_page_1_based": 6,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 10,
+        "bbox": [
+          301.92,
+          723.12,
+          302.11,
+          736.09
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "nh",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          66.72,
+          67.44,
+          81.77,
+          80.65
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "7",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 1,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          318.72,
+          67.44,
+          323.27,
+          80.65
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Điều 3. Trách nhiệm thi hành",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 2,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          154.08,
+          105.6,
+          308.36,
+          117.37
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Bộtrưởng, Thủtrưởng cơ quan ngang bộ, Thủtrưởng cơ quan thuộc",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          154.56,
+          126.96,
+          513.19,
+          144.02
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Chính phủ, Chủtịch Ủy ban nhân dân tỉnh, thành phốtrực thuộc trung ương",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          130.08,
+          139.68,
+          513.75,
+          158.18
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "và các cơ quan, tổchức, doanh nghiệp, hợp tác xã và cá nhân có liên quan",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          130.08,
+          154.8,
+          514.25,
+          170.18
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "chịu trách nhiệm thi hành Nghịđịnh này./.",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          130.8,
+          170.88,
+          337.08,
+          184.33
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "“",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 3,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          363.36,
+          170.88,
+          365.51,
+          184.33
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Nơi nhận:",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          130.8,
+          209.76,
+          175.86,
+          224.41
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "TM. CHÍNH PHÙ",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 4,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          400.08,
+          209.76,
+          489.12,
+          224.41
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "- Ban Bí thư Trung ương Đảng;",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          131.76,
+          225.36,
+          253.03,
+          235.21
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "ZŒ†E",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          382.08,
+          225.36,
+          401.76,
+          235.21
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "ỦTƯỚNG",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 5,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          429.36,
+          220.56,
+          479.71,
+          231.13
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "- Thủtướng, các Phó Thủtướng Chính phủ;",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          132.0,
+          230.64,
+          301.18,
+          246.26
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "c0",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          375.6,
+          230.64,
+          395.41,
+          246.26
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "SA",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          418.8,
+          230.64,
+          424.73,
+          246.26
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "- Các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ;",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          132.24,
+          238.32,
+          342.19,
+          257.54
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "25/7205N",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          357.84,
+          238.32,
+          440.88,
+          257.54
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "- HĐND, UBND các tỉnh, thành phô trực thuộc trung uonÊ(Øvác",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 6,
+        "bbox": [
+          132.24,
+          247.68,
+          411.94,
+          268.1
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "rÀ NON",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 6,
+        "pdf_line_1_based": 7,
+        "bbox": [
+          422.88,
+          247.68,
+          451.69,
+          268.1
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "- Văn phòng Trung ương và các Ban của Đảng;",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 7,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          132.96,
+          263.52,
+          314.78,
+          282.26
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "2| Ni _—ửÏ 2]",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 7,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          353.04,
+          263.52,
+          437.1,
+          282.26
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "- Văn phòng Tổng Bí thư;",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 7,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          132.96,
+          269.28,
+          232.78,
+          289.94
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "\\£ NŠ DƯỚNGj7",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 7,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          353.52,
+          269.28,
+          432.77,
+          289.94
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "- Văn phòng Chủtịch nước;",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 7,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          133.2,
+          282.72,
+          240.77,
+          302.66
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "l",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 7,
+        "pdf_line_1_based": 6,
+        "bbox": [
+          295.2,
+          282.72,
+          296.59,
+          302.66
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "N2 se. V⁄KG)",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 7,
+        "pdf_line_1_based": 7,
+        "bbox": [
+          357.36,
+          282.48,
+          445.0,
+          302.66
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "- Hội đồng dân tộc và các Ủy ban của Quốc hội;",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          133.68,
+          294.96,
+          318.47,
+          311.54
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Nz",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          363.12,
+          294.96,
+          388.79,
+          311.54
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "‹ >",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          416.64,
+          294.96,
+          435.3,
+          311.54
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "- Văn phòng Quốc hội;",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          133.92,
+          301.44,
+          222.2,
+          322.58
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "NO x3",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          366.0,
+          301.44,
+          417.08,
+          322.58
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "- Tòa án nhân dân tối cao;",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 6,
+        "bbox": [
+          133.92,
+          321.84,
+          234.23,
+          331.69
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "~ Viện kiểm sát nhân dân tối cao;",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 7,
+        "bbox": [
+          134.16,
+          331.92,
+          261.6,
+          343.93
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "-",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 8,
+        "bbox": [
+          379.68,
+          331.92,
+          380.88,
+          343.93
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "-",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 9,
+        "bbox": [
+          426.72,
+          331.92,
+          430.56,
+          343.93
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "- Kiểm toán nhà nước;",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 10,
+        "bbox": [
+          134.64,
+          339.84,
+          220.66,
+          357.38
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "l",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 11,
+        "bbox": [
+          257.52,
+          339.84,
+          258.92,
+          357.38
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "Nguyễn Xuân Phúc",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 8,
+        "pdf_line_1_based": 12,
+        "bbox": [
+          397.68,
+          339.84,
+          498.27,
+          357.38
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "ˆ",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          100.32,
+          359.28,
+          101.76,
+          360.24
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "- Ủy ban Giám sát tài chính Quốc gia;",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          134.88,
+          354.96,
+          281.07,
+          366.01
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "- Ngân hàng Chính sách xã hội;",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 9,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          135.12,
+          366.0,
+          256.44,
+          376.81
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": ":",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          100.8,
+          381.84,
+          102.0,
+          382.8
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "- Ngân hàng Phát triển Việt Nam;",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          135.12,
+          375.84,
+          264.96,
+          387.85
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "- Ủy ban trung ương Mặt trận Tổquốc Việt Nam;",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 3,
+        "bbox": [
+          135.6,
+          385.2,
+          326.4,
+          398.41
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "- Cơ quan trung ương của các đoàn thể;",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 4,
+        "bbox": [
+          135.84,
+          396.0,
+          287.82,
+          408.97
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "- Các tập đoàn kinh tế, tổng công ty nhà nước;",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 5,
+        "bbox": [
+          136.08,
+          407.52,
+          314.34,
+          419.53
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "- VPCP: BTCN, các PCN, Trợlý TTg, TGĐ Cổng TTĐT,",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 6,
+        "bbox": [
+          136.56,
+          416.4,
+          360.24,
+          429.37
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "các Vụ, Cục, đơn vịtrực thuộc, Công báo;",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 10,
+        "pdf_line_1_based": 7,
+        "bbox": [
+          141.6,
+          430.08,
+          304.29,
+          440.65
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": "- Lưu: VT, KGVX (2). x4 12+",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 11,
+        "pdf_line_1_based": 1,
+        "bbox": [
+          137.04,
+          442.32,
+          253.13,
+          451.45
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    },
+    {
+      "unit_type": "line",
+      "content": ".",
+      "source_locator": {
+        "pdf_page_1_based": 7,
+        "pdf_block_1_based": 11,
+        "pdf_line_1_based": 2,
+        "bbox": [
+          433.2,
+          442.32,
+          433.66,
+          451.45
+        ]
+      },
+      "starts_bold": null,
+      "font_size": null
+    }
+  ],
+  "ocr": {
+    "language": "vie",
+    "dpi": 300,
+    "model_path": "models/tessdata/vie.traineddata",
+    "model_sha256": "79df64caf7bcfb2a27df5042ecb6121e196eada34da774956995747636d5bfa1",
+    "verification_status": "unverified",
+    "pages_without_text": []
+  }
+}

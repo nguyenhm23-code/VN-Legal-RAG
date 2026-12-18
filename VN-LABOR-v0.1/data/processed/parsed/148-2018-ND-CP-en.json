@@ -1,0 +1,709 @@
+{
+  "document_id": "148-2018-ND-CP",
+  "variant_id": "148-2018-ND-CP-en",
+  "language": "en",
+  "legal_role": "reference_translation",
+  "source_path": "raw/148-2018-ND-CP/en/decree-148-2018-en.html",
+  "source_url": "https://dulieuphapluat.vn/van-ban/lao-dong-van-ban/decree-1482018nd-cp-amending-decree-052015nd-cp-guiding-the-labor-code-1013096.html",
+  "source_sha256": "83b1d4f5735e83b1fcf4a4d3246cee70c80d317e3c7dd847dfc9deec9d568c09",
+  "extraction_method": "beautifulsoup_html",
+  "page_count": null,
+  "units": [
+    {
+      "unit_type": "table_row",
+      "content": "THE GOVERNMENT \n------- | SOCIALIST REPUBLIC OF VIETNAM\nIndependence - Freedom - Happiness \n---------------",
+      "cells": [
+        "THE GOVERNMENT \n-------",
+        "SOCIALIST REPUBLIC OF VIETNAM\nIndependence - Freedom - Happiness \n---------------"
+      ],
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(1)",
+        "html_table_row_1_based": 1
+      }
+    },
+    {
+      "unit_type": "table_row",
+      "content": "No. 148/2018/ND-CP | Hanoi, October 24, 2018",
+      "cells": [
+        "No. 148/2018/ND-CP",
+        "Hanoi, October 24, 2018"
+      ],
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(1)",
+        "html_table_row_1_based": 2
+      }
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "DECREE",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(2)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "AMENDMENTS TO THE GOVERNMENT'S DECREE NO. 05/2015/ND-CP DATED JANUARY 12, 2015 ON ELABORATION OF SOME CONTENTS OF THE LABOR CODE",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(3)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Pursuant to the Law on Government organization dated June 19, 2015;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(4)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Pursuant to the Labor Code dated June 18, 2012;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(5)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "At the request of the Minister of Labor, War Invalids and Social Affairs;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(6)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "The Government promulgates this Decree to amend the Government's Decree No. 05/2015/ND-CP dated January 12, 2015 on elaboration of some contents of the Labor Code.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(7)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 1. Amendments to the Government's Decree No. 05/2015/ND-CP",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(8)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. Clause 1 of Article 3 is amended as follows:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(9)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "“1. The person concluding labor contracts on the employer side (hereinafter referred to as “the employer’s authorized signatory”) is either:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(10)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) The legal representative specified in the charter of the enterprise or cooperative;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(11)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) The head of the organization that has a legal status as prescribed by law;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(12)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "c) The person authorized to act as the representative by the household, artel or organization without a legal status;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(13)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "d) The individual directly using the employee;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(14)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "e) A person authorized in writing by the legal representative mentioned in Point a or the head of the organization mentioned in Point b of this Clause to conclude employment contracts.\"",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(15)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. Clauses 6, 7, 8 and 9 of Article 4 are amended as follows:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(16)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "“6. Promotion and pay rise: requirements, time, and the salary after promotion or pay rise under the employer’s rules or the collective bargaining agreement.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(17)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "7. Working time and rest time agreed by both parties or under the employer’s rules or the collective bargaining agreement and regulations of law.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(18)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "8. Personal protective equipment under the working regulations, the employer’s rules, collective bargaining agreement and regulations of law on occupational hygiene and safety.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(19)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "9. Social insurance, unemployment insurance and health insurance under regulations of law on employment, social insurance, unemployment insurance and health insurance.”",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(20)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. Clause 2 of Article 6 is amended as follows:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(21)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "“2. When the employer no longer needs an employee or an elderly employee’s health is no longer suitable for the job, both parties shall negotiate termination of the employment contract.”",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(22)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "4. Clause 4 below is added to Article 13:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(23)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "“4. The notification sent to the provincial employment authority as mentioned in Clause 3 Article 44 of the Labor Code shall contain the following information:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(24)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) The employer’s name, address and legal representative;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(25)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) Total quantity of employees and laid-off employees;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(26)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "c) Reasons for layoff;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(27)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "d) Time of layoff;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(28)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "dd) Total redundancy pay.”",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(29)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "5. Clause 3 of Article 14 is amended as follows:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(30)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "“3. Working duration as the basis for calculation of severance pay or redundancy pay is the total period of time the employee has worked for the employer minus (-) the unemployment insurance period and the period over which severance pay or redundancy pay is paid by the employer (if any). Where:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(31)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) The period of time an employee has worked for an employer includes: the period the employee has worked for the employer in reality; period of training provided by the employer; sick leave and maternity leave defined by social insurance; paid leave for recovery period after an occupational accident or occupational disease defined by regulations of law on occupational hygiene and safety; weekly days off specified in Article 110, paid leaves specified in Article 111, Article 112 and Article 115 of Clause 1 Article 116 of the Labor Code; leave period for trade union activities prescribed by regulations of law on trade unions; paid leave for fulfillment of citizen’s duties; work suspension period that is not at the employee’s fault; work suspension period specified in Article 129 of the Labor Code.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(32)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) Unemployment insurance period includes: the period over which unemployment insurance premiums are paid by the employee, the period considered unemployment insurance payment period defined by unemployment insurance laws, the period over which an amount equivalent to unemployment insurance premiums are paid together with the employee’s salary prescribed by regulations of law on employment and unemployment insurance;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(33)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "c) The working period shall be rounded up to the next half year to calculate severance pay or redundancy pay (a period of from 1 month to under six month will be rounded up to 1/2  year; a period of 6 months or longer will be rounded up to 1 year).”",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(34)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "6. Clause 5 of Article 14 is annulled.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(35)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "7. Clause 6 of Article 14 is amended as follows:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(36)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "“5. The amount of severance pay and redundancy pay shall be aggregated with the employer’s operating cost.”",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(37)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "8. Article 14a below is added after Article 14:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(38)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "“Article 14a. Time limit for settlement of the employer’s and employee’s benefits after employment contract termination",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(39)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Within 07 working days from the date of employment contract termination, the employer and employee shall settle each other benefits. This time limit may be extended to up to 30 days in the following cases:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(40)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. The business operation is terminated by the employer that is not a natural person;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(41)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. The employer or employee suffers from a natural disaster, conflagration, enemy-inflicted destruction or infectious disease;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(42)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. The termination is caused by the employer’s changes in organizational structure or technology; economic causes specified in Article 44 of the Labor Code; division, merger or consolidation of the enterprise or cooperative; transfer of the right to ownership or right to enjoyment of assets specified in Article 45 of the Labor Code.”",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(43)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "9. Clause 2 of Article 26 is amended as follows:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(44)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "“2. The salary used as the basis for calculation of pay for during annual leave days mentioned in Article 111; for extra annual leave days in Article 112; for public holidays in Article 115 and paid leave in Clause 1 Article 116 of the Labor Code is the monthly salary specified in the employment contract divided by (:) the number of working days n the month defined by the employer, multiplied by (x) the number of annual leave days and extra leave days, public holidays and paid leave days.”",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(45)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "10. Article 26a below is added after Article 26:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(46)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "“Article 26a. Salary used as the basis for compensation in case of illegal unilateral termination of the employment contract",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(47)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "The salary used as the basis for compensation in case of illegal unilateral termination of the employment contract mentioned in Clause 5 Article 42 or Clause 2 Article 43 of the Labor Code is the monthly salary specified in the employment contract applicable at the time of illegal unilateral termination of the contract.”",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(48)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "11. Clause 2 and Clause 3 of Article 28 are amended as follows:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(49)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "“2. After the satisfactory application is received, the receiving authority shall issue a confirmation of the date of receipt of the application.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(50)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. Within 07 working days from the receipt of the application, the receiving authority shall inform the employer if their labor regulations are not conformable with law and instruct the employee to revise them.”",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(51)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "12. Article 30 is amended as follows:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(52)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "“Article 30. Disciplinary procedures",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(53)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Disciplinary procedures mentioned in Article 123 of the Labor Code:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(54)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. In the cases where an employee found committing a violation, the employer shall issue an offence notice, inform the employee representative organization (or the employee’s parent or legal representative if the employee is under 18) in order to hold a disciplinary meeting.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(55)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. In the cases where an employee’s violation is discovered after it has been committed and before expiration of the time limit for penalty imposition and there is ample evidence of the violation:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(56)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) The employer shall notify the persons mentioned in Point b and Point c Clause 1 Article 123 of the Labor Code of the content, time and location of the disciplinary meeting before holding the meeting and only hold the meeting if it is attended by these persons.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(57)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) Within 03 working days from the day on which the employer’s notification is received the recipients shall confirm their participation or refuses to participate and provide explanation. In the cases where any of the recipients refuses to participate in the meeting or the explanation for not participating is not acceptable or fails to participate in the meeting as confirmed, the violator still has to face disciplinary actions.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(58)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. It is mandatory to have the minutes of the disciplinary meeting, which have to be approved by the participants before the end of the meeting. The minutes shall bear the participants’ signatures. Any participant that refuses to sign the minutes must provide explanation.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(59)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "4. The person that concludes the employment contract on the employer’s side also has the power to issue the disciplinary decision.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(60)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "5. The disciplinary decision shall be issued before expiration of the original or extended time limit for penalty imposition specified in Article 124 of the Labor Code. The disciplinary decision shall be sent to the employee (or his/her parent or legal representative if the employee is under 18) and the employee representative organization.”",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(61)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "13. Clause 1 of Article 31 is amended as follows:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(62)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "“1. In the following cases, the employer may dismiss an employee that leaves job without acceptable explanation as specified in Clause 3 Article 126 of the Labor Code:",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(63)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "a) The total leave period is 05 working days in up to 01 month (30 days) from the first leave day;",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(64)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "b) The total leave period is 20 working days over up to 01 year (365 days) from the first leave day.”",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(65)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 2. Effect",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(66)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "1. This Decree comes into force from December 15, 2018.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(67)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "2. Article 7, Clause 1 and Clause 3 Article 10 of Circular No. 47/2015/TT-BLDTXH on elaboration of some Articles of the Government's Decree No. 05/2015/ND-CP are annulled.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(68)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "3. In the cases where an employment contract is terminated before the effective date of fishery products ns and the employer has not paid severance pay or redundancy pay to the employee, the work period as the basis for calculation of severance pay or redundancy pay shall be determined according to legislative documents that are applicable when the employment contract is terminated.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(69)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "4. Regarding employment contracts that came into force before the effective date of the 2012’s Labor Code and contain specific probation period, the work period as the basis for calculation of severance pay or redundancy pay shall include the probation period specified in the employment contract.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(70)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Article 3. Responsibility for implementation",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(71)"
+      },
+      "starts_bold": true
+    },
+    {
+      "unit_type": "paragraph",
+      "content": "Ministers, Heads of ministerial agencies, Heads of Governmental agencies, Presidents of the People’s Committees of provinces, relevant organizations, enterprises, cooperatives and individuals are responsible for implementation of this Decree./.",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(72)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "table_row",
+      "content": " | ON BEHALF OF THE GOVERNMENT\nTHE PRIME MINISTER\n\n\n\n\nNguyen Xuan Phuc",
+      "cells": [
+        "",
+        "ON BEHALF OF THE GOVERNMENT\nTHE PRIME MINISTER\n\n\n\n\nNguyen Xuan Phuc"
+      ],
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(73)",
+        "html_table_row_1_based": 1
+      }
+    },
+    {
+      "unit_type": "separator",
+      "content": "---------------",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(75)"
+      },
+      "starts_bold": false
+    },
+    {
+      "unit_type": "publisher_note",
+      "content": "This document is handled by Vinas Doc. Document reference purposes only. Any comments, please send to email: info@vinaseco.vn",
+      "source_locator": {
+        "html_anchor": "printableContent",
+        "html_selector": "#printableContent > :nth-child(76)"
+      },
+      "starts_bold": false
+    }
+  ]
+}

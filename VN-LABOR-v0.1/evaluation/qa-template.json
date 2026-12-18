@@ -1,0 +1,23 @@
+{
+  "id": "TEMPLATE-DO-NOT-EVALUATE",
+  "question": "",
+  "question_language": "vi",
+  "as_of_date": null,
+  "answer": "",
+  "answerable_in_corpus": null,
+  "question_types": [],
+  "expected_evidence": [
+    {
+      "document_id": "",
+      "variant_id": "",
+      "article": null,
+      "clause": null,
+      "point": null,
+      "pdf_page_1_based": null,
+      "verbatim_span": "",
+      "source_url": ""
+    }
+  ],
+  "required_relations": [],
+  "verification_status": "draft"
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "node_id": "10-2012-QH13",
+    "node_type": "DOCUMENT",
+    "document_id": "10-2012-QH13",
+    "label": "Bộ luật Lao động 2012",
+    "document_number": "10/2012/QH13"
+  },
+  {
+    "node_id": "05-2015-ND-CP",
+    "node_type": "DOCUMENT",
+    "document_id": "05-2015-ND-CP",
+    "label": "Nghị định hướng dẫn thi hành một số nội dung của Bộ luật Lao động",
+    "document_number": "05/2015/NĐ-CP"
+  },
+  {
+    "node_id": "148-2018-ND-CP",
+    "node_type": "DOCUMENT",
+    "document_id": "148-2018-ND-CP",
+    "label": "Nghị định sửa đổi, bổ sung Nghị định 05/2015/NĐ-CP",
+    "document_number": "148/2018/NĐ-CP"
+  },
+  {
+    "node_id": "45-2019-QH14",
+    "node_type": "DOCUMENT",
+    "document_id": "45-2019-QH14",
+    "label": "Bộ luật Lao động 2019",
+    "document_number": "45/2019/QH14"
+  },
+  {
+    "node_id": "145-2020-ND-CP",
+    "node_type": "DOCUMENT",
+    "document_id": "145-2020-ND-CP",
+    "label": "Nghị định hướng dẫn Bộ luật Lao động về điều kiện lao động và quan hệ lao động",
+    "document_number": "145/2020/NĐ-CP"
+  }
+]
