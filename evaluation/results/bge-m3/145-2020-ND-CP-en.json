@@ -1,0 +1,5501 @@
+{
+  "variant_id": "145-2020-ND-CP-en",
+  "model_id": "BAAI/bge-m3",
+  "model_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "similarity": "cosine",
+  "ground_truth_path": "evaluation/ground-truth/145-2020-ND-CP/en.json",
+  "ground_truth_sha256": "307bb493ebc8a56737219fb1db411622889afcc807afeaa3820fdfde2754e4a9",
+  "question_count": 20,
+  "evidence_span_count": 62,
+  "context_token_budget": 2048,
+  "metric_definitions": {
+    "mrr": "Reciprocal rank of the first chunk overlapping any expected evidence span.",
+    "evidence_recall": "Fraction of expected evidence spans fully covered by the retrieved chunks (macro-average).",
+    "hit_rate": "Fraction of questions with at least one complete evidence span retrieved.",
+    "all_evidence_rate": "Fraction of questions with every expected evidence span retrieved.",
+    "context_tokens": "Sum of cl100k_base token counts of retrieved chunks."
+  },
+  "strategies": {
+    "fixed_size": {
+      "summary": {
+        "mrr": 0.90625,
+        "metrics_at_k": {
+          "1": {
+            "evidence_recall": 0.5482738095238096,
+            "hit_rate": 0.75,
+            "all_evidence_rate": 0.4,
+            "context_tokens": 512.0
+          },
+          "3": {
+            "evidence_recall": 0.84375,
+            "hit_rate": 0.85,
+            "all_evidence_rate": 0.8,
+            "context_tokens": 1522.5
+          },
+          "5": {
+            "evidence_recall": 0.84375,
+            "hit_rate": 0.85,
+            "all_evidence_rate": 0.8,
+            "context_tokens": 2546.5
+          },
+          "10": {
+            "evidence_recall": 0.95,
+            "hit_rate": 0.95,
+            "all_evidence_rate": 0.95,
+            "context_tokens": 5106.5
+          }
+        },
+        "metrics_at_token_budget": {
+          "evidence_recall": 0.84375,
+          "hit_rate": 0.85,
+          "all_evidence_rate": 0.8,
+          "context_tokens": 2034.5
+        }
+      },
+      "questions": [
+        {
+          "question_id": "145-2020-ND-CP-en-001",
+          "mrr": 0.5,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.0,
+              "hit_rate": 0.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 512
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1536
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2560
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5120
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2048
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:fixed_size:0001"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0002",
+              "score": 0.557008
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0001",
+              "score": 0.546785
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0054",
+              "score": 0.51868
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0025",
+              "score": 0.518265
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0043",
+              "score": 0.51803
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0030",
+              "score": 0.515316
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0005",
+              "score": 0.515281
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0048",
+              "score": 0.511305
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0004",
+              "score": 0.509599
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0053",
+              "score": 0.506425
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-002",
+          "mrr": 0.125,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.0,
+              "hit_rate": 0.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 512
+            },
+            "3": {
+              "evidence_recall": 0.0,
+              "hit_rate": 0.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 1536
+            },
+            "5": {
+              "evidence_recall": 0.0,
+              "hit_rate": 0.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 2560
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5120
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 0.0,
+            "hit_rate": 0.0,
+            "all_evidence_rate": 0.0,
+            "context_tokens": 2048
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:fixed_size:0037"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0012",
+              "score": 0.545392
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0036",
+              "score": 0.511387
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0060",
+              "score": 0.505717
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0026",
+              "score": 0.502732
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0025",
+              "score": 0.500134
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0015",
+              "score": 0.495811
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0002",
+              "score": 0.494159
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0037",
+              "score": 0.490357
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0013",
+              "score": 0.487348
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0016",
+              "score": 0.487074
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-003",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 512
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1266
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2290
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 4850
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1778
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:fixed_size:0082"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0082",
+              "score": 0.593856
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0083",
+              "score": 0.510308
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0084",
+              "score": 0.463587
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0003",
+              "score": 0.428442
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0002",
+              "score": 0.415977
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0026",
+              "score": 0.409865
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0047",
+              "score": 0.407451
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0001",
+              "score": 0.4052
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0062",
+              "score": 0.395782
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0080",
+              "score": 0.39432
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-004",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 512
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1536
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2560
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5120
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2048
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:fixed_size:0005"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0005"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0005"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0005"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0005",
+              "score": 0.591263
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0059",
+              "score": 0.537133
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0058",
+              "score": 0.522634
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0009",
+              "score": 0.514145
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0066",
+              "score": 0.510626
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0025",
+              "score": 0.508363
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0043",
+              "score": 0.508083
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0079",
+              "score": 0.507719
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0080",
+              "score": 0.506892
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0064",
+              "score": 0.499898
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-005",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.0,
+              "hit_rate": 0.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 512
+            },
+            "3": {
+              "evidence_recall": 0.0,
+              "hit_rate": 0.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 1536
+            },
+            "5": {
+              "evidence_recall": 0.0,
+              "hit_rate": 0.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 2560
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5120
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 0.0,
+            "hit_rate": 0.0,
+            "all_evidence_rate": 0.0,
+            "context_tokens": 2048
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:fixed_size:0005"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0005",
+              "145-2020-ND-CP-en:fixed_size:0006"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0006",
+              "score": 0.692312
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0007",
+              "score": 0.649853
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0008",
+              "score": 0.64843
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0009",
+              "score": 0.641217
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0059",
+              "score": 0.627213
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0058",
+              "score": 0.571931
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0044",
+              "score": 0.568996
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0060",
+              "score": 0.568755
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0005",
+              "score": 0.557015
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0010",
+              "score": 0.547596
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-006",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 512
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1536
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2560
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5120
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2048
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:fixed_size:0042"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0042"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0042",
+              "score": 0.708864
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0040",
+              "score": 0.687175
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0038",
+              "score": 0.676072
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0037",
+              "score": 0.667577
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0039",
+              "score": 0.662447
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0041",
+              "score": 0.651982
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0043",
+              "score": 0.637094
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0044",
+              "score": 0.61245
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0060",
+              "score": 0.592553
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0045",
+              "score": 0.592036
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-007",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.4,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 512
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1536
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2560
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5120
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2048
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:fixed_size:0038"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0038"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0039",
+              "145-2020-ND-CP-en:fixed_size:0040"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0040"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0040"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0038",
+              "score": 0.715419
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0039",
+              "score": 0.709388
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0040",
+              "score": 0.707652
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0037",
+              "score": 0.646375
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0041",
+              "score": 0.620126
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0060",
+              "score": 0.602712
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0042",
+              "score": 0.600474
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0045",
+              "score": 0.586446
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0044",
+              "score": 0.585699
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0043",
+              "score": 0.58364
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-008",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.8571428571428571,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 512
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1536
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2560
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5120
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2048
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:fixed_size:0042"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0043"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0043"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0043"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0043"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0043"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0043"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0043",
+              "score": 0.765272
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0042",
+              "score": 0.726484
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0041",
+              "score": 0.644149
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0044",
+              "score": 0.611127
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0040",
+              "score": 0.606796
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0039",
+              "score": 0.599121
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0025",
+              "score": 0.598874
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0022",
+              "score": 0.594559
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0079",
+              "score": 0.59345
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0005",
+              "score": 0.590017
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-009",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.125,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 512
+            },
+            "3": {
+              "evidence_recall": 0.875,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 1536
+            },
+            "5": {
+              "evidence_recall": 0.875,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 2560
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5120
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 0.875,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 0.0,
+            "context_tokens": 2048
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:fixed_size:0043"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0043"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0043"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0043"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0043",
+              "145-2020-ND-CP-en:fixed_size:0044"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0044"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0041"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0042"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0044",
+              "score": 0.693143
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0043",
+              "score": 0.672133
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0041",
+              "score": 0.655998
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0040",
+              "score": 0.655307
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0038",
+              "score": 0.653088
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0039",
+              "score": 0.638207
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0053",
+              "score": 0.637683
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0037",
+              "score": 0.635817
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0042",
+              "score": 0.634792
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0060",
+              "score": 0.632136
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-010",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.3333333333333333,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 512
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1536
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2560
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5120
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2048
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:fixed_size:0044"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0044",
+              "145-2020-ND-CP-en:fixed_size:0045"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0045"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0044",
+              "score": 0.683719
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0045",
+              "score": 0.666583
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0006",
+              "score": 0.639497
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0007",
+              "score": 0.637147
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0053",
+              "score": 0.60916
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0009",
+              "score": 0.602797
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0037",
+              "score": 0.577336
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0038",
+              "score": 0.57489
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0008",
+              "score": 0.572958
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0042",
+              "score": 0.558616
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-011",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 512
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1536
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2560
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5120
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2048
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:fixed_size:0017"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0017",
+              "score": 0.687761
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0025",
+              "score": 0.645928
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0020",
+              "score": 0.634789
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0019",
+              "score": 0.628459
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0022",
+              "score": 0.617444
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0023",
+              "score": 0.61219
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0021",
+              "score": 0.609029
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0016",
+              "score": 0.597521
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0018",
+              "score": 0.597278
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0083",
+              "score": 0.589457
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-012",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 512
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1536
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2560
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5120
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2048
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:fixed_size:0050"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0050",
+              "score": 0.686628
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0049",
+              "score": 0.671957
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0047",
+              "score": 0.597059
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0061",
+              "score": 0.543646
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0006",
+              "score": 0.532965
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0042",
+              "score": 0.525285
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0005",
+              "score": 0.524296
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0048",
+              "score": 0.523333
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0059",
+              "score": 0.51752
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0008",
+              "score": 0.514455
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-013",
+          "mrr": 0.5,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.0,
+              "hit_rate": 0.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 512
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1536
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2560
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5120
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2048
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:fixed_size:0061"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0058",
+              "score": 0.649939
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0061",
+              "score": 0.640032
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0002",
+              "score": 0.636791
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0060",
+              "score": 0.578481
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0003",
+              "score": 0.576023
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0043",
+              "score": 0.573416
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0083",
+              "score": 0.572804
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0056",
+              "score": 0.569164
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0059",
+              "score": 0.56809
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0025",
+              "score": 0.564963
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-014",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 512
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1536
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2560
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5120
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2048
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:fixed_size:0051"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0051"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0051"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0051"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0051",
+              "score": 0.609329
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0052",
+              "score": 0.584681
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0043",
+              "score": 0.549378
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0083",
+              "score": 0.542273
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0055",
+              "score": 0.542146
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0042",
+              "score": 0.523525
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0057",
+              "score": 0.523284
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0001",
+              "score": 0.513686
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0053",
+              "score": 0.503845
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0047",
+              "score": 0.501995
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-015",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.0,
+              "hit_rate": 0.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 512
+            },
+            "3": {
+              "evidence_recall": 0.0,
+              "hit_rate": 0.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 1536
+            },
+            "5": {
+              "evidence_recall": 0.0,
+              "hit_rate": 0.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 2560
+            },
+            "10": {
+              "evidence_recall": 0.0,
+              "hit_rate": 0.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 5120
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 0.0,
+            "hit_rate": 0.0,
+            "all_evidence_rate": 0.0,
+            "context_tokens": 2048
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:fixed_size:0059",
+              "145-2020-ND-CP-en:fixed_size:0060"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0060",
+              "score": 0.627241
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0012",
+              "score": 0.549633
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0040",
+              "score": 0.540169
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0013",
+              "score": 0.53074
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0055",
+              "score": 0.530338
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0016",
+              "score": 0.530045
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0036",
+              "score": 0.524363
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0042",
+              "score": 0.522328
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0037",
+              "score": 0.519655
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0041",
+              "score": 0.519531
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-016",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 512
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1536
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2560
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5120
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2048
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:fixed_size:0048"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0048"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0048"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0048"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0048",
+              "score": 0.743124
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0049",
+              "score": 0.689914
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0050",
+              "score": 0.641396
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0080",
+              "score": 0.632358
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0074",
+              "score": 0.63204
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0078",
+              "score": 0.624392
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0043",
+              "score": 0.622205
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0081",
+              "score": 0.617828
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0056",
+              "score": 0.615156
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0030",
+              "score": 0.614116
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-017",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 512
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1536
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2560
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5120
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2048
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:fixed_size:0016"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0016"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0016"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0016",
+              "score": 0.724579
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0012",
+              "score": 0.717297
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0014",
+              "score": 0.694889
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0015",
+              "score": 0.694747
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0013",
+              "score": 0.689048
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0025",
+              "score": 0.659163
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0019",
+              "score": 0.586483
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0020",
+              "score": 0.582474
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0018",
+              "score": 0.581369
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0005",
+              "score": 0.576472
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-018",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.25,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 512
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1536
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2560
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5120
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2048
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:fixed_size:0010"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0010"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0010"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0009"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0009",
+              "score": 0.677581
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0010",
+              "score": 0.671315
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0011",
+              "score": 0.65721
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0059",
+              "score": 0.588214
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0007",
+              "score": 0.551023
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0037",
+              "score": 0.548424
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0005",
+              "score": 0.535658
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0082",
+              "score": 0.533428
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0006",
+              "score": 0.525547
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0017",
+              "score": 0.52127
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-019",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.3333333333333333,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 512
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1536
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2560
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5120
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2048
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:fixed_size:0028"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0028"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0028"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0029"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0029"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0029",
+              "145-2020-ND-CP-en:fixed_size:0030"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0029",
+              "score": 0.77316
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0028",
+              "score": 0.74382
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0030",
+              "score": 0.683478
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0031",
+              "score": 0.63454
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0027",
+              "score": 0.608869
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0033",
+              "score": 0.56717
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0048",
+              "score": 0.558699
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0074",
+              "score": 0.555789
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0066",
+              "score": 0.551778
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0032",
+              "score": 0.548737
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-020",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.6666666666666666,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 512
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1536
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2560
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5120
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2048
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:fixed_size:0051"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0053"
+            ],
+            [
+              "145-2020-ND-CP-en:fixed_size:0053"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0053",
+              "score": 0.744671
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0051",
+              "score": 0.657093
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0052",
+              "score": 0.594325
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0060",
+              "score": 0.566895
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0055",
+              "score": 0.552531
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0083",
+              "score": 0.547344
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0001",
+              "score": 0.544103
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0046",
+              "score": 0.53936
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0044",
+              "score": 0.5354
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:fixed_size:0054",
+              "score": 0.53505
+            }
+          ]
+        }
+      ]
+    },
+    "article_level": {
+      "summary": {
+        "mrr": 0.89375,
+        "metrics_at_k": {
+          "1": {
+            "evidence_recall": 0.7015476190476191,
+            "hit_rate": 0.85,
+            "all_evidence_rate": 0.5,
+            "context_tokens": 445.9
+          },
+          "3": {
+            "evidence_recall": 0.8708333333333333,
+            "hit_rate": 0.9,
+            "all_evidence_rate": 0.8,
+            "context_tokens": 1499.35
+          },
+          "5": {
+            "evidence_recall": 0.94375,
+            "hit_rate": 0.95,
+            "all_evidence_rate": 0.9,
+            "context_tokens": 2617.05
+          },
+          "10": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 4980.9
+          }
+        },
+        "metrics_at_token_budget": {
+          "evidence_recall": 0.9270833333333334,
+          "hit_rate": 0.95,
+          "all_evidence_rate": 0.85,
+          "context_tokens": 1525.9
+        }
+      },
+      "questions": [
+        {
+          "question_id": "145-2020-ND-CP-en-001",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 297
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1201
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2486
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 4415
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1830
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:article_level:0003"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0003",
+              "score": 0.776303
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0069",
+              "score": 0.544021
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0090",
+              "score": 0.53316
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0080",
+              "score": 0.520631
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0070",
+              "score": 0.519869
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0004",
+              "score": 0.517904
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0047",
+              "score": 0.511026
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0007",
+              "score": 0.500234
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0019",
+              "score": 0.500232
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0043",
+              "score": 0.498031
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-002",
+          "mrr": 0.25,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.0,
+              "hit_rate": 0.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 162
+            },
+            "3": {
+              "evidence_recall": 0.0,
+              "hit_rate": 0.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 479
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1294
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 4833
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1294
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:article_level:0054"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0015",
+              "score": 0.55319
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0032",
+              "score": 0.549573
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0016",
+              "score": 0.531725
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0054",
+              "score": 0.527328
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0003",
+              "score": 0.510008
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0008",
+              "score": 0.505705
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0067",
+              "score": 0.495645
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0018",
+              "score": 0.490622
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0082",
+              "score": 0.488306
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0043",
+              "score": 0.479411
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-003",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1144
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1708
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2303
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5020
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1840
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:article_level:0114"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0114",
+              "score": 0.608937
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0004",
+              "score": 0.476978
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0115",
+              "score": 0.421435
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0090",
+              "score": 0.412979
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0081",
+              "score": 0.400817
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0020",
+              "score": 0.393551
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0110",
+              "score": 0.393059
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0001",
+              "score": 0.391701
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0093",
+              "score": 0.386163
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0019",
+              "score": 0.380253
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-004",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 295
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2254
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2821
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 7210
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 425
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:article_level:0007"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0007"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0007"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0007"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0007",
+              "score": 0.70085
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0029",
+              "score": 0.537943
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0089",
+              "score": 0.528893
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0090",
+              "score": 0.518469
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0110",
+              "score": 0.509316
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0111",
+              "score": 0.506338
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0094",
+              "score": 0.502429
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0008",
+              "score": 0.494319
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0109",
+              "score": 0.493819
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0114",
+              "score": 0.491151
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-005",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1894
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 4016
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 4489
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 6281
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1894
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:article_level:0008"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0008"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0008",
+              "score": 0.729147
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0089",
+              "score": 0.628477
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0065",
+              "score": 0.562981
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0067",
+              "score": 0.555174
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0064",
+              "score": 0.544416
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0011",
+              "score": 0.54377
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0113",
+              "score": 0.542093
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0080",
+              "score": 0.540587
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0007",
+              "score": 0.540472
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0058",
+              "score": 0.539945
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-006",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 239
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1220
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2138
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 3382
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2032
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:article_level:0060"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0060"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0060",
+              "score": 0.762379
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0055",
+              "score": 0.691413
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0061",
+              "score": 0.656286
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0057",
+              "score": 0.649109
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0059",
+              "score": 0.61897
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0064",
+              "score": 0.604874
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0066",
+              "score": 0.591239
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0065",
+              "score": 0.588725
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0056",
+              "score": 0.587486
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0062",
+              "score": 0.574042
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-007",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.4,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 804
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1861
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2277
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 3569
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1861
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:article_level:0055"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0055"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0057"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0057"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0057"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0055",
+              "score": 0.707463
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0057",
+              "score": 0.707327
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0056",
+              "score": 0.699753
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0060",
+              "score": 0.645546
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0061",
+              "score": 0.605997
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0054",
+              "score": 0.598034
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0064",
+              "score": 0.585238
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0067",
+              "score": 0.575433
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0062",
+              "score": 0.557105
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0059",
+              "score": 0.557101
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-008",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.7142857142857143,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 195
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 611
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1521
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 4010
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1746
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:article_level:0061"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0061"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0062"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0062"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0062"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0062"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0062"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0062",
+              "score": 0.730977
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0061",
+              "score": 0.717064
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0060",
+              "score": 0.656169
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0059",
+              "score": 0.647347
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0055",
+              "score": 0.636797
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0064",
+              "score": 0.607127
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0057",
+              "score": 0.598462
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0026",
+              "score": 0.595555
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0025",
+              "score": 0.592334
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0110",
+              "score": 0.57921
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-009",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.25,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 225
+            },
+            "3": {
+              "evidence_recall": 0.75,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 1227
+            },
+            "5": {
+              "evidence_recall": 0.875,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 2358
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5542
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 0.875,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 0.0,
+            "context_tokens": 1546
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:article_level:0063"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0063"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0063"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0063"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0064"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0064"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0058"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0060"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0064",
+              "score": 0.763179
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0063",
+              "score": 0.705827
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0055",
+              "score": 0.66832
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0058",
+              "score": 0.657849
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0057",
+              "score": 0.649205
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0060",
+              "score": 0.647879
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0061",
+              "score": 0.628003
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0056",
+              "score": 0.604057
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0080",
+              "score": 0.595428
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0008",
+              "score": 0.591572
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-010",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.6666666666666666,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 286
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2473
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 3525
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5749
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 579
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:article_level:0065"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0066"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0066"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0066",
+              "score": 0.717441
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0065",
+              "score": 0.702827
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0008",
+              "score": 0.640455
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0067",
+              "score": 0.611185
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0055",
+              "score": 0.570877
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0080",
+              "score": 0.568794
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0060",
+              "score": 0.568501
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0064",
+              "score": 0.552775
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0058",
+              "score": 0.550684
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0057",
+              "score": 0.531978
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-011",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 205
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 916
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2640
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5505
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1041
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:article_level:0023"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0023",
+              "score": 0.704701
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0029",
+              "score": 0.629818
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0026",
+              "score": 0.62685
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0021",
+              "score": 0.61903
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0027",
+              "score": 0.618377
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0025",
+              "score": 0.603317
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0114",
+              "score": 0.596071
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0028",
+              "score": 0.590854
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0031",
+              "score": 0.585219
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0034",
+              "score": 0.570817
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-012",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 209
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1574
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5297
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 7467
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1574
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:article_level:0072"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0072",
+              "score": 0.753535
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0071",
+              "score": 0.665358
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0069",
+              "score": 0.562695
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0089",
+              "score": 0.549565
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0008",
+              "score": 0.547211
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0073",
+              "score": 0.546736
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0070",
+              "score": 0.517362
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0060",
+              "score": 0.513326
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0055",
+              "score": 0.511538
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0085",
+              "score": 0.505706
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-013",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 132
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2475
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 3872
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5769
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 646
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:article_level:0090"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0090",
+              "score": 0.697438
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0004",
+              "score": 0.652261
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0089",
+              "score": 0.623611
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0091",
+              "score": 0.596259
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0093",
+              "score": 0.573714
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0043",
+              "score": 0.570599
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0003",
+              "score": 0.567855
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0007",
+              "score": 0.567012
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0069",
+              "score": 0.563776
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0062",
+              "score": 0.556464
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-014",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 121
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 972
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1368
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 4103
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1710
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:article_level:0074"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0074"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0074"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0074"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0074",
+              "score": 0.674117
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0083",
+              "score": 0.560291
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0080",
+              "score": 0.546654
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0075",
+              "score": 0.531329
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0078",
+              "score": 0.522007
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0001",
+              "score": 0.49411
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0114",
+              "score": 0.494057
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0058",
+              "score": 0.484989
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0087",
+              "score": 0.482747
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0038",
+              "score": 0.482025
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-015",
+          "mrr": 0.125,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.0,
+              "hit_rate": 0.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 162
+            },
+            "3": {
+              "evidence_recall": 0.0,
+              "hit_rate": 0.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 714
+            },
+            "5": {
+              "evidence_recall": 0.0,
+              "hit_rate": 0.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 1623
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 4854
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 0.0,
+            "hit_rate": 0.0,
+            "all_evidence_rate": 0.0,
+            "context_tokens": 1868
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:article_level:0089"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0015",
+              "score": 0.586963
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0021",
+              "score": 0.557223
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0096",
+              "score": 0.55674
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0067",
+              "score": 0.553021
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0103",
+              "score": 0.551332
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0056",
+              "score": 0.532136
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0057",
+              "score": 0.528003
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0089",
+              "score": 0.518138
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0082",
+              "score": 0.513564
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0060",
+              "score": 0.512803
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-016",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 656
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1410
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2697
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 4292
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1410
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:article_level:0070"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0070"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0070"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0070"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0070",
+              "score": 0.71363
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0071",
+              "score": 0.658859
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0047",
+              "score": 0.645307
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0102",
+              "score": 0.633837
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0110",
+              "score": 0.6291
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0062",
+              "score": 0.621228
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0069",
+              "score": 0.614673
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0039",
+              "score": 0.611908
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0073",
+              "score": 0.604541
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0059",
+              "score": 0.604334
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-017",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.6666666666666666,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 233
+            },
+            "3": {
+              "evidence_recall": 0.6666666666666666,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 1016
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2094
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 3230
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 0.6666666666666666,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 0.0,
+            "context_tokens": 1969
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:article_level:0020"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0020"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0021"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0020",
+              "score": 0.737864
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0019",
+              "score": 0.729907
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0015",
+              "score": 0.695554
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0018",
+              "score": 0.68679
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0021",
+              "score": 0.679638
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0016",
+              "score": 0.667697
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0017",
+              "score": 0.643323
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0029",
+              "score": 0.614666
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0032",
+              "score": 0.605918
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0026",
+              "score": 0.58871
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-018",
+          "mrr": 0.5,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.0,
+              "hit_rate": 0.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 442
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1269
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 3972
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 5513
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1269
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:article_level:0010"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0010"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0010"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0009"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0011",
+              "score": 0.702187
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0010",
+              "score": 0.679391
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0009",
+              "score": 0.667449
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0008",
+              "score": 0.552366
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0005",
+              "score": 0.546932
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0021",
+              "score": 0.539172
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0029",
+              "score": 0.528937
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0113",
+              "score": 0.524001
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0103",
+              "score": 0.523156
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0054",
+              "score": 0.517759
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-019",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.6666666666666666,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 588
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1543
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2261
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 4830
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1991
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:article_level:0038"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0038"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0038"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0038"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0039"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0039"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0038",
+              "score": 0.765993
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0039",
+              "score": 0.712211
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0037",
+              "score": 0.686957
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0041",
+              "score": 0.662357
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0040",
+              "score": 0.648215
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0047",
+              "score": 0.599815
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0048",
+              "score": 0.576434
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0070",
+              "score": 0.548869
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0101",
+              "score": 0.546217
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0102",
+              "score": 0.540963
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-020",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.6666666666666666,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 629
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1048
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1305
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 4044
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1993
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:article_level:0076"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0080"
+            ],
+            [
+              "145-2020-ND-CP-en:article_level:0080"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0080",
+              "score": 0.698347
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0076",
+              "score": 0.688472
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0058",
+              "score": 0.602555
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0079",
+              "score": 0.594723
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0082",
+              "score": 0.569459
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0074",
+              "score": 0.549016
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0064",
+              "score": 0.536315
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0001",
+              "score": 0.533781
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0089",
+              "score": 0.53001
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:article_level:0083",
+              "score": 0.518386
+            }
+          ]
+        }
+      ]
+    },
+    "clause_level": {
+      "summary": {
+        "mrr": 0.95,
+        "metrics_at_k": {
+          "1": {
+            "evidence_recall": 0.5726785714285715,
+            "hit_rate": 0.9,
+            "all_evidence_rate": 0.4,
+            "context_tokens": 192.05
+          },
+          "3": {
+            "evidence_recall": 0.862797619047619,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 0.6,
+            "context_tokens": 531.5
+          },
+          "5": {
+            "evidence_recall": 0.9241071428571429,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 0.75,
+            "context_tokens": 900.65
+          },
+          "10": {
+            "evidence_recall": 0.9803571428571429,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 0.9,
+            "context_tokens": 1696.45
+          }
+        },
+        "metrics_at_token_budget": {
+          "evidence_recall": 0.9803571428571429,
+          "hit_rate": 1.0,
+          "all_evidence_rate": 0.9,
+          "context_tokens": 1933.25
+        }
+      },
+      "questions": [
+        {
+          "question_id": "145-2020-ND-CP-en-001",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 81
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 297
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 460
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1160
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2037
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:clause_level:0014"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0014",
+              "score": 0.78577
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0016",
+              "score": 0.693524
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0015",
+              "score": 0.64315
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0233",
+              "score": 0.535009
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0269",
+              "score": 0.529971
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0133",
+              "score": 0.525886
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0018",
+              "score": 0.521871
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0238",
+              "score": 0.521864
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0148",
+              "score": 0.51644
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0137",
+              "score": 0.513271
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-002",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 57
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 190
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 291
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 588
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2019
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:clause_level:0176"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0176",
+              "score": 0.704666
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0040",
+              "score": 0.578588
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0296",
+              "score": 0.55313
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0016",
+              "score": 0.537596
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0106",
+              "score": 0.52878
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0108",
+              "score": 0.519838
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0056",
+              "score": 0.515955
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0107",
+              "score": 0.512464
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0059",
+              "score": 0.511984
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0158",
+              "score": 0.511604
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-003",
+          "mrr": 0.5,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.0,
+              "hit_rate": 0.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 634
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 737
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1059
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1718
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2035
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:clause_level:0374"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0375",
+              "score": 0.58258
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0374",
+              "score": 0.550407
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0271",
+              "score": 0.483696
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0273",
+              "score": 0.453589
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0018",
+              "score": 0.449248
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0206",
+              "score": 0.448318
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0272",
+              "score": 0.445794
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0377",
+              "score": 0.445712
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0019",
+              "score": 0.443087
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0017",
+              "score": 0.442602
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-004",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.5,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 116
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1206
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1366
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1780
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1913
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:clause_level:0033"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0033"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0034"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0034"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0034",
+              "score": 0.682439
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0033",
+              "score": 0.663814
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0293",
+              "score": 0.551756
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0217",
+              "score": 0.539018
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0100",
+              "score": 0.537943
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0205",
+              "score": 0.533381
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0300",
+              "score": 0.533062
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0218",
+              "score": 0.524608
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0035",
+              "score": 0.519321
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0024",
+              "score": 0.518461
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-005",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 199
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 786
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1781
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 3282
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1781
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:clause_level:0035"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0035"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0035",
+              "score": 0.767628
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0037",
+              "score": 0.658868
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0036",
+              "score": 0.65487
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0043",
+              "score": 0.642322
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0038",
+              "score": 0.627893
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0293",
+              "score": 0.627621
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0039",
+              "score": 0.622913
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0051",
+              "score": 0.613283
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0222",
+              "score": 0.602248
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0047",
+              "score": 0.596687
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-006",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.5,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 61
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 135
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 866
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1876
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2035
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:clause_level:0196"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0197"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0196",
+              "score": 0.753036
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0197",
+              "score": 0.739815
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0199",
+              "score": 0.716756
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0178",
+              "score": 0.689251
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0177",
+              "score": 0.688926
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0182",
+              "score": 0.660775
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0198",
+              "score": 0.656273
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0183",
+              "score": 0.654971
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0201",
+              "score": 0.645733
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0203",
+              "score": 0.639744
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-007",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.4,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 508
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1140
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1709
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2094
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2016
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:clause_level:0177"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0177"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0182"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0182"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0182"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0177",
+              "score": 0.730007
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0182",
+              "score": 0.729753
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0180",
+              "score": 0.711645
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0183",
+              "score": 0.676879
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0178",
+              "score": 0.664397
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0181",
+              "score": 0.643372
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0196",
+              "score": 0.641548
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0294",
+              "score": 0.626397
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0198",
+              "score": 0.619326
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0197",
+              "score": 0.616328
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-008",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.42857142857142855,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 134
+            },
+            "3": {
+              "evidence_recall": 0.7142857142857143,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 292
+            },
+            "5": {
+              "evidence_recall": 0.8571428571428571,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 396
+            },
+            "10": {
+              "evidence_recall": 0.8571428571428571,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 1704
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 0.8571428571428571,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 0.0,
+            "context_tokens": 1988
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:clause_level:0201"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0203"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0204"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0204"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0204"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0205"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0206"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0204",
+              "score": 0.713549
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0201",
+              "score": 0.697403
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0203",
+              "score": 0.693099
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0205",
+              "score": 0.651142
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0194",
+              "score": 0.629294
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0295",
+              "score": 0.619325
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0177",
+              "score": 0.619216
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0234",
+              "score": 0.617279
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0199",
+              "score": 0.615026
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0197",
+              "score": 0.608824
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-009",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.125,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 84
+            },
+            "3": {
+              "evidence_recall": 0.625,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 237
+            },
+            "5": {
+              "evidence_recall": 0.625,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 1312
+            },
+            "10": {
+              "evidence_recall": 0.75,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 2281
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 0.75,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 0.0,
+            "context_tokens": 1977
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:clause_level:0208"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0209"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0209"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0209"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0210"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0211"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0184"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0200"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0210",
+              "score": 0.745454
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0209",
+              "score": 0.716179
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0211",
+              "score": 0.702812
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0234",
+              "score": 0.673654
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0177",
+              "score": 0.670434
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0182",
+              "score": 0.665245
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0208",
+              "score": 0.656439
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0295",
+              "score": 0.656191
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0266",
+              "score": 0.652017
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0196",
+              "score": 0.651209
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-010",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.3333333333333333,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 106
+            },
+            "3": {
+              "evidence_recall": 0.6666666666666666,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 670
+            },
+            "5": {
+              "evidence_recall": 0.6666666666666666,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 768
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1433
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1908
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:clause_level:0215"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0224"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0225"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0224",
+              "score": 0.7288
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0225",
+              "score": 0.678616
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0037",
+              "score": 0.657548
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0217",
+              "score": 0.655089
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0214",
+              "score": 0.64433
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0215",
+              "score": 0.631965
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0266",
+              "score": 0.631302
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0036",
+              "score": 0.631083
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0035",
+              "score": 0.627397
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0229",
+              "score": 0.611197
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-011",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 73
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 182
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 411
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2175
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1903
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:clause_level:0076"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0076",
+              "score": 0.752575
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0376",
+              "score": 0.655601
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0099",
+              "score": 0.646524
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0071",
+              "score": 0.632292
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0100",
+              "score": 0.629818
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0087",
+              "score": 0.626173
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0094",
+              "score": 0.614299
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0113",
+              "score": 0.603924
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0093",
+              "score": 0.598243
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0089",
+              "score": 0.59284
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-012",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 116
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 297
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 623
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1819
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2048
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:clause_level:0246"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0246",
+              "score": 0.758942
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0241",
+              "score": 0.675061
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0248",
+              "score": 0.637931
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0242",
+              "score": 0.625464
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0247",
+              "score": 0.567011
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0234",
+              "score": 0.562935
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0244",
+              "score": 0.562679
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0249",
+              "score": 0.546752
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0188",
+              "score": 0.540412
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0298",
+              "score": 0.53753
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-013",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 96
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1239
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1714
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 2257
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1974
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:clause_level:0300"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0300",
+              "score": 0.684104
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0293",
+              "score": 0.626949
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0018",
+              "score": 0.621885
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0017",
+              "score": 0.615333
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0298",
+              "score": 0.612477
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0019",
+              "score": 0.591657
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0034",
+              "score": 0.5848
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0301",
+              "score": 0.579121
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0303",
+              "score": 0.577632
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0016",
+              "score": 0.566992
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-014",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.25,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 13
+            },
+            "3": {
+              "evidence_recall": 0.75,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 173
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 288
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 749
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2022
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:clause_level:0250"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0250"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0251"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0252"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0252",
+              "score": 0.67802
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0250",
+              "score": 0.673999
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0277",
+              "score": 0.624029
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0251",
+              "score": 0.620299
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0261",
+              "score": 0.544797
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0260",
+              "score": 0.535935
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0268",
+              "score": 0.528802
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0253",
+              "score": 0.518561
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0203",
+              "score": 0.515865
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0266",
+              "score": 0.501149
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-015",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 167
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 392
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 739
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1795
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2006
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:clause_level:0294"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0294",
+              "score": 0.67798
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0295",
+              "score": 0.561302
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0227",
+              "score": 0.558577
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0072",
+              "score": 0.553298
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0316",
+              "score": 0.552777
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0217",
+              "score": 0.549705
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0344",
+              "score": 0.549446
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0182",
+              "score": 0.54502
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0056",
+              "score": 0.540778
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0180",
+              "score": 0.539902
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-016",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 324
+            },
+            "3": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 896
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1079
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1664
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2023
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:clause_level:0238"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0238"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0238"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0238"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0238",
+              "score": 0.794033
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0242",
+              "score": 0.74399
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0343",
+              "score": 0.704821
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0240",
+              "score": 0.652853
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0239",
+              "score": 0.637408
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0363",
+              "score": 0.637194
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0237",
+              "score": 0.63375
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0151",
+              "score": 0.631405
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0371",
+              "score": 0.629671
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0034",
+              "score": 0.62698
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-017",
+          "mrr": 0.5,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.0,
+              "hit_rate": 0.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 568
+            },
+            "3": {
+              "evidence_recall": 0.6666666666666666,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 670
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1076
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1884
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 2046
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:clause_level:0069"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0070"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0072"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0067",
+              "score": 0.735203
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0069",
+              "score": 0.708936
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0072",
+              "score": 0.708803
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0070",
+              "score": 0.70127
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0063",
+              "score": 0.680468
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0066",
+              "score": 0.654996
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0061",
+              "score": 0.650178
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0058",
+              "score": 0.6365
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0059",
+              "score": 0.634789
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0064",
+              "score": 0.628333
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-018",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.25,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 168
+            },
+            "3": {
+              "evidence_recall": 0.5,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 307
+            },
+            "5": {
+              "evidence_recall": 0.5,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 656
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1183
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1476
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:clause_level:0045"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0046"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0046"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0042"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0042",
+              "score": 0.68469
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0049",
+              "score": 0.674528
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0045",
+              "score": 0.673211
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0051",
+              "score": 0.662284
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0047",
+              "score": 0.63503
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0043",
+              "score": 0.617646
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0041",
+              "score": 0.615701
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0046",
+              "score": 0.605721
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0048",
+              "score": 0.594089
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0052",
+              "score": 0.58751
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-019",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.3333333333333333,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 273
+            },
+            "3": {
+              "evidence_recall": 0.6666666666666666,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 477
+            },
+            "5": {
+              "evidence_recall": 0.8333333333333334,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 769
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1478
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1973
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:clause_level:0125"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0126"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0126"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0127"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0130"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0132"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0126",
+              "score": 0.775809
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0125",
+              "score": 0.74659
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0132",
+              "score": 0.743844
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0120",
+              "score": 0.704756
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0127",
+              "score": 0.703024
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0130",
+              "score": 0.682831
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0138",
+              "score": 0.675095
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0129",
+              "score": 0.659111
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0134",
+              "score": 0.655369
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0122",
+              "score": 0.653393
+            }
+          ]
+        },
+        {
+          "question_id": "145-2020-ND-CP-en-020",
+          "mrr": 1.0,
+          "metrics_at_k": {
+            "1": {
+              "evidence_recall": 0.3333333333333333,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 63
+            },
+            "3": {
+              "evidence_recall": 0.6666666666666666,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 0.0,
+              "context_tokens": 307
+            },
+            "5": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 650
+            },
+            "10": {
+              "evidence_recall": 1.0,
+              "hit_rate": 1.0,
+              "all_evidence_rate": 1.0,
+              "context_tokens": 1009
+            }
+          },
+          "metrics_at_token_budget": {
+            "evidence_recall": 1.0,
+            "hit_rate": 1.0,
+            "all_evidence_rate": 1.0,
+            "context_tokens": 1485
+          },
+          "required_chunk_ids": [
+            [
+              "145-2020-ND-CP-en:clause_level:0255"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0268"
+            ],
+            [
+              "145-2020-ND-CP-en:clause_level:0267"
+            ]
+          ],
+          "top_results": [
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0268",
+              "score": 0.768526
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0269",
+              "score": 0.765413
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0267",
+              "score": 0.727333
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0255",
+              "score": 0.688472
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0266",
+              "score": 0.641738
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0187",
+              "score": 0.619672
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0295",
+              "score": 0.61146
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0252",
+              "score": 0.608965
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0262",
+              "score": 0.582848
+            },
+            {
+              "chunk_id": "145-2020-ND-CP-en:clause_level:0275",
+              "score": 0.569459
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
