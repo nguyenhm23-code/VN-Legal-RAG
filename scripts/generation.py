@@ -3,6 +3,7 @@
 import json
 from http.client import HTTPException
 from time import sleep
+import sys
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote
 from urllib.request import Request, urlopen
@@ -39,7 +40,7 @@ def _read_answer(body):
     return answer
 
 
-def generate_answer(question, chunks, *, api_key, model):
+def generate_answer(question, chunks, *, api_key, model, fallback_model=""):
     """Return answer text for a question and the chunks selected by retrieval.
 
     Invalid inputs raise ValueError. Gemini failures raise GenerationError.
@@ -67,30 +68,35 @@ def generate_answer(question, chunks, *, api_key, model):
         "systemInstruction": {"parts": [{"text": SYSTEM_INSTRUCTION}]},
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
     }
-    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{quote(model, safe='')}:generateContent"
-    request = Request(
-        endpoint,
-        data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json"},
-        method="POST",
-    )
-    request.add_unredirected_header("X-Goog-Api-Key", api_key)
-
-    for attempt in range(2):
+    fallback_model = fallback_model.strip().removeprefix("models/")
+    for attempt, current_model in enumerate((model, fallback_model or model)):
+        endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{quote(current_model, safe='')}:generateContent"
+        request = Request(
+            endpoint,
+            data=json.dumps(payload).encode("utf-8"),
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        request.add_unredirected_header("X-Goog-Api-Key", api_key)
         try:
             with urlopen(request, timeout=30) as response:
                 body = json.load(response)
         except HTTPError as error:
             error.close()
-            if attempt == 1 or error.code != 503:
+            if attempt == 1 or error.code not in (500, 502, 503, 504):
                 raise GenerationError(f"Gemini API returned HTTP {error.code}.", status=error.code) from None
+            failure = f"HTTP {error.code}"
         except (OSError, HTTPException) as error:
             reason = error.reason if isinstance(error, URLError) else error
-            if attempt == 1 or not isinstance(reason, TimeoutError):
+            if not isinstance(reason, TimeoutError):
                 raise GenerationError("Could not reach Gemini or read its response.") from None
+            if attempt == 1:
+                raise GenerationError("Gemini timed out after two attempts.") from None
+            failure = "timeout"
         except ValueError:
             raise GenerationError("Gemini returned invalid JSON.") from None
         else:
             return _read_answer(body)
 
+        print(f"Gemini {model}: {failure}. Retrying with {fallback_model or model}.", file=sys.stderr)
         sleep(1)
