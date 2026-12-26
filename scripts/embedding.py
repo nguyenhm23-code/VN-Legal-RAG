@@ -2,14 +2,16 @@
 
 import argparse
 import hashlib
+import io
 import json
 import os
-import tempfile
 import time
 from pathlib import Path
 
 import numpy as np
 import torch
+
+from vector_store import initialize, save_index
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -66,31 +68,23 @@ def encode_texts(model, texts, batch_size=4, show_progress=False):
     return vectors / norms, token_lengths
 
 
-def write_index(strategy, vectors, manifest):
+def import_index(strategy):
+    """Validate the original on-disk artifacts before publishing them."""
     directory = INDEX_DIR / strategy
-    directory.mkdir(parents=True, exist_ok=True)
-    vector_path = directory / f"{VARIANT_ID}.npy"
-    manifest_path = directory / f"{VARIANT_ID}.json"
-
-    vector_temp = manifest_temp = None
-    try:
-        with tempfile.NamedTemporaryFile(mode="wb", dir=directory, suffix=".tmp", delete=False) as file:
-            vector_temp = Path(file.name)
-            np.save(file, vectors, allow_pickle=False)
-        manifest["vector_file"] = vector_path.relative_to(ROOT).as_posix()
-        manifest["vector_sha256"] = hashlib.sha256(vector_temp.read_bytes()).hexdigest()
-
-        with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=directory,
-                                         suffix=".tmp", delete=False) as file:
-            manifest_temp = Path(file.name)
-            json.dump(manifest, file, ensure_ascii=False, indent=2)
-            file.write("\n")
-        vector_temp.replace(vector_path)
-        manifest_temp.replace(manifest_path)
-    finally:
-        for temporary in (vector_temp, manifest_temp):
-            if temporary is not None:
-                temporary.unlink(missing_ok=True)
+    manifest = json.loads((directory / f"{VARIANT_ID}.json").read_bytes())
+    raw = (CHUNKS_DIR / strategy / f"{VARIANT_ID}.json").read_bytes()
+    payload = json.loads(raw)
+    for metadata in (manifest, payload):
+        if metadata["strategy"] != strategy or metadata["variant_id"] != VARIANT_ID:
+            raise ValueError(f"Unexpected strategy or variant for {strategy}")
+    if hashlib.sha256(raw).hexdigest() != manifest["chunk_file_sha256"]:
+        raise ValueError(f"Chunks for {strategy} have changed. Rebuild their embeddings.")
+    binary = (directory / f"{VARIANT_ID}.npy").read_bytes()
+    if hashlib.sha256(binary).hexdigest() != manifest["vector_sha256"]:
+        raise ValueError(f"Invalid vector checksum for {strategy}")
+    vectors = np.load(io.BytesIO(binary), allow_pickle=False)
+    save_index(manifest, payload["chunks"], vectors)
+    print(f"{strategy}: {len(vectors)} vectors in PostgreSQL")
 
 
 def build_index(strategy, model, revision, batch_size):
@@ -128,7 +122,8 @@ def build_index(strategy, model, revision, batch_size):
         "chunk_file_sha256": hashlib.sha256(raw).hexdigest(),
         "chunk_ids": chunk_ids,
     }
-    write_index(strategy, vectors, manifest)
+    manifest["vector_sha256"] = hashlib.sha256(vectors.tobytes()).hexdigest()
+    save_index(manifest, chunks, vectors)
     print(f"{strategy}: {vectors.shape} in {elapsed:.2f}s; longest input {max(lengths)} tokens")
 
 
@@ -136,13 +131,19 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--strategy", choices=STRATEGIES, help="Embed just one strategy")
     parser.add_argument("--batch-size", type=int, default=4)
+    parser.add_argument("--import-existing", action="store_true", help="Import existing JSON and NPY indexes")
     args = parser.parse_args()
     if args.batch_size < 1:
         parser.error("--batch-size must be positive")
 
-    model, revision = load_model()
-    for strategy in STRATEGIES:
-        if not args.strategy or args.strategy == strategy:
+    initialize()
+    strategies = [args.strategy] if args.strategy else STRATEGIES
+    if args.import_existing:
+        for strategy in strategies:
+            import_index(strategy)
+    else:
+        model, revision = load_model()
+        for strategy in strategies:
             build_index(strategy, model, revision, args.batch_size)
 
 

@@ -1,8 +1,6 @@
 """Search legal chunks using dense, BM25 or hybrid retrieval."""
 
 import argparse
-import hashlib
-import io
 import json
 import math
 import re
@@ -11,52 +9,8 @@ from collections import Counter
 
 import numpy as np
 
-from embedding import CHUNKS_DIR, INDEX_DIR, ROOT, STRATEGIES, VARIANT_ID, encode_texts, load_model
-
-
-def load_chunks(strategy):
-    path = CHUNKS_DIR / strategy / f"{VARIANT_ID}.json"
-    payload = json.loads(path.read_text(encoding="utf-8"))
-    if payload["strategy"] != strategy or payload["variant_id"] != VARIANT_ID:
-        raise ValueError(f"Unexpected strategy or variant in {path.name}")
-    return payload["chunks"]
-
-
-def load_index(strategy):
-    path = INDEX_DIR / strategy / f"{VARIANT_ID}.json"
-    manifest = json.loads(path.read_text(encoding="utf-8"))
-
-    raw_chunks = (ROOT / manifest["chunk_file"]).read_bytes()
-    if hashlib.sha256(raw_chunks).hexdigest() != manifest["chunk_file_sha256"]:
-        raise ValueError(f"Chunks for {strategy} have changed. Rebuild their embeddings.")
-    chunks = json.loads(raw_chunks)["chunks"]
-    if [chunk["chunk_id"] for chunk in chunks] != manifest["chunk_ids"]:
-        raise ValueError(f"Chunk order does not match the {strategy} index")
-
-    raw_vectors = (ROOT / manifest["vector_file"]).read_bytes()
-    if hashlib.sha256(raw_vectors).hexdigest() != manifest["vector_sha256"]:
-        raise ValueError(f"Vector file checksum does not match the {strategy} manifest")
-    vectors = np.load(io.BytesIO(raw_vectors), allow_pickle=False)
-    if vectors.shape != (len(chunks), manifest["dimensions"]):
-        raise ValueError(f"Vector shape does not match the {strategy} index")
-    if not np.allclose(np.linalg.norm(vectors, axis=1), 1.0, atol=1e-5):
-        raise ValueError(f"Vectors in {strategy} are not L2-normalized")
-    return manifest, chunks, vectors
-
-
-def cosine_search(vectors, query_vector, top_k=5):
-    """Return (chunk index, cosine score) for the highest-scoring vectors."""
-    if top_k < 1:
-        raise ValueError("top_k must be positive")
-    query = np.asarray(query_vector, dtype=np.float32)
-    norm = np.linalg.norm(query)
-    if query.shape != (vectors.shape[1],) or not np.isfinite(norm) or norm <= 0:
-        raise ValueError("Invalid query vector")
-
-    # Indexed vectors are unit length, so a dot product gives cosine similarity.
-    scores = vectors @ (query / norm)
-    indices = np.argsort(-scores, kind="stable")[:top_k]
-    return [(int(index), float(scores[index])) for index in indices]
+from embedding import STRATEGIES, VARIANT_ID, encode_texts, load_model
+from vector_store import cosine_search, load_index
 
 
 def tokenize(text):
@@ -171,24 +125,23 @@ def main():
     if not 0 <= args.alpha <= 1:
         parser.error("--alpha must be between 0 and 1")
 
+    manifest, chunks, index_id = load_index(args.strategy, VARIANT_ID)
     if args.method == "bm25":
-        chunks = load_chunks(args.strategy)
         ranked = BM25Index(chunks).search(args.query, args.top_k)
     else:
-        manifest, chunks, vectors = load_index(args.strategy)
         model, revision = load_model()
         if manifest["model_revision"] != revision["revision"]:
             raise ValueError("Query model revision does not match the indexed embeddings")
         query_vectors, _ = encode_texts(model, [args.query])
         if args.method == "hybrid":
-            dense_ranked = cosine_search(vectors, query_vectors[0], top_k=len(chunks))
+            dense_ranked = cosine_search(index_id, query_vectors[0], top_k=len(chunks))
             bm25_ranked = BM25Index(chunks).search(args.query, top_k=len(chunks))
             if args.fusion == "rrf":
                 ranked = reciprocal_rank_fusion(dense_ranked, bm25_ranked, args.top_k)
             else:
                 ranked = weighted_score_fusion(dense_ranked, bm25_ranked, args.top_k, args.alpha)
         else:
-            ranked = cosine_search(vectors, query_vectors[0], args.top_k)
+            ranked = cosine_search(index_id, query_vectors[0], args.top_k)
 
     for rank, (index, score) in enumerate(ranked, start=1):
         chunk = chunks[index]

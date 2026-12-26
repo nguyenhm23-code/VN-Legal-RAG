@@ -134,7 +134,7 @@ def summarize_results(results):
 
 
 def evaluate_strategy(strategy, index_data, query_vectors, questions, evidence, canonical_text, compare=False):
-    _, chunks, vectors = index_data
+    _, chunks, index_id = index_data
     text, intervals = reconstruct_text(strategy, chunks)
     if canonical_text != text:
         raise ValueError(f"{strategy} does not reconstruct the common source text")
@@ -146,7 +146,7 @@ def evaluate_strategy(strategy, index_data, query_vectors, questions, evidence, 
     bm25_index = BM25Index(chunks, **BM25_PARAMETERS) if compare else None
     for question, query_vector in zip(questions, query_vectors):
         requirements = required_chunks(evidence[question["id"]], intervals, canonical_text)
-        dense_ranked = cosine_search(vectors, query_vector, top_k=len(chunks))
+        dense_ranked = cosine_search(index_id, query_vector, top_k=len(chunks))
         rankings = {"dense": dense_ranked}
         if compare:
             bm25_ranked = bm25_index.search(question["question"], top_k=len(chunks))
@@ -173,7 +173,7 @@ def main():
     if not questions:
         raise ValueError("No verified, answerable questions to evaluate")
 
-    indexes = {strategy: load_index(strategy) for strategy in STRATEGIES}
+    indexes = {strategy: load_index(strategy, VARIANT_ID) for strategy in STRATEGIES}
     canonical_text, _ = reconstruct_text("fixed_size", indexes["fixed_size"][1])
     evidence = find_evidence(questions, canonical_text)
 

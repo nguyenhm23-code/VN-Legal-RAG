@@ -7,11 +7,12 @@ import time
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
+import psycopg
 from dotenv import load_dotenv
 
-from embedding import ROOT, encode_texts, load_model
+from embedding import ROOT, VARIANT_ID, encode_texts, load_model
 from generation import GenerationError, generate_answer
-from retrieval import cosine_search, load_index
+from vector_store import cosine_search, load_index
 
 
 STRATEGY = "clause_level"
@@ -132,7 +133,7 @@ def main():
     if not (gemini_api_key and gemini_model):
         print("Thiếu GEMINI_API_KEY hoặc GEMINI_MODEL.", file=sys.stderr)
 
-    manifest, chunks, vectors = load_index(STRATEGY)
+    manifest, chunks, index_id = load_index(STRATEGY, VARIANT_ID)
     _, source_url = load_source(manifest["variant_id"])
     model, revision = load_model()
     if manifest["model_revision"] != revision["revision"]:
@@ -143,7 +144,11 @@ def main():
             return GENERATION_UNAVAILABLE_MESSAGE
 
         query_vectors, _ = encode_texts(model, [query])
-        ranked = cosine_search(vectors, query_vectors[0], top_k=TOP_K)
+        try:
+            ranked = cosine_search(index_id, query_vectors[0], top_k=TOP_K)
+        except psycopg.Error as error:
+            print(f"PostgreSQL error: {type(error).__name__}", file=sys.stderr)
+            return "Tạm thời chưa tra cứu được văn bản. Bạn vui lòng thử lại sau."
         selected_chunks = [chunks[index] for index, _ in ranked]
         if not selected_chunks:
             return "Không tìm thấy đoạn trích để trả lời câu hỏi này."
