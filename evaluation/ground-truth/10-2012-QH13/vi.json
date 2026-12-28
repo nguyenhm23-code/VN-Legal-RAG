@@ -1,0 +1,521 @@
+[
+  {
+    "id": "10-2012-QH13-vi-001",
+    "question": "Khi ký hợp đồng lao động bằng văn bản, người lao động được giữ mấy bản?",
+    "question_language": "vi",
+    "as_of_date": "2017-01-01",
+    "answer": "Người lao động giữ một trong hai bản.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-vi",
+        "article": "16",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "1. Hợp đồng lao động phải được giao kết bằng văn bản và được làm thành 02 bản, người lao động giữ 01 bản, người sử dụng lao động giữ 01 bản, trừ trường hợp quy định tại khoản 2 Điều này.",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/09/10_laodong.doc"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-vi-002",
+    "question": "Hai bên có thể giao kết bằng lời nói nếu công việc tạm thời kéo dài đúng ba tháng không?",
+    "question_language": "vi",
+    "as_of_date": "2017-01-01",
+    "answer": "Không thuộc ngoại lệ này vì công việc tạm thời phải có thời hạn dưới ba tháng.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "exception"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-vi",
+        "article": "16",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "2. Đối với công việc tạm thời có thời hạn dưới 03 tháng, các bên có thể giao kết hợp đồng lao động bằng lời nói.",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/09/10_laodong.doc"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-vi-003",
+    "question": "Công ty có được giữ bản chính chứng chỉ nghề của người lao động khi ký hợp đồng không?",
+    "question_language": "vi",
+    "as_of_date": "2017-01-01",
+    "answer": "Không. Việc giữ bản chính chứng chỉ của người lao động bị cấm.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-vi",
+        "article": "20",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "Điều 20. Những hành vi người sử dụng lao động không được làm khi giao kết, thực hiện hợp đồng lao động\n1. Giữ bản chính giấy tờ tuỳ thân, văn bằng, chứng chỉ của người lao động.",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/09/10_laodong.doc"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-vi-004",
+    "question": "Doanh nghiệp yêu cầu nhân viên đặt cọc 5 triệu đồng để bảo đảm thực hiện hợp đồng có được không?",
+    "question_language": "vi",
+    "as_of_date": "2017-01-01",
+    "answer": "Không. Người sử dụng lao động bị cấm yêu cầu bảo đảm bằng tiền hoặc tài sản khác.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-vi",
+        "article": "20",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "Điều 20. Những hành vi người sử dụng lao động không được làm khi giao kết, thực hiện hợp đồng lao động\n1. Giữ bản chính giấy tờ tuỳ thân, văn bằng, chứng chỉ của người lao động.\n2. Yêu cầu người lao động phải thực hiện biện pháp bảo đảm bằng tiền hoặc tài sản khác cho việc thực hiện hợp đồng lao động.",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/09/10_laodong.doc"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-vi-005",
+    "question": "Muốn ký hợp đồng lao động với hai công ty cùng lúc, người lao động phải bảo đảm điều gì?",
+    "question_language": "vi",
+    "as_of_date": "2017-01-01",
+    "answer": "Phải thực hiện đầy đủ các nội dung đã giao kết với từng bên.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-vi",
+        "article": "21",
+        "clause": null,
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "Người lao động có thể giao kết hợp đồng lao động với nhiều người sử dụng lao động, nhưng phải bảo đảm thực hiện đầy đủ các nội dung đã giao kết.",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/09/10_laodong.doc"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-vi-006",
+    "question": "Người làm việc theo hợp đồng lao động mùa vụ có phải thử việc không?",
+    "question_language": "vi",
+    "as_of_date": "2017-01-01",
+    "answer": "Không phải thử việc.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "exception"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-vi",
+        "article": "26",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "2. Người lao động làm việc theo hợp đồng lao động mùa vụ thì không phải thử việc.",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/09/10_laodong.doc"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-vi-007",
+    "question": "Một công ty được thử việc một người bao nhiêu lần cho cùng một công việc?",
+    "question_language": "vi",
+    "as_of_date": "2017-01-01",
+    "answer": "Chỉ một lần.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-vi",
+        "article": "27",
+        "clause": null,
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "Thời gian thử việc căn cứ vào tính chất và mức độ phức tạp của công việc nhưng chỉ được thử việc 01 lần đối với một công việc và bảo đảm các điều kiện sau đây:",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/09/10_laodong.doc"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-vi-008",
+    "question": "Công việc yêu cầu trình độ trung cấp nghề được thử việc tối đa bao lâu?",
+    "question_language": "vi",
+    "as_of_date": "2017-01-01",
+    "answer": "Tối đa 30 ngày.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-vi",
+        "article": "27",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "2. Không quá 30 ngày đối với công việc có chức danh nghề cần trình độ chuyên môn kỹ thuật trung cấp nghề, trung cấp chuyên nghiệp, công nhân kỹ thuật, nhân viên nghiệp vụ.",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/09/10_laodong.doc"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-vi-009",
+    "question": "Nếu lương của công việc là 10 triệu đồng mỗi tháng thì mức lương thử việc thấp nhất là bao nhiêu?",
+    "question_language": "vi",
+    "as_of_date": "2017-01-01",
+    "answer": "8,5 triệu đồng mỗi tháng, bằng 85% lương của công việc.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-vi",
+        "article": "28",
+        "clause": null,
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "Tiền lương của người lao động trong thời gian thử việc do hai bên thoả thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó.",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/09/10_laodong.doc"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-vi-010",
+    "question": "Công ty phải báo cho người lao động về thời điểm chấm dứt hợp đồng xác định thời hạn bằng hình thức nào và trước khi hết hạn bao lâu?",
+    "question_language": "vi",
+    "as_of_date": "2017-01-01",
+    "answer": "Thông báo bằng văn bản ít nhất 15 ngày trước ngày hết hạn.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "procedure"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-vi",
+        "article": "47",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "1. Ít nhất 15 ngày trước ngày hợp đồng lao động xác định thời hạn hết hạn, người sử dụng lao động phải thông báo bằng văn bản cho người lao động biết thời điểm chấm dứt hợp đồng lao động.",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/09/10_laodong.doc"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-vi-011",
+    "question": "Khi chấm dứt hợp đồng, hai bên thường phải thanh toán quyền lợi trong bao lâu và có thể kéo dài tối đa đến khi nào trong trường hợp đặc biệt?",
+    "question_language": "vi",
+    "as_of_date": "2017-01-01",
+    "answer": "Thông thường là 7 ngày làm việc kể từ ngày chấm dứt hợp đồng. Trường hợp đặc biệt có thể kéo dài nhưng tối đa là 30 ngày.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "exception"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-vi",
+        "article": "47",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "2. Trong thời hạn 07 ngày làm việc, kể từ ngày chấm dứt hợp đồng lao động, hai bên có trách nhiệm thanh toán đầy đủ các khoản có liên quan đến quyền lợi của mỗi bên; trường hợp đặc biệt, có thể kéo dài nhưng không được quá 30 ngày.",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/09/10_laodong.doc"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-vi-012",
+    "question": "Nếu đơn giá lương là 50.000 đồng một giờ thì làm thêm 3 giờ ban ngày vào ngày nghỉ hằng tuần được trả ít nhất bao nhiêu?",
+    "question_language": "vi",
+    "as_of_date": "2017-01-01",
+    "answer": "Ít nhất 300.000 đồng, tính bằng 3 × 50.000 × 200%.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-vi",
+        "article": "97",
+        "clause": "1",
+        "point": "b",
+        "pdf_page_1_based": null,
+        "verbatim_span": "1. Người lao động làm thêm giờ được trả lương tính theo đơn giá tiền lương hoặc tiền lương theo công việc đang làm như sau:\na) Vào ngày thường, ít nhất bằng 150%;\nb) Vào ngày nghỉ hằng tuần, ít nhất bằng 200%;",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/09/10_laodong.doc"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-vi-013",
+    "question": "Giới hạn thời giờ làm việc bình thường trong một tuần là bao nhiêu?",
+    "question_language": "vi",
+    "as_of_date": "2017-01-01",
+    "answer": "Tối đa 48 giờ.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-vi",
+        "article": "104",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "1. Thời giờ làm việc bình thường không quá 08 giờ trong 01 ngày và 48 giờ trong 01 tuần.",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/09/10_laodong.doc"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-vi-014",
+    "question": "Nếu chu kỳ lao động khiến việc nghỉ hằng tuần không thể thực hiện được, bình quân mỗi tháng phải được nghỉ tối thiểu mấy ngày?",
+    "question_language": "vi",
+    "as_of_date": "2017-01-01",
+    "answer": "Ít nhất 4 ngày mỗi tháng tính bình quân.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "exception"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-vi",
+        "article": "110",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "1. Mỗi tuần, người lao động được nghỉ ít nhất 24 giờ liên tục. Trong trường hợp đặc biệt do chu kỳ lao động không thể nghỉ hằng tuần, thì người sử dụng lao động có trách nhiệm bảo đảm cho người lao động được nghỉ tính bình quân 01 tháng ít nhất 04 ngày.",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/09/10_laodong.doc"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-vi-015",
+    "question": "Một người làm việc trong điều kiện bình thường đủ 15 năm cho cùng một công ty được nghỉ phép năm bao nhiêu ngày hưởng nguyên lương?",
+    "question_language": "vi",
+    "as_of_date": "2017-01-01",
+    "answer": "15 ngày làm việc, gồm 12 ngày cơ bản và 3 ngày tăng thêm theo thâm niên.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "multi_hop",
+      "cross_reference",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-vi",
+        "article": "111",
+        "clause": "1",
+        "point": "a",
+        "pdf_page_1_based": null,
+        "verbatim_span": "1. Người lao động có đủ 12 tháng làm việc cho một người sử dụng lao động thì được nghỉ hằng năm, hưởng nguyên lương theo hợp đồng lao động như sau:\na) 12 ngày làm việc đối với người làm công việc trong điều kiện bình thường;",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/09/10_laodong.doc"
+      },
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-vi",
+        "article": "112",
+        "clause": null,
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "Cứ 05 năm làm việc cho một người sử dụng lao động thì số ngày nghỉ hằng năm của người lao động theo quy định tại khoản 1 Điều 111 của Bộ luật này được tăng thêm tương ứng 01 ngày.",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/09/10_laodong.doc"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-vi-016",
+    "question": "Người lao động được nghỉ hưởng nguyên lương bao nhiêu ngày vào Tết Âm lịch?",
+    "question_language": "vi",
+    "as_of_date": "2017-01-01",
+    "answer": "5 ngày.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-vi",
+        "article": "115",
+        "clause": "1",
+        "point": "b",
+        "pdf_page_1_based": null,
+        "verbatim_span": "1. Người lao động được nghỉ làm việc, hưởng nguyên lương trong những ngày lễ, tết sau đây:\na) Tết Dương lịch 01 ngày (ngày 01 tháng 01 dương lịch);\nb) Tết Âm lịch 05 ngày;",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/09/10_laodong.doc"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-vi-017",
+    "question": "Khi con kết hôn, người lao động được nghỉ việc riêng hưởng nguyên lương mấy ngày?",
+    "question_language": "vi",
+    "as_of_date": "2017-01-01",
+    "answer": "Một ngày.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-vi",
+        "article": "116",
+        "clause": "1",
+        "point": "b",
+        "pdf_page_1_based": null,
+        "verbatim_span": "1. Người lao động được nghỉ việc riêng mà vẫn hưởng nguyên lương trong những trường hợp sau đây:\na) Kết hôn: nghỉ 03 ngày;\nb) Con kết hôn: nghỉ 01 ngày;",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/09/10_laodong.doc"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-vi-018",
+    "question": "Cơ sở sử dụng đúng 10 lao động có phải lập nội quy lao động bằng văn bản không?",
+    "question_language": "vi",
+    "as_of_date": "2017-01-01",
+    "answer": "Có, vì quy định áp dụng từ 10 người lao động trở lên.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-vi",
+        "article": "119",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "1. Người sử dụng lao động sử dụng từ 10 người lao động trở lên phải có nội quy lao động bằng văn bản.",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/09/10_laodong.doc"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-vi-019",
+    "question": "Lao động nữ sinh đôi được nghỉ tổng cộng bao nhiêu tháng và được nghỉ trước sinh tối đa bao lâu?",
+    "question_language": "vi",
+    "as_of_date": "2017-01-01",
+    "answer": "Tổng cộng 7 tháng, trong đó nghỉ trước sinh tối đa 2 tháng.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-vi",
+        "article": "157",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "1. Lao động nữ được nghỉ trước và sau khi sinh con là 06 tháng.\nTrường hợp lao động nữ sinh đôi trở lên thì tính từ con thứ 02 trở đi, cứ mỗi con, người mẹ được nghỉ thêm 01 tháng.\nThời gian nghỉ trước khi sinh tối đa không quá 02 tháng.",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/09/10_laodong.doc"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-vi-020",
+    "question": "Giấy phép lao động có thời hạn tối đa bao lâu?",
+    "question_language": "vi",
+    "as_of_date": "2017-01-01",
+    "answer": "Tối đa 2 năm.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-vi",
+        "article": "173",
+        "clause": null,
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "Thời hạn của giấy phép lao động tối đa là 02 năm.",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2012/09/10_laodong.doc"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  }
+]

@@ -1,0 +1,509 @@
+[
+  {
+    "id": "148-2018-ND-CP-en-001",
+    "question": "Who may sign for a cooperative by virtue of the cooperative’s charter under the amended rule?",
+    "question_language": "en",
+    "as_of_date": "2019-01-01",
+    "answer": "The legal representative identified in the charter.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "148-2018-ND-CP",
+        "variant_id": "148-2018-ND-CP-en",
+        "article": "1",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "1. Clause 1 of Article 3 is amended as follows:\n“1. The person concluding labor contracts on the employer side (hereinafter referred to as “the employer’s authorized signatory”) is either:\na) The legal representative specified in the charter of the enterprise or cooperative;",
+        "source_url": "https://dulieuphapluat.vn/van-ban/lao-dong-van-ban/decree-1482018nd-cp-amending-decree-052015nd-cp-guiding-the-labor-code-1013096.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "148-2018-ND-CP-en-002",
+    "question": "How may the head of an organization with legal status empower another person to conclude employment contracts?",
+    "question_language": "en",
+    "as_of_date": "2019-01-01",
+    "answer": "By authorizing that person in writing.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "procedure"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "148-2018-ND-CP",
+        "variant_id": "148-2018-ND-CP-en",
+        "article": "1",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "1. Clause 1 of Article 3 is amended as follows:\n“1. The person concluding labor contracts on the employer side (hereinafter referred to as “the employer’s authorized signatory”) is either:\na) The legal representative specified in the charter of the enterprise or cooperative;\nb) The head of the organization that has a legal status as prescribed by law;\nc) The person authorized to act as the representative by the household, artel or organization without a legal status;\nd) The individual directly using the employee;\ne) A person authorized in writing by the legal representative mentioned in Point a or the head of the organization mentioned in Point b of this Clause to conclude employment contracts.\"",
+        "source_url": "https://dulieuphapluat.vn/van-ban/lao-dong-van-ban/decree-1482018nd-cp-amending-decree-052015nd-cp-guiding-the-labor-code-1013096.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "148-2018-ND-CP-en-003",
+    "question": "What details must the promotion and pay rise provision cover under amended Article 4(6)?",
+    "question_language": "en",
+    "as_of_date": "2019-01-01",
+    "answer": "The requirements, timing and resulting salary under the employer’s rules or collective bargaining agreement.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "148-2018-ND-CP",
+        "variant_id": "148-2018-ND-CP-en",
+        "article": "1",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "2. Clauses 6, 7, 8 and 9 of Article 4 are amended as follows:\n“6. Promotion and pay rise: requirements, time, and the salary after promotion or pay rise under the employer’s rules or the collective bargaining agreement.",
+        "source_url": "https://dulieuphapluat.vn/van-ban/lao-dong-van-ban/decree-1482018nd-cp-amending-decree-052015nd-cp-guiding-the-labor-code-1013096.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "148-2018-ND-CP-en-004",
+    "question": "Which insurance schemes are listed in the revised employment contract provision on insurance?",
+    "question_language": "en",
+    "as_of_date": "2019-01-01",
+    "answer": "Social insurance, unemployment insurance and health insurance.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "148-2018-ND-CP",
+        "variant_id": "148-2018-ND-CP-en",
+        "article": "1",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "2. Clauses 6, 7, 8 and 9 of Article 4 are amended as follows:\n“6. Promotion and pay rise: requirements, time, and the salary after promotion or pay rise under the employer’s rules or the collective bargaining agreement.\n7. Working time and rest time agreed by both parties or under the employer’s rules or the collective bargaining agreement and regulations of law.\n8. Personal protective equipment under the working regulations, the employer’s rules, collective bargaining agreement and regulations of law on occupational hygiene and safety.\n9. Social insurance, unemployment insurance and health insurance under regulations of law on employment, social insurance, unemployment insurance and health insurance.”",
+        "source_url": "https://dulieuphapluat.vn/van-ban/lao-dong-van-ban/decree-1482018nd-cp-amending-decree-052015nd-cp-guiding-the-labor-code-1013096.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "148-2018-ND-CP-en-005",
+    "question": "What should the parties do if an elderly employee’s health is no longer suitable for the job?",
+    "question_language": "en",
+    "as_of_date": "2019-01-01",
+    "answer": "Negotiate termination of the employment contract.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "procedure"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "148-2018-ND-CP",
+        "variant_id": "148-2018-ND-CP-en",
+        "article": "1",
+        "clause": "3",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "3. Clause 2 of Article 6 is amended as follows:\n“2. When the employer no longer needs an employee or an elderly employee’s health is no longer suitable for the job, both parties shall negotiate termination of the employment contract.”",
+        "source_url": "https://dulieuphapluat.vn/van-ban/lao-dong-van-ban/decree-1482018nd-cp-amending-decree-052015nd-cp-guiding-the-labor-code-1013096.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "148-2018-ND-CP-en-006",
+    "question": "What two workforce counts belong in the layoff notification to the provincial employment authority?",
+    "question_language": "en",
+    "as_of_date": "2019-01-01",
+    "answer": "The total employee count and the number being laid off.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "procedure"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "148-2018-ND-CP",
+        "variant_id": "148-2018-ND-CP-en",
+        "article": "1",
+        "clause": "4",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "4. Clause 4 below is added to Article 13:\n“4. The notification sent to the provincial employment authority as mentioned in Clause 3 Article 44 of the Labor Code shall contain the following information:\na) The employer’s name, address and legal representative;\nb) Total quantity of employees and laid-off employees;",
+        "source_url": "https://dulieuphapluat.vn/van-ban/lao-dong-van-ban/decree-1482018nd-cp-amending-decree-052015nd-cp-guiding-the-labor-code-1013096.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "148-2018-ND-CP-en-007",
+    "question": "Which financial total must appear in the newly required layoff notice?",
+    "question_language": "en",
+    "as_of_date": "2019-01-01",
+    "answer": "Total redundancy pay.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "148-2018-ND-CP",
+        "variant_id": "148-2018-ND-CP-en",
+        "article": "1",
+        "clause": "4",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "4. Clause 4 below is added to Article 13:\n“4. The notification sent to the provincial employment authority as mentioned in Clause 3 Article 44 of the Labor Code shall contain the following information:\na) The employer’s name, address and legal representative;\nb) Total quantity of employees and laid-off employees;\nc) Reasons for layoff;\nd) Time of layoff;\ndd) Total redundancy pay.”",
+        "source_url": "https://dulieuphapluat.vn/van-ban/lao-dong-van-ban/decree-1482018nd-cp-amending-decree-052015nd-cp-guiding-the-labor-code-1013096.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "148-2018-ND-CP-en-008",
+    "question": "Does training provided by the employer count as time worked when determining severance or redundancy pay?",
+    "question_language": "en",
+    "as_of_date": "2019-01-01",
+    "answer": "Yes. Employer-provided training counts toward time worked.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "148-2018-ND-CP",
+        "variant_id": "148-2018-ND-CP-en",
+        "article": "1",
+        "clause": "5",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "“3. Working duration as the basis for calculation of severance pay or redundancy pay is the total period of time the employee has worked for the employer minus (-) the unemployment insurance period and the period over which severance pay or redundancy pay is paid by the employer (if any). Where:\na) The period of time an employee has worked for an employer includes: the period the employee has worked for the employer in reality; period of training provided by the employer; sick leave and maternity leave defined by social insurance; paid leave for recovery period after an occupational accident or occupational disease defined by regulations of law on occupational hygiene and safety; weekly days off specified in Article 110, paid leaves specified in Article 111, Article 112 and Article 115 of Clause 1 Article 116 of the Labor Code; leave period for trade union activities prescribed by regulations of law on trade unions; paid leave for fulfillment of citizen’s duties; work suspension period that is not at the employee’s fault; work suspension period specified in Article 129 of the Labor Code.",
+        "source_url": "https://dulieuphapluat.vn/van-ban/lao-dong-van-ban/decree-1482018nd-cp-amending-decree-052015nd-cp-guiding-the-labor-code-1013096.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "148-2018-ND-CP-en-009",
+    "question": "How is a four-month remainder counted when calculating severance pay?",
+    "question_language": "en",
+    "as_of_date": "2019-01-01",
+    "answer": "It counts as half a year.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "148-2018-ND-CP",
+        "variant_id": "148-2018-ND-CP-en",
+        "article": "1",
+        "clause": "5",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "c) The working period shall be rounded up to the next half year to calculate severance pay or redundancy pay (a period of from 1 month to under six month will be rounded up to 1/2  year; a period of 6 months or longer will be rounded up to 1 year).”",
+        "source_url": "https://dulieuphapluat.vn/van-ban/lao-dong-van-ban/decree-1482018nd-cp-amending-decree-052015nd-cp-guiding-the-labor-code-1013096.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "148-2018-ND-CP-en-010",
+    "question": "How does the amended rounding rule treat exactly six months for redundancy pay?",
+    "question_language": "en",
+    "as_of_date": "2019-01-01",
+    "answer": "It rounds up to one year.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "148-2018-ND-CP",
+        "variant_id": "148-2018-ND-CP-en",
+        "article": "1",
+        "clause": "5",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "c) The working period shall be rounded up to the next half year to calculate severance pay or redundancy pay (a period of from 1 month to under six month will be rounded up to 1/2  year; a period of 6 months or longer will be rounded up to 1 year).”",
+        "source_url": "https://dulieuphapluat.vn/van-ban/lao-dong-van-ban/decree-1482018nd-cp-amending-decree-052015nd-cp-guiding-the-labor-code-1013096.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "148-2018-ND-CP-en-011",
+    "question": "Which clause of Article 14 of Decree 05 is expressly annulled?",
+    "question_language": "en",
+    "as_of_date": "2019-01-01",
+    "answer": "Clause 5.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "148-2018-ND-CP",
+        "variant_id": "148-2018-ND-CP-en",
+        "article": "1",
+        "clause": "6",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "6. Clause 5 of Article 14 is annulled.",
+        "source_url": "https://dulieuphapluat.vn/van-ban/lao-dong-van-ban/decree-1482018nd-cp-amending-decree-052015nd-cp-guiding-the-labor-code-1013096.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "148-2018-ND-CP-en-012",
+    "question": "What is the ordinary deadline for mutual settlement of benefits under the new Article 14a?",
+    "question_language": "en",
+    "as_of_date": "2019-01-01",
+    "answer": "Seven working days from termination of the employment contract.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "148-2018-ND-CP",
+        "variant_id": "148-2018-ND-CP-en",
+        "article": "1",
+        "clause": "8",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "8. Article 14a below is added after Article 14:\n“Article 14a. Time limit for settlement of the employer’s and employee’s benefits after employment contract termination\nWithin 07 working days from the date of employment contract termination, the employer and employee shall settle each other benefits. This time limit may be extended to up to 30 days in the following cases:",
+        "source_url": "https://dulieuphapluat.vn/van-ban/lao-dong-van-ban/decree-1482018nd-cp-amending-decree-052015nd-cp-guiding-the-labor-code-1013096.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "148-2018-ND-CP-en-013",
+    "question": "If a fire affects the employee, how long may the settlement period after termination be extended to?",
+    "question_language": "en",
+    "as_of_date": "2019-01-01",
+    "answer": "Up to 30 days in total.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "exception"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "148-2018-ND-CP",
+        "variant_id": "148-2018-ND-CP-en",
+        "article": "1",
+        "clause": "8",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "Within 07 working days from the date of employment contract termination, the employer and employee shall settle each other benefits. This time limit may be extended to up to 30 days in the following cases:\n1. The business operation is terminated by the employer that is not a natural person;\n2. The employer or employee suffers from a natural disaster, conflagration, enemy-inflicted destruction or infectious disease;",
+        "source_url": "https://dulieuphapluat.vn/van-ban/lao-dong-van-ban/decree-1482018nd-cp-amending-decree-052015nd-cp-guiding-the-labor-code-1013096.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "148-2018-ND-CP-en-014",
+    "question": "Which salary is used to calculate compensation for the illegal unilateral termination cases covered by Article 26a?",
+    "question_language": "en",
+    "as_of_date": "2019-01-01",
+    "answer": "The monthly salary in the employment contract applicable when the illegal termination occurred.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "148-2018-ND-CP",
+        "variant_id": "148-2018-ND-CP-en",
+        "article": "1",
+        "clause": "10",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "10. Article 26a below is added after Article 26:\n“Article 26a. Salary used as the basis for compensation in case of illegal unilateral termination of the employment contract\nThe salary used as the basis for compensation in case of illegal unilateral termination of the employment contract mentioned in Clause 5 Article 42 or Clause 2 Article 43 of the Labor Code is the monthly salary specified in the employment contract applicable at the time of illegal unilateral termination of the contract.”",
+        "source_url": "https://dulieuphapluat.vn/van-ban/lao-dong-van-ban/decree-1482018nd-cp-amending-decree-052015nd-cp-guiding-the-labor-code-1013096.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "148-2018-ND-CP-en-015",
+    "question": "What must the receiving authority confirm after receiving a satisfactory application to register labor regulations?",
+    "question_language": "en",
+    "as_of_date": "2019-01-01",
+    "answer": "The date it received the application.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "procedure"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "148-2018-ND-CP",
+        "variant_id": "148-2018-ND-CP-en",
+        "article": "1",
+        "clause": "11",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "11. Clause 2 and Clause 3 of Article 28 are amended as follows:\n“2. After the satisfactory application is received, the receiving authority shall issue a confirmation of the date of receipt of the application.",
+        "source_url": "https://dulieuphapluat.vn/van-ban/lao-dong-van-ban/decree-1482018nd-cp-amending-decree-052015nd-cp-guiding-the-labor-code-1013096.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "148-2018-ND-CP-en-016",
+    "question": "How long does the authority have to inform an employer that its labor regulations conflict with the law?",
+    "question_language": "en",
+    "as_of_date": "2019-01-01",
+    "answer": "Seven working days from receipt of the application.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "procedure"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "148-2018-ND-CP",
+        "variant_id": "148-2018-ND-CP-en",
+        "article": "1",
+        "clause": "11",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "3. Within 07 working days from the receipt of the application, the receiving authority shall inform the employer if their labor regulations are not conformable with law and instruct the employee to revise them.”",
+        "source_url": "https://dulieuphapluat.vn/van-ban/lao-dong-van-ban/decree-1482018nd-cp-amending-decree-052015nd-cp-guiding-the-labor-code-1013096.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "148-2018-ND-CP-en-017",
+    "question": "How soon must recipients respond to the disciplinary meeting notice and what must they do if they decline?",
+    "question_language": "en",
+    "as_of_date": "2019-01-01",
+    "answer": "Within three working days of receipt. They must explain their refusal.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "procedure"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "148-2018-ND-CP",
+        "variant_id": "148-2018-ND-CP-en",
+        "article": "1",
+        "clause": "12",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "a) The employer shall notify the persons mentioned in Point b and Point c Clause 1 Article 123 of the Labor Code of the content, time and location of the disciplinary meeting before holding the meeting and only hold the meeting if it is attended by these persons.\nb) Within 03 working days from the day on which the employer’s notification is received the recipients shall confirm their participation or refuses to participate and provide explanation. In the cases where any of the recipients refuses to participate in the meeting or the explanation for not participating is not acceptable or fails to participate in the meeting as confirmed, the violator still has to face disciplinary actions.",
+        "source_url": "https://dulieuphapluat.vn/van-ban/lao-dong-van-ban/decree-1482018nd-cp-amending-decree-052015nd-cp-guiding-the-labor-code-1013096.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "148-2018-ND-CP-en-018",
+    "question": "When must participants approve the disciplinary meeting minutes, and what happens if someone refuses to sign?",
+    "question_language": "en",
+    "as_of_date": "2019-01-01",
+    "answer": "Before the meeting ends. Anyone refusing to sign must explain why.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "procedure"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "148-2018-ND-CP",
+        "variant_id": "148-2018-ND-CP-en",
+        "article": "1",
+        "clause": "12",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "3. It is mandatory to have the minutes of the disciplinary meeting, which have to be approved by the participants before the end of the meeting. The minutes shall bear the participants’ signatures. Any participant that refuses to sign the minutes must provide explanation.",
+        "source_url": "https://dulieuphapluat.vn/van-ban/lao-dong-van-ban/decree-1482018nd-cp-amending-decree-052015nd-cp-guiding-the-labor-code-1013096.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "148-2018-ND-CP-en-019",
+    "question": "Who has authority to issue a disciplinary decision by virtue of signing the employment contract for the employer?",
+    "question_language": "en",
+    "as_of_date": "2019-01-01",
+    "answer": "The person who concludes the contract on the employer’s side.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "148-2018-ND-CP",
+        "variant_id": "148-2018-ND-CP-en",
+        "article": "1",
+        "clause": "12",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "4. The person that concludes the employment contract on the employer’s side also has the power to issue the disciplinary decision.",
+        "source_url": "https://dulieuphapluat.vn/van-ban/lao-dong-van-ban/decree-1482018nd-cp-amending-decree-052015nd-cp-guiding-the-labor-code-1013096.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "148-2018-ND-CP-en-020",
+    "question": "What two alternative absence thresholds may justify dismissal if an employee has no acceptable explanation?",
+    "question_language": "en",
+    "as_of_date": "2019-01-01",
+    "answer": "Five working days within 30 days or 20 working days within 365 days, counted from the first day of absence.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "148-2018-ND-CP",
+        "variant_id": "148-2018-ND-CP-en",
+        "article": "1",
+        "clause": "13",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "13. Clause 1 of Article 31 is amended as follows:\n“1. In the following cases, the employer may dismiss an employee that leaves job without acceptable explanation as specified in Clause 3 Article 126 of the Labor Code:\na) The total leave period is 05 working days in up to 01 month (30 days) from the first leave day;\nb) The total leave period is 20 working days over up to 01 year (365 days) from the first leave day.”",
+        "source_url": "https://dulieuphapluat.vn/van-ban/lao-dong-van-ban/decree-1482018nd-cp-amending-decree-052015nd-cp-guiding-the-labor-code-1013096.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  }
+]

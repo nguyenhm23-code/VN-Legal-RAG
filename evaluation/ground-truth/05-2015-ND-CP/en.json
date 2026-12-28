@@ -1,0 +1,511 @@
+[
+  {
+    "id": "05-2015-ND-CP-en-001",
+    "question": "Whose consent does a 17-year-old employee need to sign an employment contract personally, and in what form?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "Written consent from the employee’s legal representatives.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "05-2015-ND-CP",
+        "variant_id": "05-2015-ND-CP-en",
+        "article": "3",
+        "clause": "2",
+        "point": "b",
+        "pdf_page_1_based": null,
+        "verbatim_span": "2. The person concluding employment contracts on the employee side (hereinafter referred to as the employee’s authorized signatory) is one of the followings:\na) The employee from 18 years of age or older;\nb) The underage employee from 15 to under 18 years of age obtaining the written consent from their legal representatives;",
+        "source_url": "https://dulieuphapluat.vn/en/van-ban/lao-dong-van-ban/decree-052015nd-cp-guiding-the-labor-code-1005761.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "05-2015-ND-CP-en-002",
+    "question": "May an authorized contract signatory delegate signing authority again?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "No. Further delegation is prohibited.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "05-2015-ND-CP",
+        "variant_id": "05-2015-ND-CP-en",
+        "article": "3",
+        "clause": "3",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "3. The person authorized to conclude employment contracts as prescribed in Clauses 1 and 2 of this Article shall not be allowed to proceed to authorize others to conclude contracts.",
+        "source_url": "https://dulieuphapluat.vn/en/van-ban/lao-dong-van-ban/decree-052015nd-cp-guiding-the-labor-code-1005761.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "05-2015-ND-CP-en-003",
+    "question": "For an ordinary employee outside the listed exceptions, how often can an appendix amend the contract term and can it change the contract type?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "Only once, and the contract type must stay the same.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "exception"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "05-2015-ND-CP",
+        "variant_id": "05-2015-ND-CP-en",
+        "article": "5",
+        "clause": null,
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "The term of the employment contract shall be amended only once in employment contract Appendix and not be changed in the type of the signed contract, except when the term of employment contracts with elderly employees and those who are part-time unionists are extended as specified in Clause 6 of Article 192 of the Labor Code.",
+        "source_url": "https://dulieuphapluat.vn/en/van-ban/lao-dong-van-ban/decree-052015nd-cp-guiding-the-labor-code-1005761.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "05-2015-ND-CP-en-004",
+    "question": "For probation under Article 27(1) or (2) of the Labor Code, when must the employer communicate the result?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "Within the three days before probation ends.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "procedure"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "05-2015-ND-CP",
+        "variant_id": "05-2015-ND-CP-en",
+        "article": "7",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "1. Within 03 days before the end of the probation period for the employee whose probation period is stipulated in Clauses 1 and 2 of Article 27 of the Labor Code, the employer must notify the employee of the probation results; if the results meet the requirements, the employer shall immediately conclude the employment contract with the employee at the end of the probation period.",
+        "source_url": "https://dulieuphapluat.vn/en/van-ban/lao-dong-van-ban/decree-052015nd-cp-guiding-the-labor-code-1005761.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "05-2015-ND-CP-en-005",
+    "question": "What must an employer do when a worker under Article 27(3) passes probation at the end of the trial?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "Notify the worker of the result and immediately conclude an employment contract.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "procedure"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "05-2015-ND-CP",
+        "variant_id": "05-2015-ND-CP-en",
+        "article": "7",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "2. At the end of the probation period of employees whose probation period is specified in Clause 3 of Article 27 of the Labor Code, the employer must notify the employee of the probation results; if the results meet the requirements, the employer must immediately conclude a employment contract with the employee.",
+        "source_url": "https://dulieuphapluat.vn/en/van-ban/lao-dong-van-ban/decree-052015nd-cp-guiding-the-labor-code-1005761.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "05-2015-ND-CP-en-006",
+    "question": "May an employer temporarily assign different duties in response to an epidemic?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "Yes. An epidemic is a listed ground for temporary reassignment.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "05-2015-ND-CP",
+        "variant_id": "05-2015-ND-CP-en",
+        "article": "8",
+        "clause": "1",
+        "point": "a",
+        "pdf_page_1_based": null,
+        "verbatim_span": "1. The employer shall be entitled to temporarily transfer the employee to perform jobs other than those in the employment contract in the following cases:\na) Natural disasters, conflagration, epidemics;",
+        "source_url": "https://dulieuphapluat.vn/en/van-ban/lao-dong-van-ban/decree-052015nd-cp-guiding-the-labor-code-1005761.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "05-2015-ND-CP-en-007",
+    "question": "Where must a business specify its power to transfer employees temporarily for production needs?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "In its corporate rules.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "procedure"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "05-2015-ND-CP",
+        "variant_id": "05-2015-ND-CP-en",
+        "article": "8",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "2. The employer shall specify in the corporate rules that the employer may temporarily transfer the employee to jobs other than those in the employment contract due to production and business demands.",
+        "source_url": "https://dulieuphapluat.vn/en/van-ban/lao-dong-van-ban/decree-052015nd-cp-guiding-the-labor-code-1005761.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "05-2015-ND-CP-en-008",
+    "question": "A worker has already spent 35 and 25 working days on temporary transfers this year. What is needed for another transfer beyond that total?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "Written consent from the worker because the cumulative total has reached 60 working days.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "05-2015-ND-CP",
+        "variant_id": "05-2015-ND-CP-en",
+        "article": "8",
+        "clause": "3",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "3. If employers have temporarily transferred their employees to perform jobs other than those in the employment contract for 60 cumulative working days in a year, and they continue to temporarily transfer the employees to perform jobs other than those defined in the employment contract, the written consent shall be obtained from the employees.",
+        "source_url": "https://dulieuphapluat.vn/en/van-ban/lao-dong-van-ban/decree-052015nd-cp-guiding-the-labor-code-1005761.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "05-2015-ND-CP-en-009",
+    "question": "Does a change in product mix qualify as a structural or technological change under the decree?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "Yes. Changes to products or product structure qualify.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "05-2015-ND-CP",
+        "variant_id": "05-2015-ND-CP-en",
+        "article": "13",
+        "clause": "1",
+        "point": "b",
+        "pdf_page_1_based": null,
+        "verbatim_span": "1. Changes of structure, technology in clause 1 of Article 44 of the Labor Code shall include the following cases\na) Changes of organizational structure, re-organization of employments\nb) Changes of products, product structure;",
+        "source_url": "https://dulieuphapluat.vn/en/van-ban/lao-dong-van-ban/decree-052015nd-cp-guiding-the-labor-code-1005761.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "05-2015-ND-CP-en-010",
+    "question": "How frequently must periodic collective bargaining take place and who sets the timing?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "At least annually, at a time agreed by both parties.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "05-2015-ND-CP",
+        "variant_id": "05-2015-ND-CP-en",
+        "article": "16",
+        "clause": null,
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "Periodic collective bargaining as specified in clause 2 of Article 67 of the Labor Code shall be conducted at least once a year. Time of conducting periodic collective bargaining shall be agreed by both parties",
+        "source_url": "https://dulieuphapluat.vn/en/van-ban/lao-dong-van-ban/decree-052015nd-cp-guiding-the-labor-code-1005761.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "05-2015-ND-CP-en-011",
+    "question": "If monthly pay is VND 13 million, what weekly salary follows from the prescribed conversion?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "VND 3 million per week, calculated as 13 million × 12 ÷ 52.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "05-2015-ND-CP",
+        "variant_id": "05-2015-ND-CP-en",
+        "article": "22",
+        "clause": "1",
+        "point": "b",
+        "pdf_page_1_based": null,
+        "verbatim_span": "b) The weekly salary paid for a working week shall be determined on the basis of the monthly salary multiplied by 12 months and divided by 52 weeks;",
+        "source_url": "https://dulieuphapluat.vn/en/van-ban/lao-dong-van-ban/decree-052015nd-cp-guiding-the-labor-code-1005761.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "05-2015-ND-CP-en-012",
+    "question": "How much is an hour of normal work worth if daily pay is VND 480,000 for eight normal hours?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "VND 60,000, calculated by dividing the daily salary by eight.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "05-2015-ND-CP",
+        "variant_id": "05-2015-ND-CP-en",
+        "article": "22",
+        "clause": "1",
+        "point": "d",
+        "pdf_page_1_based": null,
+        "verbatim_span": "d) The hourly salary paid for a working hour shall be determined on the basis of the daily salary divided by the number of normal working hours in the day as prescribed in Article 104 of the Labor Code.",
+        "source_url": "https://dulieuphapluat.vn/en/van-ban/lao-dong-van-ban/decree-052015nd-cp-guiding-the-labor-code-1005761.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "05-2015-ND-CP-en-013",
+    "question": "Which three factors determine piecework salary under Clause 3 of Article 22?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "Quantity of work, quality of work and completion time.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "05-2015-ND-CP",
+        "variant_id": "05-2015-ND-CP-en",
+        "article": "22",
+        "clause": "3",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "3. Piecework salary shall be paid with reference to the quantity and quality of work and completion time .",
+        "source_url": "https://dulieuphapluat.vn/en/van-ban/lao-dong-van-ban/decree-052015nd-cp-guiding-the-labor-code-1005761.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "05-2015-ND-CP-en-014",
+    "question": "After a flood prevents timely payment despite all remedies, is an additional payment required for a ten-day delay?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "No. The delay is less than 15 days.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "exception"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "05-2015-ND-CP",
+        "variant_id": "05-2015-ND-CP-en",
+        "article": "24",
+        "clause": "2",
+        "point": "a",
+        "pdf_page_1_based": null,
+        "verbatim_span": "2. In case natural disaster, conflagration or other force majeure events take place, and employers have sought all remedial measures but can not make payment on time as agreed in the employment contract, the payment shall be made within 01 month. The employer shall make additional payment to the employee due to their late payment in the following cases:\na) If such late payment is made within less than 15 days, additional payments are not required;",
+        "source_url": "https://dulieuphapluat.vn/en/van-ban/lao-dong-van-ban/decree-052015nd-cp-guiding-the-labor-code-1005761.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "05-2015-ND-CP-en-015",
+    "question": "For a qualifying force majeure delay of 15 days, which rate applies if the State Bank sets no deposit rate ceiling?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "The one-month deposit rate at the commercial bank where the business holds its transaction account, at the time of payment.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "exception"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "05-2015-ND-CP",
+        "variant_id": "05-2015-ND-CP-en",
+        "article": "24",
+        "clause": "2",
+        "point": "b",
+        "pdf_page_1_based": null,
+        "verbatim_span": "2. In case natural disaster, conflagration or other force majeure events take place, and employers have sought all remedial measures but can not make payment on time as agreed in the employment contract, the payment shall be made within 01 month. The employer shall make additional payment to the employee due to their late payment in the following cases:\na) If such late payment is made within less than 15 days, additional payments are not required;\nb) If the late payment is made for 15 days or more, an extra amount shall be at least equal to the arrears of salary multiplied by the ceiling of interest rate for 1-month deposits announced by the State bank of Vietnam at the time when the payment is made. If the State Bank of Vietnam does not specify the ceiling interest rate, 1-month deposit interest rate of commercial banks, where businesses and agencies open trading accounts at the time of payment, shall be applied.",
+        "source_url": "https://dulieuphapluat.vn/en/van-ban/lao-dong-van-ban/decree-052015nd-cp-guiding-the-labor-code-1005761.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "05-2015-ND-CP-en-016",
+    "question": "How long after issuing labor regulations does an employer subject to registration have to submit the dossier?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "Within ten days of issuance.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "procedure"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "05-2015-ND-CP",
+        "variant_id": "05-2015-ND-CP-en",
+        "article": "28",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "1. Within 10 days after the date of issue of labor regulations, the employers must submit labor regulation registration dossiers to the state management agencies of the province where their business is registered.",
+        "source_url": "https://dulieuphapluat.vn/en/van-ban/lao-dong-van-ban/decree-052015nd-cp-guiding-the-labor-code-1005761.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "05-2015-ND-CP-en-017",
+    "question": "When do labor regulations take effect after the provincial authority receives the registration dossier?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "After 15 days from receipt.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "05-2015-ND-CP",
+        "variant_id": "05-2015-ND-CP-en",
+        "article": "28",
+        "clause": "7",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "7. The labor regulation shall take effect after 15 days after the provincial State management agencies receive the registration dossiers or re-registration dossiers of the labor regulations.",
+        "source_url": "https://dulieuphapluat.vn/en/van-ban/lao-dong-van-ban/decree-052015nd-cp-guiding-the-labor-code-1005761.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "05-2015-ND-CP-en-018",
+    "question": "Must a business employing nine people register its labor regulations?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "No. Employers with fewer than ten employees are exempt from registration.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "exception"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "05-2015-ND-CP",
+        "variant_id": "05-2015-ND-CP-en",
+        "article": "28",
+        "clause": "9",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "9. The employer hiring less than 10 employees shall not be required to register the labor regulations.",
+        "source_url": "https://dulieuphapluat.vn/en/van-ban/lao-dong-van-ban/decree-052015nd-cp-guiding-the-labor-code-1005761.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "05-2015-ND-CP-en-019",
+    "question": "How far in advance must written notice of a disciplinary meeting be given?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "At least five working days before the meeting.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "procedure"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "05-2015-ND-CP",
+        "variant_id": "05-2015-ND-CP-en",
+        "article": "30",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "1. The employer shall give a written notice of the participation in the meeting of handling violations against labor discipline to the executive board of the primary trade unions or trade union at the higher levels of grassroots one at the place where the primary trade union has not been yet established, employees, parents or legal representatives of the employees under 18 years of age at least 5 working days prior to the meeting.",
+        "source_url": "https://dulieuphapluat.vn/en/van-ban/lao-dong-van-ban/decree-052015nd-cp-guiding-the-labor-code-1005761.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "05-2015-ND-CP-en-020",
+    "question": "What disciplinary measure may a person acting under delegated contract-signing authority impose?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "Only a reprimand.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "05-2015-ND-CP",
+        "variant_id": "05-2015-ND-CP-en",
+        "article": "30",
+        "clause": "4",
+        "point": null,
+        "pdf_page_1_based": null,
+        "verbatim_span": "4. The persons concluding contracts prescribed at Points a, b, c and d, Clause 1, Article 3 of this Decree shall be the persons entitled to make decision on handling violations against labor discipline imposed on employees. Persons authorized to conclude contracts may only handle violations against labor discipline in the form of reprimands.",
+        "source_url": "https://dulieuphapluat.vn/en/van-ban/lao-dong-van-ban/decree-052015nd-cp-guiding-the-labor-code-1005761.html"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  }
+]

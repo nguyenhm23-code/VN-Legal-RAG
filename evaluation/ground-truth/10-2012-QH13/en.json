@@ -1,0 +1,519 @@
+[
+  {
+    "id": "10-2012-QH13-en-001",
+    "question": "How many copies of a standard written labor contract are required and who keeps them?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "Two copies, one for each party.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-en",
+        "article": "16",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 6,
+        "verbatim_span": "1. A labor contract must be established in writing and made in two copies, one to be kept by the\nemployee and the other by the employer, except the case stated in Clause 2 of this Article.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-10-Year-2012.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-en-002",
+    "question": "Can the parties agree orally to a temporary job lasting two months?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "Yes. A temporary job lasting less than three months qualifies.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "exception"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-en",
+        "article": "16",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 6,
+        "verbatim_span": "2. For temporary jobs with a duration of under 3 months, the parties may enter into a verbal labor\ncontract.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-10-Year-2012.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-en-003",
+    "question": "May an employer retain the original diploma of a new hire when concluding a contract?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "No. Keeping the original diploma is prohibited.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-en",
+        "article": "20",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 6,
+        "verbatim_span": "Article 20. Prohibited acts of employers when entering into and performing labor contracts\n1. Keeping the employees’ original identity cards, diplomas and certificates.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-10-Year-2012.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-en-004",
+    "question": "Can a company require a cash deposit to guarantee performance of a labor contract?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "No. It cannot require cash or property as security.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-en",
+        "article": "20",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 6,
+        "verbatim_span": "Article 20. Prohibited acts of employers when entering into and performing labor contracts\n1. Keeping the employees’ original identity cards, diplomas and certificates.\n2. Requesting employees to make a deposit in cash or property as security for the performance of\nlabor contracts.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-10-Year-2012.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-en-005",
+    "question": "When may an employee sign labor contracts with two employers?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "When the employee can fully perform both contracts.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-en",
+        "article": "21",
+        "clause": null,
+        "point": null,
+        "pdf_page_1_based": 7,
+        "verbatim_span": "An employee may enter into labor contracts with more than one employer, provided that he/she\nfully performs all the contents of the entered contracts.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-10-Year-2012.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-en-006",
+    "question": "How often may an employer put a worker on probation for the same job?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "Only once.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-en",
+        "article": "27",
+        "clause": null,
+        "point": null,
+        "pdf_page_1_based": 8,
+        "verbatim_span": "The probation period must be based on the nature and complexity of the job but probation is\napplied only once for each job and assure the following conditions:",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-10-Year-2012.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-en-007",
+    "question": "What is the probation limit for a post requiring a college degree or higher?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "60 days.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-en",
+        "article": "27",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 8,
+        "verbatim_span": "1. It does not exceed 60 days for posts which require professional and technical qualification of\ncollegial or higher level.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-10-Year-2012.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-en-008",
+    "question": "For a job in the residual category under Article 27, what is the maximum trial period?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "Six working days.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-en",
+        "article": "27",
+        "clause": "3",
+        "point": null,
+        "pdf_page_1_based": 9,
+        "verbatim_span": "3. It does not exceed 6 working days for other types of jobs.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-10-Year-2012.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-en-009",
+    "question": "If the job pays VND 8 million per month, what is the lowest monthly probation wage?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "VND 6.8 million, or 85% of VND 8 million.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-en",
+        "article": "28",
+        "clause": null,
+        "point": null,
+        "pdf_page_1_based": 9,
+        "verbatim_span": "The wage for an employee during the probation period must be agreed upon by the two parties\nbut must be at least equal to 85% of the wage for the job.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-10-Year-2012.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-en-010",
+    "question": "How must an employer notify a worker of the termination date of an expiring definite-term contract?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "In writing at least 15 days before expiry.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "procedure"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-en",
+        "article": "47",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 14,
+        "verbatim_span": "1. At least 15 days before the date of expiry of a definite-term labor contract, the employer shall\ngive a written notice of the time of termination of the contract to the employee concerned.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-10-Year-2012.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-en-011",
+    "question": "What is the usual payment deadline after termination and the limit in special cases?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "Seven working days after termination, extendable to at most 30 days in special cases.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "exception"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-en",
+        "article": "47",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 14,
+        "verbatim_span": "2. Within 7 working days after termination of a labor contract, the two parties shall make all\npayments related to the interests of each party; in special cases, this time limit may be extended\nbut must not exceed 30 days.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-10-Year-2012.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-en-012",
+    "question": "At a wage of VND 40,000 per hour, what is the minimum pay for two daytime overtime hours on a normal day?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "VND 120,000 at 150% of the hourly wage.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-en",
+        "article": "97",
+        "clause": "1",
+        "point": "a",
+        "pdf_page_1_based": 27,
+        "verbatim_span": "1. An employee who performs overtime work must be paid according to the wage unit or wage\nfor his/her current job as follows:\na/ On normal days, at least equal to 150%;",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-10-Year-2012.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-en-013",
+    "question": "What weekly ceiling applies to normal working time?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "48 hours.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-en",
+        "article": "104",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 29,
+        "verbatim_span": "1. Normal working time must not exceed 8 hours per day or 48 hours per week.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-10-Year-2012.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-en-014",
+    "question": "How long must a regular weekly break last without interruption?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "At least 24 consecutive hours.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-en",
+        "article": "110",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 30,
+        "verbatim_span": "1. Every week, an employee is entitled to a break of at least 24 consecutive hours. In case it is\nimpossible for an employee to have a weekly break due to the cycle of work, the employer shall\nensure the employee have at least 4 days off on average in a month.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-10-Year-2012.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-en-015",
+    "question": "How many paid annual leave days does a worker in normal conditions earn after ten full years with one employer?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "14 working days, comprising 12 base days and two seniority days.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "multi_hop",
+      "cross_reference",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-en",
+        "article": "111",
+        "clause": "1",
+        "point": "a",
+        "pdf_page_1_based": 30,
+        "verbatim_span": "1. An employee who has been working for an employer for full 12 months is entitled a fully paid\nannual leave as stated in his/her labor contract as follows:\na/ Twelve working days for an employee working in normal conditions;",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-10-Year-2012.pdf"
+      },
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-en",
+        "article": "112",
+        "clause": null,
+        "point": null,
+        "pdf_page_1_based": 30,
+        "verbatim_span": "The annual leave of an employee stipulated in Clause 1, Article 111 of this Code will be\nincreased 1 day for every 5 years’ working for an employer.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-10-Year-2012.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-en-016",
+    "question": "How many fully paid days off are provided for Lunar New Year?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "Five days.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-en",
+        "article": "115",
+        "clause": "1",
+        "point": "b",
+        "pdf_page_1_based": 31,
+        "verbatim_span": "1. An employee is entitled to fully paid days off on the following public and New Year holidays:\na/ Calendar New Year Holiday: 1 day (the first day of January of the calendar year);\nb/ Lunar New Year Holidays: 5 days;",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-10-Year-2012.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-en-017",
+    "question": "How much fully paid personal leave can an employee take for their own wedding?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "Three days.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-en",
+        "article": "116",
+        "clause": "1",
+        "point": "a",
+        "pdf_page_1_based": 31,
+        "verbatim_span": "1. An employee may take fully paid leave for personal reasons in the following cases:\na/ Marriage: 3 days;",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-10-Year-2012.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-en-018",
+    "question": "Does an employer with exactly ten employees need written internal working regulations?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "Yes. The threshold is ten employees.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-en",
+        "article": "119",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 32,
+        "verbatim_span": "1. An employer employing 10 or more employees must have internal working regulations in\nwriting.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-10-Year-2012.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-en-019",
+    "question": "How much maternity leave is available for triplets, and how much may be taken before delivery?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "Eight months in total, including at most two months before delivery.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-en",
+        "article": "157",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 42,
+        "verbatim_span": "1. A female employee is entitled to 6 months of prenatal and postnatal leave.\nIn case a female employee gives birth to twin or more babies, counting from the second child\nupward, for each child the mother is entitled to 1 more month off.\nPrenatal leave must not exceed 2 months.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-10-Year-2012.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "10-2012-QH13-en-020",
+    "question": "What is the longest period for which a work permit can be valid?",
+    "question_language": "en",
+    "as_of_date": "2017-01-01",
+    "answer": "Two years.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "10-2012-QH13",
+        "variant_id": "10-2012-QH13-en",
+        "article": "173",
+        "clause": null,
+        "point": null,
+        "pdf_page_1_based": 47,
+        "verbatim_span": "The maximum validity duration of a work permit is 2 years.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-10-Year-2012.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  }
+]

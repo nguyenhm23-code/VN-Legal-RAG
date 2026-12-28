@@ -1,0 +1,4182 @@
+{
+  "document_id": "05-2015-ND-CP",
+  "variant_id": "05-2015-ND-CP-en",
+  "language": "en",
+  "source_path": "raw/05-2015-ND-CP/en/decree-05-2015-en.html",
+  "source_sha256": "050d97bc459712a2b9454f8138764e04c8eea9b419fbd28a0f31a3aca2cdd621",
+  "parsed_path": "data/processed/parsed/05-2015-ND-CP-en.json",
+  "layout": {
+    "method": "beautifulsoup_html"
+  },
+  "counts": {
+    "DOCUMENT": 1,
+    "CHAPTER": 7,
+    "ARTICLE": 39,
+    "SECTION": 5,
+    "CLAUSE": 119,
+    "POINT": 84
+  },
+  "issues": [],
+  "excluded_units": [],
+  "nodes": [
+    {
+      "node_id": "05-2015-ND-CP-en",
+      "node_type": "DOCUMENT",
+      "parent_node_id": null,
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": null,
+      "clause": null,
+      "title": "05-2015-ND-CP",
+      "points": [],
+      "content": "GOVERNMENT\n\n------- | SOCIALIST REPUBLIC OF VIETNAM\n\nIndependence - Freedom - Happiness\n\n------------------\nNo: 05/2015/ND-CP | Hanoi, January 12, 2015\nDECREE\nDEFINING AND PROVIDING GUIDANCE ON THE IMPLEMENTATION OF A NUMBER OF CONTENTS OF THE LABOR CODE\nPursuant to the Government's Law on Government Organization dated December 25, 2001;\nPursuant to the Labor Code dated June 18, 2012;\nPursuant to the opinion of the Standing committee of the National Assembly in Document No. 716 / UBTVQH13-CVDXH dated August 13, 2014, providing guidance on implementation of a number of articles and clauses of the Labor Code;\nAt the request of the Minister of Labor, War Invalids and Social Affairs,\nThe government promulgates the Decree providing guidance on the implementation of a number of the contents of the Labor Code.\n | PP.THE GOVERNMENT \n\nPRIME MINISTER \n\n\n\n\n\n\n\n\n\nNguyen Tan Dung\n---------------\nThis document is handled by Vinas Doc. Document reference purposes only. Any comments, please send to email: info@vinaseco.vn",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          293,
+          294,
+          295
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:chapter:I",
+      "node_type": "CHAPTER",
+      "parent_node_id": "05-2015-ND-CP-en",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "I",
+      "section": null,
+      "article": null,
+      "clause": null,
+      "title": "GENERAL PROVISIONS",
+      "points": [],
+      "content": "GENERAL PROVISIONS",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          10,
+          11
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:1",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:I",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "I",
+      "section": null,
+      "article": "1",
+      "clause": null,
+      "title": "Scope of regulation",
+      "points": [],
+      "content": "This Decree defines the rights and responsibilities of employers, employees , representative organizations of labor collectives, agencies, organizations and individuals involved in the implementation of some provisions of the Labor Code on employment contracts, collective bargaining, collective bargaining agreements, salaries, labor discipline, material liabilities and labor dispute settlement.",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          12,
+          13
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:2",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:I",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "I",
+      "section": null,
+      "article": "2",
+      "clause": null,
+      "title": "Regulated entities",
+      "points": [],
+      "content": "The employees; the employer; other agencies, organizations and individuals directly related to labor relation as prescribed in Article 2 of the Labor Code.",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:chapter:II",
+      "node_type": "CHAPTER",
+      "parent_node_id": "05-2015-ND-CP-en",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": null,
+      "article": null,
+      "clause": null,
+      "title": "EMPLOYMENT CONTRACT",
+      "points": [],
+      "content": "EMPLOYMENT CONTRACT",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          16,
+          17
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:chapter:II:section:1",
+      "node_type": "SECTION",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:II",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": null,
+      "clause": null,
+      "title": "CONCLUSION OF EMPLOYMENT CONTRACT",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          18
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:3",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:II:section:1",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "3",
+      "clause": null,
+      "title": "Entities concluding employment contracts",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          19
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:3:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:3",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "3",
+      "clause": "1",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:3:clause:1:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              21
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:3:clause:1:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              22
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:3:clause:1:point:c",
+          "point": "c",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              23
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:3:clause:1:point:d",
+          "point": "d",
+          "content": "If the persons specified at Points a, b and c, Clause 1 of this Article do not directly conclude contracts, they shall legally authorize in writing others to conclude the contracts using the form issued by the Ministry of Labor, War Invalids and Social Affairs.",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              24,
+              25
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          20
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:3:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:3",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "3",
+      "clause": "2",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:3:clause:2:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              27
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:3:clause:2:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              28
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:3:clause:2:point:c",
+          "point": "c",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              29
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:3:clause:2:point:d",
+          "point": "d",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              30
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          26
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:3:clause:3",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:3",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "3",
+      "clause": "3",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          31
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:4",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:II:section:1",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "4",
+      "clause": null,
+      "title": "Contents of employment contract",
+      "points": [],
+      "content": "The main contents of the employment contract in Clause 1 of Article 23 of the Labor Code shall be defined as follows:",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          32,
+          33
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:4:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:4",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "4",
+      "clause": "1",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:4:clause:1:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              35
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:4:clause:1:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              36
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:4:clause:1:point:c",
+          "point": "c",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              37
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          34
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:4:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:4",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "4",
+      "clause": "2",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:4:clause:2:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              39
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:4:clause:2:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              40
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:4:clause:2:point:c",
+          "point": "c",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              41
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:4:clause:2:point:d",
+          "point": "d",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              42
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:4:clause:2:point:dd",
+          "point": "dd",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              43
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          38
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:4:clause:3",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:4",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "4",
+      "clause": "3",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:4:clause:3:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              45
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:4:clause:3:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              46
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          44
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:4:clause:4",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:4",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "4",
+      "clause": "4",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          47
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:4:clause:5",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:4",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "4",
+      "clause": "5",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:4:clause:5:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              49
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:4:clause:5:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              50
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:4:clause:5:point:c",
+          "point": "c",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              51
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          48
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:4:clause:6",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:4",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "4",
+      "clause": "6",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          52
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:4:clause:7",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:4",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "4",
+      "clause": "7",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:4:clause:7:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              54
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:4:clause:7:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              55
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          53
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:4:clause:8",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:4",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "4",
+      "clause": "8",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          56
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:4:clause:9",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:4",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "4",
+      "clause": "9",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:4:clause:9:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              58
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:4:clause:9:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              59
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          57
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:4:clause:10",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:4",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "4",
+      "clause": "10",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          60
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:4:clause:11",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:4",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "4",
+      "clause": "11",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          61
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:5",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:II:section:1",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "5",
+      "clause": null,
+      "title": "Amendment to the term of employment contracts with the appendix",
+      "points": [],
+      "content": "The term of the employment contract shall be amended only once in employment contract Appendix and not be changed in the type of the signed contract, except when the term of employment contracts with elderly employees and those who are part-time unionists are extended as specified in Clause 6 of Article 192 of the Labor Code.",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          62,
+          63
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:6",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:II:section:1",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "6",
+      "clause": null,
+      "title": "Employment contract with elderly employees",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          64
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:6:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:6",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "6",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          65
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:6:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:6",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "6",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          66
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:7",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:II:section:1",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "7",
+      "clause": null,
+      "title": "Notice of probation results",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          67
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:7:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:7",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "7",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          68
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:7:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:7",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "1",
+      "article": "7",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          69
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:chapter:II:section:2",
+      "node_type": "SECTION",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:II",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "2",
+      "article": null,
+      "clause": null,
+      "title": "IMPLEMENTATION OF EMPLOYMENT CONTRACTS",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          70
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:8",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:II:section:2",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "2",
+      "article": "8",
+      "clause": null,
+      "title": "Temporary job transfer",
+      "points": [],
+      "content": "Temporary transfer of employees to perform jobs which are not stated in employment contracts in Clause 1, article 31 of the Labor Code shall be prescribed as follows :",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          71,
+          72
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:8:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:8",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "2",
+      "article": "8",
+      "clause": "1",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:8:clause:1:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              74
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:8:clause:1:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              75
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:8:clause:1:point:c",
+          "point": "c",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              76
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:8:clause:1:point:d",
+          "point": "d",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              77
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          73
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:8:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:8",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "2",
+      "article": "8",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          78
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:8:clause:3",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:8",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "2",
+      "article": "8",
+      "clause": "3",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          79
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:8:clause:4",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:8",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "2",
+      "article": "8",
+      "clause": "4",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          80
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:9",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:II:section:2",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "2",
+      "article": "9",
+      "clause": null,
+      "title": "Agreement on temporary suspension of employment contracts when employees are appointed or assigned as representative of the State contributed capital",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          81
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:9:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:9",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "2",
+      "article": "9",
+      "clause": "1",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:9:clause:1:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              83
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:9:clause:1:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              84
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          82
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:9:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:9",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "2",
+      "article": "9",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          85
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:10",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:II:section:2",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "2",
+      "article": "10",
+      "clause": null,
+      "title": "Reinstatement of employees upon expiry of the period of temporary suspension of employment contracts",
+      "points": [],
+      "content": "Reinstatement of employees upon expiry of the period of temporary suspension of employment contracts as prescribed in Article 33 of the Labor Code shall be as follows:",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          86,
+          87
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:10:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:10",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "2",
+      "article": "10",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          88
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:10:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:10",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "2",
+      "article": "10",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          89
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:chapter:II:section:3",
+      "node_type": "SECTION",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:II",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": null,
+      "clause": null,
+      "title": "CONTRACT AMENDMENT, SUPPLEMENTATION AND TERMINATION",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          90
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:11",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:II:section:3",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "11",
+      "clause": null,
+      "title": "Employee’s unilateral termination of employment contracts",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          91
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:11:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:11",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "11",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          92
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:11:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:11",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "11",
+      "clause": "2",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:11:clause:2:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              94
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:11:clause:2:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              95
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:11:clause:2:point:c",
+          "point": "c",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              96
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          93
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:12",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:II:section:3",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "12",
+      "clause": null,
+      "title": "Employer’s unilateral termination of the employment contract",
+      "points": [],
+      "content": "The right to unilaterally terminate the employment contract that the employer is granted at the points a and c, Clause 1, Article 38 of the Labor Code shall be prescribed as follows:",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          97,
+          98
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:12:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:12",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "12",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          99
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:12:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:12",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "12",
+      "clause": "2",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:12:clause:2:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              101
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:12:clause:2:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              102
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          100
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:13",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:II:section:3",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "13",
+      "clause": null,
+      "title": "Change of structure, technology and economic reasons",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          103
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:13:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:13",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "13",
+      "clause": "1",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:13:clause:1:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              105
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:13:clause:1:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              106
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:13:clause:1:point:c",
+          "point": "c",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              107
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          104
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:13:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:13",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "13",
+      "clause": "2",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:13:clause:2:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              109
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:13:clause:2:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              110
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          108
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:13:clause:3",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:13",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "13",
+      "clause": "3",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          111
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:14",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:II:section:3",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "14",
+      "clause": null,
+      "title": "Severance pay and redundancy pay",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          112
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:14:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:14",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "14",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          113
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:14:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:14",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "14",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          114
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:14:clause:3",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:14",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "14",
+      "clause": "3",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:14:clause:3:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              116
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:14:clause:3:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              117
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:14:clause:3:point:c",
+          "point": "c",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              118
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          115
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:14:clause:4",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:14",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "14",
+      "clause": "4",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:14:clause:4:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              120
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:14:clause:4:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              121
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          119
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:14:clause:5",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:14",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "14",
+      "clause": "5",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:14:clause:5:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              123
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:14:clause:5:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              124
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:14:clause:5:point:c",
+          "point": "c",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              125
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          122
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:14:clause:6",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:14",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "14",
+      "clause": "6",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          126
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:15",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:II:section:3",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "15",
+      "clause": null,
+      "title": "Responsibilities for setting up the planning for using employees, calculation and provision of severance pay and redundancy pay, assumed by employers, in case of transfer of the right to own or use assets of enterprises",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          127
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:15:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:15",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "15",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          128
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:15:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:15",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "15",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          129
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:15:clause:3",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:15",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "15",
+      "clause": "3",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          130
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:15:clause:4",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:15",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "II",
+      "section": "3",
+      "article": "15",
+      "clause": "4",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          131
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:chapter:III",
+      "node_type": "CHAPTER",
+      "parent_node_id": "05-2015-ND-CP-en",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "III",
+      "section": null,
+      "article": null,
+      "clause": null,
+      "title": "COLLECTIVE BARGAINING, COLLECTIVE BARGAINING AGREEMENT",
+      "points": [],
+      "content": "COLLECTIVE BARGAINING, COLLECTIVE BARGAINING AGREEMENT",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          132,
+          133
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:16",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:III",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "III",
+      "section": null,
+      "article": "16",
+      "clause": null,
+      "title": "Periodic collective bargaining",
+      "points": [],
+      "content": "Periodic collective bargaining as specified in clause 2 of Article 67 of the Labor Code shall be conducted at least once a year. Time of conducting periodic collective bargaining shall be agreed by both parties",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          134,
+          135
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:17",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:III",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "III",
+      "section": null,
+      "article": "17",
+      "clause": null,
+      "title": "Responsibilities of trade unions, organizations representing employers and regulatory agencies in charge of labor issues for attending collective bargaining sessions",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          136
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:17:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:17",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "III",
+      "section": null,
+      "article": "17",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          137
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:17:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:17",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "III",
+      "section": null,
+      "article": "17",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          138
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:18",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:III",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "III",
+      "section": null,
+      "article": "18",
+      "clause": null,
+      "title": "Signatory of business collective bargaining agreements",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          139
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:18:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:18",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "III",
+      "section": null,
+      "article": "18",
+      "clause": "1",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:18:clause:1:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              141
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:18:clause:1:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              142
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          140
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:18:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:18",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "III",
+      "section": null,
+      "article": "18",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          143
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:19",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:III",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "III",
+      "section": null,
+      "article": "19",
+      "clause": null,
+      "title": "Responsibilities for receiving the collective bargaining agreement of agencies in charge of State management of labor",
+      "points": [],
+      "content": "Responsibilities of the agencies in charge of State management of labor for receiving the collective bargaining agreement shall be prescribed as follows:",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          144,
+          145
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:19:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:19",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "III",
+      "section": null,
+      "article": "19",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          146
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:19:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:19",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "III",
+      "section": null,
+      "article": "19",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "If the collective bargaining agreement is not in effect, the state management agencies shall request in writing the two parties to negotiate the amendments and supplements to the collective bargaining agreement and send this request to the state management agencies as prescribed.",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          147,
+          148
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:20",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:III",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "III",
+      "section": null,
+      "article": "20",
+      "clause": null,
+      "title": "Petition for declaring that collective bargaining agreement becomes invalid",
+      "points": [],
+      "content": "During the time of inspection or settlement of labor complaints and denunciation, if collective bargaining agreement is detected with one of the cases prescribed in Article 78 of the Labor Code, inspection delegation leaders or self-employed inspectors or persons assigned to perform the specialized inspection tasks shall make a report on the invalid collective bargaining agreement, and request in writing the People’s Court to declare that collective bargaining agreement becomes invalid.",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          149,
+          150
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:chapter:IV",
+      "node_type": "CHAPTER",
+      "parent_node_id": "05-2015-ND-CP-en",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": null,
+      "clause": null,
+      "title": "SALARY",
+      "points": [],
+      "content": "SALARY",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          151,
+          152
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:21",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:IV",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "21",
+      "clause": null,
+      "title": "SALARY",
+      "points": [],
+      "content": "Salaries in clauses 1 and 2 of Article 90 of the Labor Code shall be prescribed as follows:",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          153,
+          154
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:21:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:21",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "21",
+      "clause": "1",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:21:clause:1:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              156
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:21:clause:1:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              157
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:21:clause:1:point:c",
+          "point": "c",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              158
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          155
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:21:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:21",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "21",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          159
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:21:clause:3",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:21",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "21",
+      "clause": "3",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          160
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:22",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:IV",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "22",
+      "clause": null,
+      "title": "Form of payment",
+      "points": [],
+      "content": "Form of payment under clause 1 of Article 94 of the Labor Code shall be prescribed as follows:",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          161,
+          162
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:22:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:22",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "22",
+      "clause": "1",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:22:clause:1:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              164
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:22:clause:1:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              165
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:22:clause:1:point:c",
+          "point": "c",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              166
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:22:clause:1:point:d",
+          "point": "d",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              167
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          163
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:22:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:22",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "22",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          168
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:22:clause:3",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:22",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "22",
+      "clause": "3",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          169
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:23",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:IV",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "23",
+      "clause": null,
+      "title": "Salary payment period for employees paid monthly salary",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          170
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:23:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:23",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "23",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          171
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:23:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:23",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "23",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          172
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:24",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:IV",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "24",
+      "clause": null,
+      "title": "Payment principles",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          173
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:24:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:24",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "24",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          174
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:24:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:24",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "24",
+      "clause": "2",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:24:clause:2:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              176
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:24:clause:2:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              177
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          175
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:25",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:IV",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "25",
+      "clause": null,
+      "title": "Overtime and nightshift salary",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          178
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:25:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:25",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "25",
+      "clause": "1",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:25:clause:1:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              180
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:25:clause:1:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              181
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          179
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:25:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:25",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "25",
+      "clause": "2",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:25:clause:2:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              183
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:25:clause:2:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              184
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:25:clause:2:point:c",
+          "point": "c",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              185
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          182
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:25:clause:3",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:25",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "25",
+      "clause": "3",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          186
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:25:clause:4",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:25",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "25",
+      "clause": "4",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          187
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:25:clause:5",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:25",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "25",
+      "clause": "5",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          188
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:25:clause:6",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:25",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "25",
+      "clause": "6",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          189
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:26",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:IV",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "26",
+      "clause": null,
+      "title": "Salary used as the basis for calculating the pay for employees in work suspension time, annual, public holiday , paid leaves, salary advance and deduction",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          190
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:26:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:26",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "26",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          191
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:26:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:26",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "26",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          192
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:26:clause:3",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:26",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "26",
+      "clause": "3",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:26:clause:3:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              194
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:26:clause:3:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              195
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          193
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:26:clause:4",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:26",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "26",
+      "clause": "4",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          196
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:26:clause:5",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:26",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "26",
+      "clause": "5",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          197
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:26:clause:6",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:26",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "IV",
+      "section": null,
+      "article": "26",
+      "clause": "6",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          198
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:chapter:V",
+      "node_type": "CHAPTER",
+      "parent_node_id": "05-2015-ND-CP-en",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": null,
+      "article": null,
+      "clause": null,
+      "title": "LABOR DISCIPLINE, MATERIAL RESPONSIBILITIES",
+      "points": [],
+      "content": "LABOR DISCIPLINE, MATERIAL RESPONSIBILITIES",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          199,
+          200
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:chapter:V:section:1",
+      "node_type": "SECTION",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:V",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": null,
+      "clause": null,
+      "title": "LABOR DISCIPLINE",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          201
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:27",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:V:section:1",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "27",
+      "clause": null,
+      "title": "Contents of labor regulations",
+      "points": [],
+      "content": "The main contents of labor regulations under clause 2 of Article 119 of the Labor Code shall be prescribed as follows ::",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          202,
+          203
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:27:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:27",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "27",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          204
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:27:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:27",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "27",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          205
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:27:clause:3",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:27",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "27",
+      "clause": "3",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          206
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:27:clause:4",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:27",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "27",
+      "clause": "4",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          207
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:27:clause:5",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:27",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "27",
+      "clause": "5",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          208
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:28",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:V:section:1",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "28",
+      "clause": null,
+      "title": "Registration of labor regulations and the effect of labor regulations",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          209
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:28:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:28",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "28",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          210
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:28:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:28",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "28",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          211
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:28:clause:3",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:28",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "28",
+      "clause": "3",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          212
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:28:clause:4",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:28",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "28",
+      "clause": "4",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          213
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:28:clause:5",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:28",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "28",
+      "clause": "5",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          214
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:28:clause:6",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:28",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "28",
+      "clause": "6",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          215
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:28:clause:7",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:28",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "28",
+      "clause": "7",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          216
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:28:clause:8",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:28",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "28",
+      "clause": "8",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          217
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:28:clause:9",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:28",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "28",
+      "clause": "9",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          218
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:29",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:V:section:1",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "29",
+      "clause": null,
+      "title": "Handling violations against labor discipline imposed on the employees raising children under 12 months of age",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          219
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:29:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:29",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "29",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          220
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:29:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:29",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "29",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          221
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:30",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:V:section:1",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "30",
+      "clause": null,
+      "title": "Procedures for handling violations against the labor discipline",
+      "points": [],
+      "content": "The procedures foe handling of violations against labor discipline in Article 123 of the Labor Code shall be prescribed as follows",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          222,
+          223
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:30:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:30",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "30",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          224
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:30:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:30",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "30",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          225
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:30:clause:3",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:30",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "30",
+      "clause": "3",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          226
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:30:clause:4",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:30",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "30",
+      "clause": "4",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          227
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:30:clause:5",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:30",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "30",
+      "clause": "5",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          228
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:31",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:V:section:1",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "31",
+      "clause": null,
+      "title": "Dismissal imposed on employees being absent from work without permission",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          229
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:31:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:31",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "31",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          230
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:31:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:31",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "1",
+      "article": "31",
+      "clause": "2",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:31:clause:2:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              232
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:31:clause:2:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              233
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:31:clause:2:point:c",
+          "point": "c",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              234
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          231
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:chapter:V:section:2",
+      "node_type": "SECTION",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:V",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "2",
+      "article": null,
+      "clause": null,
+      "title": "MATERIAL RESPONSIBILITIES",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          235
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:32",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:V:section:2",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "2",
+      "article": "32",
+      "clause": null,
+      "title": "Compensation for damage",
+      "points": [],
+      "content": "Compensation for damage under the provisions of Article 130 of the Labor Code shall be prescribed as follows:",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          236,
+          237
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:32:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:32",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "2",
+      "article": "32",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          238
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:32:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:32",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "2",
+      "article": "32",
+      "clause": "2",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:32:clause:2:point:a",
+          "point": "a",
+          "content": "An employee causes loss of tools, equipment or assets of the employer or other assets provided by the employer",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              240,
+              241
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:32:clause:2:point:c",
+          "point": "c",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              242
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          239
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:32:clause:3",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:32",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "2",
+      "article": "32",
+      "clause": "3",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          243
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:32:clause:4",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:32",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "2",
+      "article": "32",
+      "clause": "4",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          244
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:32:clause:5",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:32",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "2",
+      "article": "32",
+      "clause": "5",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          245
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:33",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:V:section:2",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "2",
+      "article": "33",
+      "clause": null,
+      "title": "Complaints about labor discipline and material responsibilities",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          246
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:33:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:33",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "2",
+      "article": "33",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          247
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:33:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:33",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "2",
+      "article": "33",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          248
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:33:clause:3",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:33",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "V",
+      "section": "2",
+      "article": "33",
+      "clause": "3",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          249
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:chapter:VI",
+      "node_type": "CHAPTER",
+      "parent_node_id": "05-2015-ND-CP-en",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VI",
+      "section": null,
+      "article": null,
+      "clause": null,
+      "title": "SETTLEMENT OF LABOR DISPUTES",
+      "points": [],
+      "content": "SETTLEMENT OF LABOR DISPUTES",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          250,
+          251
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:34",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:VI",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VI",
+      "section": null,
+      "article": "34",
+      "clause": null,
+      "title": "Labor arbitration council",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          252
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:34:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:34",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VI",
+      "section": null,
+      "article": "34",
+      "clause": "1",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:34:clause:1:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              254
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:34:clause:1:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              255
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:34:clause:1:point:c",
+          "point": "c",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              256
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          253
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:34:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:34",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VI",
+      "section": null,
+      "article": "34",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          257
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:34:clause:3",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:34",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VI",
+      "section": null,
+      "article": "34",
+      "clause": "3",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          258
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:34:clause:4",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:34",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VI",
+      "section": null,
+      "article": "34",
+      "clause": "4",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          259
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:35",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:VI",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VI",
+      "section": null,
+      "article": "35",
+      "clause": null,
+      "title": "Handling of labor strikes that does not follow the regulatory procedures",
+      "points": [],
+      "content": "Handling of strikes that does not follow the regulatory procedures in Article 222 of the Labor Code shall be prescribed as follows",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          260,
+          261
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:35:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:35",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VI",
+      "section": null,
+      "article": "35",
+      "clause": "1",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:35:clause:1:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              263
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:35:clause:1:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              264
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:35:clause:1:point:c",
+          "point": "c",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              265
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:35:clause:1:point:d",
+          "point": "d",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              266
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          262
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:35:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:35",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VI",
+      "section": null,
+      "article": "35",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          267
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:35:clause:3",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:35",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VI",
+      "section": null,
+      "article": "35",
+      "clause": "3",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          268
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:36",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:VI",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VI",
+      "section": null,
+      "article": "36",
+      "clause": null,
+      "title": "Compensation for damage caused by illegal strikes",
+      "points": [],
+      "content": "Compensation for damage in case of illegal strikes in clause 1 of Article 233 of the Labor Code shall be prescribed as follows:",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          269,
+          270
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:36:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:36",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VI",
+      "section": null,
+      "article": "36",
+      "clause": "1",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:36:clause:1:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              272
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:36:clause:1:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              273
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          271
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:36:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:36",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VI",
+      "section": null,
+      "article": "36",
+      "clause": "2",
+      "title": null,
+      "points": [
+        {
+          "point_id": "05-2015-ND-CP-en:article:36:clause:2:point:a",
+          "point": "a",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              275
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:36:clause:2:point:b",
+          "point": "b",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              276
+            ]
+          }
+        },
+        {
+          "point_id": "05-2015-ND-CP-en:article:36:clause:2:point:c",
+          "point": "c",
+          "content": "",
+          "source_locator": {
+            "parsed_unit_indices_1_based": [
+              277
+            ]
+          }
+        }
+      ],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          274
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:36:clause:3",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:36",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VI",
+      "section": null,
+      "article": "36",
+      "clause": "3",
+      "title": null,
+      "points": [],
+      "content": "In case of disagreement with the value of damage, compensation value, compensation duration at the request of the employer, within 05 working days from receipt of the written request, the representative of the trade union directly leading the strike shall send a written request to the employer to negotiate the disagreed contents.\nAfter negotiation, if agreement is reached, both parties shall have the responsibility to implement the agreed content. If disagreement arises, either of two parties shall in accordance with the law.",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          278,
+          279,
+          280
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:chapter:VII",
+      "node_type": "CHAPTER",
+      "parent_node_id": "05-2015-ND-CP-en",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VII",
+      "section": null,
+      "article": null,
+      "clause": null,
+      "title": "IMPLEMENTATION",
+      "points": [],
+      "content": "IMPLEMENTATION",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          281,
+          282
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:37",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:VII",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VII",
+      "section": null,
+      "article": "37",
+      "clause": null,
+      "title": "Effect",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          283
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:37:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:37",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VII",
+      "section": null,
+      "article": "37",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          284
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:37:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:37",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VII",
+      "section": null,
+      "article": "37",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          285
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:38",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:VII",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VII",
+      "section": null,
+      "article": "38",
+      "clause": null,
+      "title": "Transitional provisions",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          286
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:38:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:38",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VII",
+      "section": null,
+      "article": "38",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          287
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:38:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:38",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VII",
+      "section": null,
+      "article": "38",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          288
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:38:clause:3",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:38",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VII",
+      "section": null,
+      "article": "38",
+      "clause": "3",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          289
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:39",
+      "node_type": "ARTICLE",
+      "parent_node_id": "05-2015-ND-CP-en:chapter:VII",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VII",
+      "section": null,
+      "article": "39",
+      "clause": null,
+      "title": "Responsibility for implementation",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          290
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:39:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:39",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VII",
+      "section": null,
+      "article": "39",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          291
+        ]
+      }
+    },
+    {
+      "node_id": "05-2015-ND-CP-en:article:39:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "05-2015-ND-CP-en:article:39",
+      "document_id": "05-2015-ND-CP",
+      "variant_id": "05-2015-ND-CP-en",
+      "chapter": "VII",
+      "section": null,
+      "article": "39",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          292
+        ]
+      }
+    }
+  ]
+}

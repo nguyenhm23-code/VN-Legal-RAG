@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tra cứu pháp luật lao động</title>
+<link rel="stylesheet" href="/static/style.css">
+<script defer src="/static/app.js"></script>
+<header><div><span class="mark" aria-hidden="true">§</span> Luật lao động <small>Việt Nam</small>
+  <a href="/ocr-review" style="margin-left:auto;color:white;font-size:15px">Đối chiếu OCR</a>
+</div></header>
+<main>
+  <details open id="library">
+    <summary>Tài liệu <span id="count"></span></summary>
+    <div id="documents">Đang tải tài liệu…</div>
+    <button id="all" hidden>Chọn tất cả</button>
+  </details>
+  <section>
+    <h1>Hỏi đáp pháp luật</h1>
+    <form>
+      <textarea maxlength="4000" rows="4" aria-label="Câu hỏi" placeholder="Ví dụ, thời giờ làm việc bình thường được quy định thế nào?" required></textarea>
+      <footer><span id="hint"></span><button id="ask" disabled>Gửi câu hỏi ↗</button></footer>
+    </form>
+    <p id="status" role="status"></p>
+    <article hidden>
+      <h2>Câu trả lời</h2>
+      <div id="answer"></div>
+      <h2>Nguồn tham khảo</h2>
+      <div id="sources"></div>
+    </article>
+  </section>
+</main>
+<template id="excerpt">
+  <details>
+    <summary></summary>
+    <div class="content"></div>
+    <a target="_blank" rel="noopener noreferrer">Mở văn bản gốc ↗</a>
+  </details>
+</template>
+</html>

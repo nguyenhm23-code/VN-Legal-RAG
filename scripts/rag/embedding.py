@@ -1,4 +1,4 @@
-"""Create local, normalized BGE-M3 dense embeddings for the three chunk strategies."""
+"""Create local, normalized BGE-M3 dense embeddings for article-level and clause-level chunks."""
 
 import argparse
 import hashlib
@@ -11,15 +11,15 @@ from pathlib import Path
 import numpy as np
 import torch
 
-from vector_store import initialize, save_index
+from scripts.rag.vector_store import initialize, save_index
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 VARIANT_ID = "145-2020-ND-CP-en"
 MODEL_DIR = ROOT / "models" / "bge-m3"
 CHUNKS_DIR = ROOT / "data" / "processed" / "chunks"
 INDEX_DIR = ROOT / "data" / "processed" / "index" / "bge-m3"
-STRATEGIES = ("fixed_size", "article_level", "clause_level")
+STRATEGIES = ("article_level", "clause_level")
 
 
 def load_model():
@@ -87,11 +87,11 @@ def import_index(strategy):
     print(f"{strategy}: {len(vectors)} vectors in PostgreSQL")
 
 
-def build_index(strategy, model, revision, batch_size):
-    path = CHUNKS_DIR / strategy / f"{VARIANT_ID}.json"
+def build_index(strategy, model, revision, batch_size, variant=VARIANT_ID):
+    path = CHUNKS_DIR / strategy / f"{variant}.json"
     raw = path.read_bytes()
     payload = json.loads(raw)
-    if payload["strategy"] != strategy or payload["variant_id"] != VARIANT_ID:
+    if payload["strategy"] != strategy or payload["variant_id"] != variant:
         raise ValueError(f"Unexpected strategy or variant in {path.name}")
     chunks = payload["chunks"]
     chunk_ids = [chunk["chunk_id"] for chunk in chunks]
@@ -104,7 +104,7 @@ def build_index(strategy, model, revision, batch_size):
     elapsed = time.perf_counter() - start
     manifest = {
         "strategy": strategy,
-        "variant_id": VARIANT_ID,
+        "variant_id": variant,
         "model_id": revision["repo_id"],
         "model_revision": revision["revision"],
         "embedding_input": "content",
@@ -132,7 +132,10 @@ def main():
     parser.add_argument("--strategy", choices=STRATEGIES, help="Embed just one strategy")
     parser.add_argument("--batch-size", type=int, default=4)
     parser.add_argument("--import-existing", action="store_true", help="Import existing JSON and NPY indexes")
+    parser.add_argument("--variant", nargs="+", default=[VARIANT_ID], help="Text variants to embed")
     args = parser.parse_args()
+    if args.import_existing and args.variant != [VARIANT_ID]:
+        parser.error("Legacy indexes are available only for the original pilot")
     if args.batch_size < 1:
         parser.error("--batch-size must be positive")
 
@@ -143,8 +146,10 @@ def main():
             import_index(strategy)
     else:
         model, revision = load_model()
-        for strategy in strategies:
-            build_index(strategy, model, revision, args.batch_size)
+        for variant in dict.fromkeys(args.variant):
+            print(variant)
+            for strategy in strategies:
+                build_index(strategy, model, revision, args.batch_size, variant)
 
 
 if __name__ == "__main__":

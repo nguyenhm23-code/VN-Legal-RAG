@@ -10,7 +10,7 @@ from psycopg.types.json import Jsonb
 
 
 def connect():
-    load_dotenv(Path(__file__).resolve().parents[1] / ".env", encoding="utf-8-sig")
+    load_dotenv(Path(__file__).resolve().parents[2] / ".env", encoding="utf-8-sig")
     url = os.environ.get("DATABASE_URL", "").strip()
     if not url:
         raise RuntimeError("Set DATABASE_URL in .env before accessing PostgreSQL.")
@@ -74,6 +74,23 @@ def save_index(manifest, chunks, vectors):
                   for i, chunk in enumerate(chunks)))
 
 
+def list_indexes(strategy):
+    with connect() as conn:
+        return conn.execute("""
+            SELECT latest.id, latest.variant_id, latest.model_revision
+            FROM (
+                SELECT DISTINCT ON (variant_id) id, variant_id,
+                    manifest->>'model_revision' AS model_revision
+                FROM legal_indexes
+                WHERE strategy = %s
+                ORDER BY variant_id, id DESC
+            ) AS latest
+            WHERE EXISTS (
+                SELECT 1 FROM legal_chunks WHERE index_id = latest.id
+            )
+        """, (strategy,)).fetchall()
+
+
 def load_index(strategy, variant_id):
     with connect() as conn:
         row = conn.execute("""
@@ -95,16 +112,29 @@ def load_index(strategy, variant_id):
     return manifest, chunks, index_id
 
 
-def cosine_search(index_id, query_vector, top_k=5):
-    if top_k < 1:
-        raise ValueError("top_k must be positive")
+def query_literal(query_vector):
     query = np.asarray(query_vector, dtype=np.float32)
     norm = np.linalg.norm(query)
     if query.shape != (1024,) or not np.isfinite(norm) or norm <= 0:
         raise ValueError("Invalid query vector")
+    return vector_literal(query)
+
+
+def search_chunks(index_ids, query_vector):
+    with connect() as conn:
+        return conn.execute("""
+            SELECT index_id, chunk
+            FROM legal_chunks WHERE index_id = ANY(%s)
+            ORDER BY embedding <=> %s::vector, index_id, position LIMIT 3
+        """, (index_ids, query_literal(query_vector))).fetchall()
+
+
+def cosine_search(index_id, query_vector, top_k=5):
+    if top_k < 1:
+        raise ValueError("top_k must be positive")
     with connect() as conn:
         return conn.execute("""
             SELECT position, 1 - (embedding <=> %s::vector) AS score
             FROM legal_chunks WHERE index_id = %s
             ORDER BY score DESC, position LIMIT %s
-        """, (vector_literal(query), index_id, top_k)).fetchall()
+        """, (query_literal(query_vector), index_id, top_k)).fetchall()

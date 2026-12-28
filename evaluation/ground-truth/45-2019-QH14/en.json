@@ -1,0 +1,534 @@
+[
+  {
+    "id": "45-2019-QH14-en-001",
+    "question": "Does a contract in electronic data form have the same value as a paper employment contract?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "Yes, if it complies with electronic transaction laws.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "14",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 7,
+        "verbatim_span": "An employment contract in the form of electronic data conformable with electronic transaction\nlaws shall have the same value as that of a physical contract.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "45-2019-QH14-en-002",
+    "question": "When does an employment contract become effective if the parties and the law specify no other date?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "On the date the parties conclude it.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "exception"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "23",
+        "clause": null,
+        "point": null,
+        "pdf_page_1_based": 11,
+        "verbatim_span": "An employment contract takes effect as of the date on which the contract is concluded by the\nparties, unless otherwise agreed by both parties or prescribed by law.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "45-2019-QH14-en-003",
+    "question": "How many probationary periods may be imposed for one job?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "One.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "25",
+        "clause": null,
+        "point": null,
+        "pdf_page_1_based": 11,
+        "verbatim_span": "The probationary period shall be negotiated by the parties on the basis of the nature and\ncomplexity of the job. Only one probationary period is allowed for a job and the probation shall\nnot exceed:",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "45-2019-QH14-en-004",
+    "question": "What is the probation ceiling for an enterprise executive covered by the laws cited in Article 25?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "180 days.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "25",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 11,
+        "verbatim_span": "The probationary period shall be negotiated by the parties on the basis of the nature and\ncomplexity of the job. Only one probationary period is allowed for a job and the probation shall\nnot exceed:\n1. 180 days for the position of enterprise executive prescribed by the Law on Enterprises, the\nLaw on management and use of state investment in enterprises;",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "45-2019-QH14-en-005",
+    "question": "Can a post requiring a junior college degree have a 75-day probation period?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "No. The limit is 60 days.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "25",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 11,
+        "verbatim_span": "The probationary period shall be negotiated by the parties on the basis of the nature and\ncomplexity of the job. Only one probationary period is allowed for a job and the probation shall\nnot exceed:\n1. 180 days for the position of enterprise executive prescribed by the Law on Enterprises, the\nLaw on management and use of state investment in enterprises;\n2. 60 days for positions that require a junior college degree or above;",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "45-2019-QH14-en-006",
+    "question": "What is the minimum probationary salary for an offer of VND 12 million a month?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "VND 10.2 million per month, equal to 85% of the offer.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "26",
+        "clause": null,
+        "point": null,
+        "pdf_page_1_based": 11,
+        "verbatim_span": "The probationary salary shall be negotiated by both parties and shall not be lower than 85% of\nthe offered salary.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "45-2019-QH14-en-007",
+    "question": "During probation, must an employee give advance notice or compensate the employer to end the probation contract?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "No. Either party may terminate during probation without prior notice or compensation.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "27",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 12,
+        "verbatim_span": "2. During the probationary period, either party has the right to terminate the concluded probation\ncontract or employment contract without prior notice and compensation obligation.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "45-2019-QH14-en-008",
+    "question": "How soon after termination must both sides normally settle outstanding payments, and what is the extended limit?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "Normally within 14 working days, with a maximum of 30 days in the listed cases.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct",
+      "exception"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "48",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 21,
+        "verbatim_span": "1. Within 14 working days following the termination of an employment contract, both parties\nshall settle all payments in respect of the rights and interests of each party. In the following\ncases, such period may be extended, but shall not exceed 30 days:",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "45-2019-QH14-en-009",
+    "question": "Who may collect salary on behalf of an employee unable to receive it directly?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "A person legally authorized by the employee.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "procedure"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "94",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 38,
+        "verbatim_span": "1. Employers shall directly, fully and punctually pay salaries to their employees. In the cases\nwhere an employee is not able to directly receive his/her salary, the employer may pay it through\na person legally authorized by the employee.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "45-2019-QH14-en-010",
+    "question": "What is the minimum pay for three daytime overtime hours on a weekly day off at VND 60,000 per hour?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "VND 360,000, calculated at 200% of the hourly rate.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "98",
+        "clause": "1",
+        "point": "b",
+        "pdf_page_1_based": 39,
+        "verbatim_span": "1. An employee who works overtime will be paid an amount based on the piece rate or actual\nsalary as follows:\na) On normal days: at least 150%;\nb) On weekly days off: at least 200%;",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "45-2019-QH14-en-011",
+    "question": "What is the maximum number of normal working hours per week?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "48 hours.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "105",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 42,
+        "verbatim_span": "1. Normal working hours shall not exceed 08 hours per day or 48 hours per week.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "45-2019-QH14-en-012",
+    "question": "What uninterrupted rest break must a worker receive for six hours of night work?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "At least 45 consecutive minutes.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "109",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 43,
+        "verbatim_span": "1. An employee who works for at least 06 hours per day under Article 105 of this Code shall be\ngiven a rest break of at least 30 consecutive minutes. In case of night work, the rest break shall\nbe at least 45 consecutive minutes.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "45-2019-QH14-en-013",
+    "question": "Does a rest break count as working time during a shift lasting six consecutive hours?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "Yes. A shift of at least six consecutive hours qualifies.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "109",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 43,
+        "verbatim_span": "If a shift lasts at least 06 consecutive hours, the rest break will be included in the working hour.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "45-2019-QH14-en-014",
+    "question": "What is the minimum length of the usual uninterrupted weekly rest period?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "24 consecutive hours.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "111",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 44,
+        "verbatim_span": "1. Each week an employee is entitled to a break of at least 24 consecutive hours.  Where it is\nimpossible for the employee to have a weekly day off due to the work cycle, the employer has\nthe responsibility to ensure that on average the employee has at least 04 days off per month.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "45-2019-QH14-en-015",
+    "question": "Which two paid days make up the National Day holiday?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "September 2 and either the preceding or the following day.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "direct"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "112",
+        "clause": "1",
+        "point": "dd",
+        "pdf_page_1_based": 44,
+        "verbatim_span": "1. Employees shall be entitled to fully paid days off on the following public holidays:\na) Gregorian Calendar New Year Holiday: 01 day (the 1st of January of the Gregorian calendar);\nb) Lunar New Year Holidays: 05 days;\nc) Victory Day: 01 day (the 30th of April of the Gregorian calendar);\nd) International Labor Day: 01 day (the 1st of May of the Gregorian calendar);\ndd) National Day: 02 days (the 2nd of September of the Gregorian calendar and the previous or\nnext day);",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "45-2019-QH14-en-016",
+    "question": "After five complete years with the same employer in normal working conditions, how much paid annual leave is due?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "13 working days, including one seniority day.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "multi_hop",
+      "cross_reference",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "113",
+        "clause": "1",
+        "point": "a",
+        "pdf_page_1_based": 44,
+        "verbatim_span": "1. Any employee who has been working for an employer for 12 months is entitled to fully-paid\nannual leave, which is stipulated in his/her employment contract as follows:\na) 12 working days for employees who work in normal working conditions;",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      },
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "114",
+        "clause": null,
+        "point": null,
+        "pdf_page_1_based": 45,
+        "verbatim_span": "The annual leave of an employee as prescribed in Clause 1 Article 113 of this Code shall\nincrease by 01 day for every 05 years of employment with the same employer.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "45-2019-QH14-en-017",
+    "question": "How many annual leave days does an employee with a disability receive after ten years with the same employer?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "16 working days, including two days for seniority on top of 14.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "multi_hop",
+      "cross_reference",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "113",
+        "clause": "1",
+        "point": "b",
+        "pdf_page_1_based": 44,
+        "verbatim_span": "1. Any employee who has been working for an employer for 12 months is entitled to fully-paid\nannual leave, which is stipulated in his/her employment contract as follows:\na) 12 working days for employees who work in normal working conditions;\nb) 14 working days for employees that are minors, the disabled, employees who do laborious,\ntoxic or dangerous works;",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      },
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "114",
+        "clause": null,
+        "point": null,
+        "pdf_page_1_based": 45,
+        "verbatim_span": "The annual leave of an employee as prescribed in Clause 1 Article 113 of this Code shall\nincrease by 01 day for every 05 years of employment with the same employer.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "45-2019-QH14-en-018",
+    "question": "How much paid leave can an employee take to get married and what notice is required?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "Three days, with advance notice to the employer.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "procedure"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "115",
+        "clause": "1",
+        "point": "a",
+        "pdf_page_1_based": 45,
+        "verbatim_span": "1. An employee is entitled to take a fully paid personal leave in the following circumstances, at\nlong at is notified to the employer in advance:\na) Marriage: 03 days;",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "45-2019-QH14-en-019",
+    "question": "If the salary before suspension was VND 10 million per month, what advance applies for a full month of valid suspension in special circumstances?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "VND 5 million, equal to 50% of the prior salary.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "128",
+        "clause": "2",
+        "point": null,
+        "pdf_page_1_based": 50,
+        "verbatim_span": "2. The work suspension shall not exceed 15 days, or 90 days in special circumstances.  During\nthe suspension, the employee shall receive an advance of 50% of his/her salary entitled prior to\nthe suspension.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  },
+  {
+    "id": "45-2019-QH14-en-020",
+    "question": "How long is maternity leave for twins and what is the prenatal limit?",
+    "question_language": "en",
+    "as_of_date": "2021-02-01",
+    "answer": "Seven months total, with at most two months before birth.",
+    "answerable_in_corpus": true,
+    "question_types": [
+      "conditional",
+      "calculation"
+    ],
+    "expected_evidence": [
+      {
+        "document_id": "45-2019-QH14",
+        "variant_id": "45-2019-QH14-en",
+        "article": "139",
+        "clause": "1",
+        "point": null,
+        "pdf_page_1_based": 54,
+        "verbatim_span": "1. A female employee is entitled to 06 months of prenatal and postnatal leave; the prenatal leave\nperiod shall not exceed 02 months.\nIn case of a multiple birth, the leave shall be extended by 01 month for each child, counting from\nthe second child.",
+        "source_url": "https://asean.org/wp-content/uploads/2016/08/Labor-Code-No.-45-Year-2019.pdf"
+      }
+    ],
+    "required_relations": [],
+    "verification_status": "source_verified"
+  }
+]

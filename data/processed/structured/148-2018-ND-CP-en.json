@@ -1,0 +1,474 @@
+{
+  "document_id": "148-2018-ND-CP",
+  "variant_id": "148-2018-ND-CP-en",
+  "language": "en",
+  "source_path": "raw/148-2018-ND-CP/en/decree-148-2018-en.html",
+  "source_sha256": "83b1d4f5735e83b1fcf4a4d3246cee70c80d317e3c7dd847dfc9deec9d568c09",
+  "parsed_path": "data/processed/parsed/148-2018-ND-CP-en.json",
+  "layout": {
+    "method": "beautifulsoup_html"
+  },
+  "counts": {
+    "DOCUMENT": 1,
+    "ARTICLE": 3,
+    "CLAUSE": 17
+  },
+  "issues": [],
+  "excluded_units": [],
+  "nodes": [
+    {
+      "node_id": "148-2018-ND-CP-en",
+      "node_type": "DOCUMENT",
+      "parent_node_id": null,
+      "document_id": "148-2018-ND-CP",
+      "variant_id": "148-2018-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": null,
+      "clause": null,
+      "title": "148-2018-ND-CP",
+      "points": [],
+      "content": "THE GOVERNMENT \n------- | SOCIALIST REPUBLIC OF VIETNAM\nIndependence - Freedom - Happiness \n---------------\nNo. 148/2018/ND-CP | Hanoi, October 24, 2018\nDECREE\nAMENDMENTS TO THE GOVERNMENT'S DECREE NO. 05/2015/ND-CP DATED JANUARY 12, 2015 ON ELABORATION OF SOME CONTENTS OF THE LABOR CODE\nPursuant to the Law on Government organization dated June 19, 2015;\nPursuant to the Labor Code dated June 18, 2012;\nAt the request of the Minister of Labor, War Invalids and Social Affairs;\nThe Government promulgates this Decree to amend the Government's Decree No. 05/2015/ND-CP dated January 12, 2015 on elaboration of some contents of the Labor Code.\n | ON BEHALF OF THE GOVERNMENT\nTHE PRIME MINISTER\n\n\n\n\nNguyen Xuan Phuc\n---------------\nThis document is handled by Vinas Doc. Document reference purposes only. Any comments, please send to email: info@vinaseco.vn",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          74,
+          75,
+          76
+        ]
+      }
+    },
+    {
+      "node_id": "148-2018-ND-CP-en:article:1",
+      "node_type": "ARTICLE",
+      "parent_node_id": "148-2018-ND-CP-en",
+      "document_id": "148-2018-ND-CP",
+      "variant_id": "148-2018-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": "1",
+      "clause": null,
+      "title": "Amendments to the Government's Decree No. 05/2015/ND-CP",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          9
+        ]
+      }
+    },
+    {
+      "node_id": "148-2018-ND-CP-en:article:1:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "148-2018-ND-CP-en:article:1",
+      "document_id": "148-2018-ND-CP",
+      "variant_id": "148-2018-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": "1",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "“1. The person concluding labor contracts on the employer side (hereinafter referred to as “the employer’s authorized signatory”) is either:\na) The legal representative specified in the charter of the enterprise or cooperative;\nb) The head of the organization that has a legal status as prescribed by law;\nc) The person authorized to act as the representative by the household, artel or organization without a legal status;\nd) The individual directly using the employee;\ne) A person authorized in writing by the legal representative mentioned in Point a or the head of the organization mentioned in Point b of this Clause to conclude employment contracts.\"",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
+    },
+    {
+      "node_id": "148-2018-ND-CP-en:article:1:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "148-2018-ND-CP-en:article:1",
+      "document_id": "148-2018-ND-CP",
+      "variant_id": "148-2018-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": "1",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "“6. Promotion and pay rise: requirements, time, and the salary after promotion or pay rise under the employer’s rules or the collective bargaining agreement.\n7. Working time and rest time agreed by both parties or under the employer’s rules or the collective bargaining agreement and regulations of law.\n8. Personal protective equipment under the working regulations, the employer’s rules, collective bargaining agreement and regulations of law on occupational hygiene and safety.\n9. Social insurance, unemployment insurance and health insurance under regulations of law on employment, social insurance, unemployment insurance and health insurance.”",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      }
+    },
+    {
+      "node_id": "148-2018-ND-CP-en:article:1:clause:3",
+      "node_type": "CLAUSE",
+      "parent_node_id": "148-2018-ND-CP-en:article:1",
+      "document_id": "148-2018-ND-CP",
+      "variant_id": "148-2018-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": "1",
+      "clause": "3",
+      "title": null,
+      "points": [],
+      "content": "“2. When the employer no longer needs an employee or an elderly employee’s health is no longer suitable for the job, both parties shall negotiate termination of the employment contract.”",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          22,
+          23
+        ]
+      }
+    },
+    {
+      "node_id": "148-2018-ND-CP-en:article:1:clause:4",
+      "node_type": "CLAUSE",
+      "parent_node_id": "148-2018-ND-CP-en:article:1",
+      "document_id": "148-2018-ND-CP",
+      "variant_id": "148-2018-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": "1",
+      "clause": "4",
+      "title": null,
+      "points": [],
+      "content": "“4. The notification sent to the provincial employment authority as mentioned in Clause 3 Article 44 of the Labor Code shall contain the following information:\na) The employer’s name, address and legal representative;\nb) Total quantity of employees and laid-off employees;\nc) Reasons for layoff;\nd) Time of layoff;\ndd) Total redundancy pay.”",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ]
+      }
+    },
+    {
+      "node_id": "148-2018-ND-CP-en:article:1:clause:5",
+      "node_type": "CLAUSE",
+      "parent_node_id": "148-2018-ND-CP-en:article:1",
+      "document_id": "148-2018-ND-CP",
+      "variant_id": "148-2018-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": "1",
+      "clause": "5",
+      "title": null,
+      "points": [],
+      "content": "“3. Working duration as the basis for calculation of severance pay or redundancy pay is the total period of time the employee has worked for the employer minus (-) the unemployment insurance period and the period over which severance pay or redundancy pay is paid by the employer (if any). Where:\na) The period of time an employee has worked for an employer includes: the period the employee has worked for the employer in reality; period of training provided by the employer; sick leave and maternity leave defined by social insurance; paid leave for recovery period after an occupational accident or occupational disease defined by regulations of law on occupational hygiene and safety; weekly days off specified in Article 110, paid leaves specified in Article 111, Article 112 and Article 115 of Clause 1 Article 116 of the Labor Code; leave period for trade union activities prescribed by regulations of law on trade unions; paid leave for fulfillment of citizen’s duties; work suspension period that is not at the employee’s fault; work suspension period specified in Article 129 of the Labor Code.\nb) Unemployment insurance period includes: the period over which unemployment insurance premiums are paid by the employee, the period considered unemployment insurance payment period defined by unemployment insurance laws, the period over which an amount equivalent to unemployment insurance premiums are paid together with the employee’s salary prescribed by regulations of law on employment and unemployment insurance;\nc) The working period shall be rounded up to the next half year to calculate severance pay or redundancy pay (a period of from 1 month to under six month will be rounded up to 1/2  year; a period of 6 months or longer will be rounded up to 1 year).”",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "node_id": "148-2018-ND-CP-en:article:1:clause:6",
+      "node_type": "CLAUSE",
+      "parent_node_id": "148-2018-ND-CP-en:article:1",
+      "document_id": "148-2018-ND-CP",
+      "variant_id": "148-2018-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": "1",
+      "clause": "6",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          36
+        ]
+      }
+    },
+    {
+      "node_id": "148-2018-ND-CP-en:article:1:clause:7",
+      "node_type": "CLAUSE",
+      "parent_node_id": "148-2018-ND-CP-en:article:1",
+      "document_id": "148-2018-ND-CP",
+      "variant_id": "148-2018-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": "1",
+      "clause": "7",
+      "title": null,
+      "points": [],
+      "content": "“5. The amount of severance pay and redundancy pay shall be aggregated with the employer’s operating cost.”",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          37,
+          38
+        ]
+      }
+    },
+    {
+      "node_id": "148-2018-ND-CP-en:article:1:clause:8",
+      "node_type": "CLAUSE",
+      "parent_node_id": "148-2018-ND-CP-en:article:1",
+      "document_id": "148-2018-ND-CP",
+      "variant_id": "148-2018-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": "1",
+      "clause": "8",
+      "title": null,
+      "points": [],
+      "content": "“Article 14a. Time limit for settlement of the employer’s and employee’s benefits after employment contract termination\nWithin 07 working days from the date of employment contract termination, the employer and employee shall settle each other benefits. This time limit may be extended to up to 30 days in the following cases:\n1. The business operation is terminated by the employer that is not a natural person;\n2. The employer or employee suffers from a natural disaster, conflagration, enemy-inflicted destruction or infectious disease;\n3. The termination is caused by the employer’s changes in organizational structure or technology; economic causes specified in Article 44 of the Labor Code; division, merger or consolidation of the enterprise or cooperative; transfer of the right to ownership or right to enjoyment of assets specified in Article 45 of the Labor Code.”",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ]
+      }
+    },
+    {
+      "node_id": "148-2018-ND-CP-en:article:1:clause:9",
+      "node_type": "CLAUSE",
+      "parent_node_id": "148-2018-ND-CP-en:article:1",
+      "document_id": "148-2018-ND-CP",
+      "variant_id": "148-2018-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": "1",
+      "clause": "9",
+      "title": null,
+      "points": [],
+      "content": "“2. The salary used as the basis for calculation of pay for during annual leave days mentioned in Article 111; for extra annual leave days in Article 112; for public holidays in Article 115 and paid leave in Clause 1 Article 116 of the Labor Code is the monthly salary specified in the employment contract divided by (:) the number of working days n the month defined by the employer, multiplied by (x) the number of annual leave days and extra leave days, public holidays and paid leave days.”",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          45,
+          46
+        ]
+      }
+    },
+    {
+      "node_id": "148-2018-ND-CP-en:article:1:clause:10",
+      "node_type": "CLAUSE",
+      "parent_node_id": "148-2018-ND-CP-en:article:1",
+      "document_id": "148-2018-ND-CP",
+      "variant_id": "148-2018-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": "1",
+      "clause": "10",
+      "title": null,
+      "points": [],
+      "content": "“Article 26a. Salary used as the basis for compensation in case of illegal unilateral termination of the employment contract\nThe salary used as the basis for compensation in case of illegal unilateral termination of the employment contract mentioned in Clause 5 Article 42 or Clause 2 Article 43 of the Labor Code is the monthly salary specified in the employment contract applicable at the time of illegal unilateral termination of the contract.”",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          47,
+          48,
+          49
+        ]
+      }
+    },
+    {
+      "node_id": "148-2018-ND-CP-en:article:1:clause:11",
+      "node_type": "CLAUSE",
+      "parent_node_id": "148-2018-ND-CP-en:article:1",
+      "document_id": "148-2018-ND-CP",
+      "variant_id": "148-2018-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": "1",
+      "clause": "11",
+      "title": null,
+      "points": [],
+      "content": "“2. After the satisfactory application is received, the receiving authority shall issue a confirmation of the date of receipt of the application.\n3. Within 07 working days from the receipt of the application, the receiving authority shall inform the employer if their labor regulations are not conformable with law and instruct the employee to revise them.”",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          50,
+          51,
+          52
+        ]
+      }
+    },
+    {
+      "node_id": "148-2018-ND-CP-en:article:1:clause:12",
+      "node_type": "CLAUSE",
+      "parent_node_id": "148-2018-ND-CP-en:article:1",
+      "document_id": "148-2018-ND-CP",
+      "variant_id": "148-2018-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": "1",
+      "clause": "12",
+      "title": null,
+      "points": [],
+      "content": "“Article 30. Disciplinary procedures\nDisciplinary procedures mentioned in Article 123 of the Labor Code:\n1. In the cases where an employee found committing a violation, the employer shall issue an offence notice, inform the employee representative organization (or the employee’s parent or legal representative if the employee is under 18) in order to hold a disciplinary meeting.\n2. In the cases where an employee’s violation is discovered after it has been committed and before expiration of the time limit for penalty imposition and there is ample evidence of the violation:\na) The employer shall notify the persons mentioned in Point b and Point c Clause 1 Article 123 of the Labor Code of the content, time and location of the disciplinary meeting before holding the meeting and only hold the meeting if it is attended by these persons.\nb) Within 03 working days from the day on which the employer’s notification is received the recipients shall confirm their participation or refuses to participate and provide explanation. In the cases where any of the recipients refuses to participate in the meeting or the explanation for not participating is not acceptable or fails to participate in the meeting as confirmed, the violator still has to face disciplinary actions.\n3. It is mandatory to have the minutes of the disciplinary meeting, which have to be approved by the participants before the end of the meeting. The minutes shall bear the participants’ signatures. Any participant that refuses to sign the minutes must provide explanation.\n4. The person that concludes the employment contract on the employer’s side also has the power to issue the disciplinary decision.\n5. The disciplinary decision shall be issued before expiration of the original or extended time limit for penalty imposition specified in Article 124 of the Labor Code. The disciplinary decision shall be sent to the employee (or his/her parent or legal representative if the employee is under 18) and the employee representative organization.”",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62
+        ]
+      }
+    },
+    {
+      "node_id": "148-2018-ND-CP-en:article:1:clause:13",
+      "node_type": "CLAUSE",
+      "parent_node_id": "148-2018-ND-CP-en:article:1",
+      "document_id": "148-2018-ND-CP",
+      "variant_id": "148-2018-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": "1",
+      "clause": "13",
+      "title": null,
+      "points": [],
+      "content": "“1. In the following cases, the employer may dismiss an employee that leaves job without acceptable explanation as specified in Clause 3 Article 126 of the Labor Code:\na) The total leave period is 05 working days in up to 01 month (30 days) from the first leave day;\nb) The total leave period is 20 working days over up to 01 year (365 days) from the first leave day.”",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          63,
+          64,
+          65,
+          66
+        ]
+      }
+    },
+    {
+      "node_id": "148-2018-ND-CP-en:article:2",
+      "node_type": "ARTICLE",
+      "parent_node_id": "148-2018-ND-CP-en",
+      "document_id": "148-2018-ND-CP",
+      "variant_id": "148-2018-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": "2",
+      "clause": null,
+      "title": "Effect",
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          67
+        ]
+      }
+    },
+    {
+      "node_id": "148-2018-ND-CP-en:article:2:clause:1",
+      "node_type": "CLAUSE",
+      "parent_node_id": "148-2018-ND-CP-en:article:2",
+      "document_id": "148-2018-ND-CP",
+      "variant_id": "148-2018-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": "2",
+      "clause": "1",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          68
+        ]
+      }
+    },
+    {
+      "node_id": "148-2018-ND-CP-en:article:2:clause:2",
+      "node_type": "CLAUSE",
+      "parent_node_id": "148-2018-ND-CP-en:article:2",
+      "document_id": "148-2018-ND-CP",
+      "variant_id": "148-2018-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": "2",
+      "clause": "2",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          69
+        ]
+      }
+    },
+    {
+      "node_id": "148-2018-ND-CP-en:article:2:clause:3",
+      "node_type": "CLAUSE",
+      "parent_node_id": "148-2018-ND-CP-en:article:2",
+      "document_id": "148-2018-ND-CP",
+      "variant_id": "148-2018-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": "2",
+      "clause": "3",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          70
+        ]
+      }
+    },
+    {
+      "node_id": "148-2018-ND-CP-en:article:2:clause:4",
+      "node_type": "CLAUSE",
+      "parent_node_id": "148-2018-ND-CP-en:article:2",
+      "document_id": "148-2018-ND-CP",
+      "variant_id": "148-2018-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": "2",
+      "clause": "4",
+      "title": null,
+      "points": [],
+      "content": "",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          71
+        ]
+      }
+    },
+    {
+      "node_id": "148-2018-ND-CP-en:article:3",
+      "node_type": "ARTICLE",
+      "parent_node_id": "148-2018-ND-CP-en",
+      "document_id": "148-2018-ND-CP",
+      "variant_id": "148-2018-ND-CP-en",
+      "chapter": null,
+      "section": null,
+      "article": "3",
+      "clause": null,
+      "title": "Responsibility for implementation",
+      "points": [],
+      "content": "Ministers, Heads of ministerial agencies, Heads of Governmental agencies, Presidents of the People’s Committees of provinces, relevant organizations, enterprises, cooperatives and individuals are responsible for implementation of this Decree./.",
+      "source_locator": {
+        "parsed_unit_indices_1_based": [
+          72,
+          73
+        ]
+      }
+    }
+  ]
+}

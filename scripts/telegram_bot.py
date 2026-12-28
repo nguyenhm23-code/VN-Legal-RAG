@@ -10,9 +10,9 @@ from urllib.request import Request, urlopen
 import psycopg
 from dotenv import load_dotenv
 
-from embedding import ROOT, VARIANT_ID, encode_texts, load_model
-from generation import GenerationError, generate_answer
-from vector_store import cosine_search, load_index
+from scripts.rag.embedding import ROOT, VARIANT_ID, encode_texts, load_model
+from scripts.rag.generation import GenerationError, generate_answer
+from scripts.rag.vector_store import cosine_search, load_index
 
 
 STRATEGY = "clause_level"
