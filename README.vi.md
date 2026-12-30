@@ -153,9 +153,13 @@ Tải lại trang để thấy lựa chọn mới. Để tạo lại dữ liệu
 
 ### Đối chiếu PDF quét
 
-Chạy FastAPI bằng lệnh ở trên với một tiến trình rồi mở [Đối chiếu OCR](http://127.0.0.1:8000/ocr-review). Chọn tài liệu và trang. Bấm vào một dòng bên phải để xem vùng ảnh tương ứng, sửa chữ hoặc bấm ↶ để lấy lại dòng gốc. Mỗi ô giữ vị trí của một dòng trên PDF.
+Với PDF quét, hãy đối chiếu sau khi chạy `scripts.parse` và trước khi chạy `scripts.rag.extraction`. Chạy FastAPI bằng lệnh ở trên với một tiến trình rồi mở [Đối chiếu OCR](http://127.0.0.1:8000/ocr-review).
 
-**Lưu bản sửa** lưu nháp cả trang. **Đánh dấu đã kiểm tra** duyệt nội dung hiện tại của trang. Bản sửa nằm trong `data/processed/ocr_reviews/` theo mã SHA-256 của file parsed. Khi parsed thay đổi, bản cũ được giữ riêng và bạn cần duyệt lại.
+1. Chọn tài liệu và trang. Bấm vào một dòng bên phải để xem vùng ảnh tương ứng trên PDF. Sửa chữ ngay tại dòng đó hoặc bấm ↶ để lấy lại dòng gốc.
+2. Bấm **Lưu bản sửa** để lưu nháp cả trang. Bước tách cấu trúc vẫn dùng OCR gốc cho trang nháp.
+3. Bấm **Đánh dấu đã kiểm tra** để duyệt trang hiện tại và dùng các dòng đã sửa khi tách cấu trúc.
+
+Bản sửa nằm trong `data/processed/ocr_reviews/` theo mã SHA-256 của file parsed. Khi mã này thay đổi, bản cũ được giữ riêng và bạn cần duyệt lại phiên bản mới.
 
 Chạy lại `scripts.rag.extraction` rồi `scripts.rag.chunking` với cùng `--variant`. Trang đã duyệt dùng bản sửa, các trang khác dùng OCR gốc. Nếu gặp lỗi thứ tự điều, khoản hoặc tiêu đề, mở trang báo lỗi, đối chiếu, lưu duyệt rồi chạy lại. Bước chia chunk sẽ dừng nếu bản duyệt đã thay đổi kể từ lần tách cấu trúc. Muốn cập nhật kết quả hỏi đáp, cần tạo lại embedding và cập nhật chỉ mục theo quy trình của dự án.
 

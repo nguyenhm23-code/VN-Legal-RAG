@@ -147,9 +147,15 @@ Parsing the Vietnamese DOC requires Windows, Microsoft Word and `pywin32`. Runni
 
 ### Review scanned PDFs
 
-Run the local FastAPI app with one worker and open [OCR review](http://127.0.0.1:8000/ocr-review). Select a line to highlight its source on the left. Save a draft or approve the entire page. Reviews are stored separately in `data/processed/ocr_reviews/` by parsed file hash. A changed input requires a new review.
+For scanned PDFs, pause after `scripts.parse` and before `scripts.rag.extraction`. Run the local FastAPI app with one worker and open [OCR review](http://127.0.0.1:8000/ocr-review).
 
-Rerun extraction and chunking for the same variant. Approved pages use corrected lines. Other pages use original OCR. Check headings and numbering against the scan if extraction fails validation. If approval changes between the two commands, rerun extraction before chunking. Refresh embeddings and the search index to update answers.
+1. Select a document and page. Click a line on the right to highlight its location on the scan. Edit the text in place or click ↶ to restore the original line.
+2. Click **Lưu bản sửa** to save the whole page as a draft. Extraction still uses the original OCR for draft pages.
+3. Click **Đánh dấu đã kiểm tra** to approve the current page and use its corrections during extraction.
+
+Reviews are stored separately in `data/processed/ocr_reviews/` by the SHA-256 hash of the parsed file. If the hash changes, the previous reviews are kept and the new version needs review.
+
+Run `scripts.rag.extraction` followed by `scripts.rag.chunking` with the same `--variant`. If validation fails, check headings and numbering against the scan, correct the lines and approve the page again. If approved content changes between the two commands, chunking stops. Rerun extraction before retrying chunking. Refresh embeddings and the search index to update answers.
 
 ## Retrieval and evaluation
 
