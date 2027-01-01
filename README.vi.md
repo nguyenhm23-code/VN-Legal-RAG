@@ -69,27 +69,7 @@ Chờ dịch vụ `db` báo `healthy`. PostgreSQL nhận kết nối local qua c
 
 BGE-M3 tạo vector cho các đoạn trích và câu hỏi. Lệnh dưới tải khoảng 2,2 GB trọng số về máy.
 ```powershell
-@'
-import json
-import os
-from pathlib import Path
-from huggingface_hub import snapshot_download
-
-repo_id = "BAAI/bge-m3"
-revision = "5617a9f61b028005a4858fdac845db406aefb181"
-model_dir = Path("models/bge-m3")
-os.environ["HF_HUB_DISABLE_XET"] = "1"
-os.environ["HF_HUB_DOWNLOAD_TIMEOUT"] = "120"
-files = [
-    "config.json", "config_sentence_transformers.json", "modules.json",
-    "sentence_bert_config.json", "1_Pooling/config.json", "tokenizer.json",
-    "tokenizer_config.json", "special_tokens_map.json", "sentencepiece.bpe.model",
-    "README.md", "pytorch_model.bin",
-]
-snapshot_download(repo_id=repo_id, revision=revision, local_dir=str(model_dir), allow_patterns=files)
-model_info = {"repo_id": repo_id, "revision": revision, "weights_file": "pytorch_model.bin", "files": files}
-(model_dir / "model_revision.json").write_text(json.dumps(model_info, indent=2) + "\n", encoding="utf-8")
-'@ | .\.venv\Scripts\python.exe -B -
+.\.venv\Scripts\python.exe -B -m scripts.download_model
 ```
 
 ### 4. Tạo index
