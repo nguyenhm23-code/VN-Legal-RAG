@@ -144,11 +144,3 @@ Dùng [câu hỏi và căn cứ mẫu](evaluation/ground-truth/145-2020-ND-CP/en
 .\.venv\Scripts\python.exe -B -m scripts.evaluate.evaluate_retrieval
 .\.venv\Scripts\python.exe -B -m scripts.evaluate.evaluate_retrieval --compare
 ```
-
-## Bot Telegram tùy chọn
-
-Thêm `TELEGRAM_BOT_TOKEN` vào `.env` rồi chạy bot ở terminal riêng. Bot dùng index cấp khoản của Nghị định 145/2020/NĐ-CP bản tiếng Anh. Khi Gemini không khả dụng, bot trả về các đoạn đã truy xuất.
-
-```powershell
-.\.venv\Scripts\python.exe -B -m scripts.telegram_bot
-```

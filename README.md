@@ -144,11 +144,3 @@ Use the [pilot questions and evidence](evaluation/ground-truth/145-2020-ND-CP/en
 .\.venv\Scripts\python.exe -B -m scripts.evaluate.evaluate_retrieval
 .\.venv\Scripts\python.exe -B -m scripts.evaluate.evaluate_retrieval --compare
 ```
-
-## Optional Telegram bot
-
-Add `TELEGRAM_BOT_TOKEN` to `.env` and run the bot in a separate terminal. It uses the English clause index of Decree 145/2020/NĐ-CP. If Gemini is unavailable, the bot returns retrieved excerpts.
-
-```powershell
-.\.venv\Scripts\python.exe -B -m scripts.telegram_bot
-```
