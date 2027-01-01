@@ -5,11 +5,9 @@ import hashlib
 import json
 import statistics
 from pathlib import Path
-from time import perf_counter
 import unicodedata
 
 from scripts.rag.embedding import ROOT, STRATEGIES, VARIANT_ID, encode_texts, load_model
-from scripts.rag.retrieval import RERANK_DEPTH, RERANK_MODEL, load_reranker, rerank
 from scripts.rag.retrieval import BM25Index, cosine_search, load_index, reciprocal_rank_fusion, weighted_score_fusion
 
 
@@ -137,7 +135,7 @@ def summarize_results(results):
     return {"summary": summary, "questions": results}
 
 
-def evaluate_strategy(strategy, index_data, query_vectors, questions, evidence, canonical_text, compare=False, reranker=None, hybrid_only=False):
+def evaluate_strategy(strategy, index_data, query_vectors, questions, evidence, canonical_text, compare=False, hybrid_only=False):
     _, chunks, index_id = index_data
     text, intervals = reconstruct_text(chunks)
     if canonical_text != text:
@@ -149,8 +147,6 @@ def evaluate_strategy(strategy, index_data, query_vectors, questions, evidence, 
     methods = METHODS if compare else ("dense",)
     if hybrid_only:
         methods = HYBRID_METHODS
-    if reranker is not None:
-        methods = (*methods, "hybrid_rrf_reranked")
     results = {method: [] for method in methods}
     bm25_index = BM25Index(chunks, **BM25_PARAMETERS) if compare else None
     for question, query_vector in zip(questions, query_vectors):
@@ -164,16 +160,10 @@ def evaluate_strategy(strategy, index_data, query_vectors, questions, evidence, 
                 "hybrid_rrf": reciprocal_rank_fusion(dense_ranked, bm25_ranked, len(chunks), **RRF_PARAMETERS),
                 "hybrid_weighted": weighted_score_fusion(dense_ranked, bm25_ranked, len(chunks), **WEIGHTED_PARAMETERS),
             })
-        if reranker is not None:
-            started = perf_counter()
-            rankings["hybrid_rrf_reranked"] = rerank(reranker, question["question"], rankings["hybrid_rrf"], chunks)
-            elapsed = perf_counter() - started
         for method in methods:
             ranked = rankings[method]
             results[method].append(evaluate_ranking(question["id"], ranked, requirements, chunks))
 
-        if reranker is not None:
-            results["hybrid_rrf_reranked"][-1]["rerank_seconds"] = elapsed
 
     summaries = {method: summarize_results(rows) for method, rows in results.items()}
     return summaries if compare else summaries["dense"]
@@ -182,19 +172,14 @@ def evaluate_strategy(strategy, index_data, query_vectors, questions, evidence, 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--compare", action="store_true", help="Benchmark all four retrieval methods")
-    parser.add_argument("--rerank", action="store_true", help="Compare hybrid RRF before and after reranking")
     parser.add_argument("--limit", type=int, help="Use the first N verified, answerable questions")
     parser.add_argument("--hybrid-only", action="store_true", help="Evaluate only RRF and weighted fusion")
     parser.add_argument("--variant", nargs="+", default=[VARIANT_ID], help="Document-language IDs")
     args = parser.parse_args()
-    if args.hybrid_only and args.rerank:
-        parser.error("--hybrid-only excludes reranking")
     if args.hybrid_only:
         args.compare = True
     if args.limit is not None and args.limit < 1:
         parser.error("--limit must be positive")
-    if args.rerank:
-        args.compare = True
 
     model, revision = load_model()
     for variant in dict.fromkeys(args.variant):
@@ -222,10 +207,9 @@ def run_benchmark(args, variant, model, revision):
     if any(index[0]["model_revision"] != revision["revision"] for index in indexes.values()):
         raise ValueError("Query model revision does not match all indexes")
     query_vectors, _ = encode_texts(model, [question["question"] for question in questions])
-    reranker = load_reranker() if args.rerank else None
     results = {
         strategy: evaluate_strategy(strategy, indexes[strategy], query_vectors, questions, evidence,
-                                    canonical_text, compare=args.compare, reranker=reranker,
+                                    canonical_text, compare=args.compare,
                                     hybrid_only=args.hybrid_only)
         for strategy in STRATEGIES
     }
@@ -264,11 +248,6 @@ def run_benchmark(args, variant, model, revision):
             strategy: {key: manifest[key] for key in ("chunk_count", "chunk_file_sha256", "vector_sha256")}
             for strategy, (manifest, _, _) in indexes.items()
         }
-    if args.rerank:
-        output["retrieval_methods"]["hybrid_rrf_reranked"] = {
-            "model": RERANK_MODEL, "depth": RERANK_DEPTH, "tail": "original RRF order"
-        }
-        output_path = ROOT / "evaluation" / "results" / "rerank" / output_path.name
     if args.hybrid_only:
         output["retrieval_methods"] = {key: value for key, value in output["retrieval_methods"].items()
                                        if key in HYBRID_METHODS}

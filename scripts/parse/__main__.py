@@ -72,13 +72,13 @@ def parse_document(source):
     return document
 
 
-def write_document(document):
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-    output_path = OUTPUT_DIR / f"{document['variant_id']}.json"
+def write_document(document, output_dir=OUTPUT_DIR):
+    output_dir.mkdir(parents=True, exist_ok=True)
+    output_path = output_dir / f"{document['variant_id']}.json"
     # Replace the output only after the complete JSON has been written.
     temp_path = None
     try:
-        with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=OUTPUT_DIR,
+        with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=output_dir,
                                          suffix=".tmp", delete=False) as temp_file:
             temp_path = Path(temp_file.name)
             json.dump(document, temp_file, ensure_ascii=False, indent=2)

@@ -120,13 +120,14 @@ def query_literal(query_vector):
     return vector_literal(query)
 
 
-def search_chunks(index_ids, query_vector):
+def load_scored_chunks(index_ids, query_vector):
+    """Keep a stable row order for BM25 ties across selected indexes."""
     with connect() as conn:
         return conn.execute("""
-            SELECT index_id, chunk
+            SELECT index_id, chunk, 1 - (embedding <=> %s::vector) AS score
             FROM legal_chunks WHERE index_id = ANY(%s)
-            ORDER BY embedding <=> %s::vector, index_id, position LIMIT 3
-        """, (index_ids, query_literal(query_vector))).fetchall()
+            ORDER BY index_id, position
+        """, (query_literal(query_vector), index_ids)).fetchall()
 
 
 def cosine_search(index_id, query_vector, top_k=5):

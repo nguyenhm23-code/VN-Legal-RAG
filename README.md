@@ -2,9 +2,9 @@
 
 # VN-Legal-RAG
 
-VN-Legal-RAG is a web application for asking questions about Vietnamese labour law. Select one or more indexed texts, ask a question and expand the excerpts below the answer to check the wording against the original sources.
+**VN-Legal-RAG** is a chatbot that helps you explore Vietnamese labour law by asking questions. You can search one or more documents in Vietnamese or English and open each excerpt to see which provisions support the answer.
 
-For example, select the English version of Decree 145/2020/NĐ-CP and ask **How soon after commencing operations must an employer create employee management books?** The answer and its sources let you check which provision supports the deadline.
+For example, ask *“How long does a newly established business have to set up its employee management register?”* You can then open the cited article and clause to check the deadline and when the clock starts.
 
 ## Run the web app
 
@@ -147,15 +147,19 @@ Parsing the Vietnamese DOC requires Windows, Microsoft Word and `pywin32`. Runni
 
 ### Review scanned PDFs
 
-For scanned PDFs, pause after `scripts.parse` and before `scripts.rag.extraction`. Run the local FastAPI app with one worker and open [OCR review](http://127.0.0.1:8000/ocr-review).
+Run the local FastAPI app with one worker and open [OCR review](http://127.0.0.1:8000/ocr-review). Choose how to open a document.
 
-1. Select a document and page. Click a line on the right to highlight its location on the scan. Edit the text in place or click ↶ to restore the original line.
-2. Click **Lưu bản sửa** to save the whole page as a draft. Extraction still uses the original OCR for draft pages.
-3. Click **Đánh dấu đã kiểm tra** to approve the current page and use its corrections during extraction.
+- **Existing document** — After running `scripts.parse`, select a document and page before running `scripts.rag.extraction`.
+- **New PDF** — Click **Tải PDF lên** and choose a PDF without a password (up to 25 MiB and 100 pages). The app opens the first page after OCR finishes. It saves the PDF in `data/raw/uploads/` and the OCR JSON in `data/processed/parsed/uploads/` under a unique `upload-…` ID. Extraction reads directly from `data/processed/parsed/`, so uploaded files currently stay outside the Q&A pipeline.
 
-Reviews are stored separately in `data/processed/ocr_reviews/` by the SHA-256 hash of the parsed file. If the hash changes, the previous reviews are kept and the new version needs review.
+1. Click a line on the right to highlight it on the scan. Edit the text or click **↶** to restore the original OCR.
+2. Click **×** to hide the entire row. Click **Hoàn tác bỏ dòng** to restore the last hidden row. After you reload the page, undo restores the original OCR text.
+3. Click **Lưu bản sửa** to save a draft of the current page. Extraction uses the original OCR for drafts.
+4. Click **Đánh dấu đã kiểm tra** to approve the current page. For documents in the Q&A pipeline, extraction applies approved edits (`changes`). **It still uses the original OCR text for rows hidden with ×** because it ignores the hidden row IDs (`removed`).
 
-Run `scripts.rag.extraction` followed by `scripts.rag.chunking` with the same `--variant`. If validation fails, check headings and numbering against the scan, correct the lines and approve the page again. If approved content changes between the two commands, chunking stops. Rerun extraction before retrying chunking. Refresh embeddings and the search index to update answers.
+The app saves reviews by page in `data/processed/ocr_reviews/<variant_id>/<sha256>.json`. Each page records its edits, hidden row IDs (if any) and approval status (`approved`). The SHA-256 hash identifies the parsed JSON file. If the hash changes, the app keeps the previous reviews and you need to review the new version.
+
+For documents in the Q&A pipeline, run `scripts.rag.extraction` followed by `scripts.rag.chunking` with the same `--variant`. If validation fails, check headings and numbering against the scan, correct the lines and approve the page again. If approved content changes between the two commands, chunking stops. Rerun extraction before retrying chunking. Refresh embeddings and the search index to update answers.
 
 ## Retrieval and evaluation
 
@@ -173,8 +177,6 @@ Use the [pilot questions and evidence](evaluation/ground-truth/145-2020-ND-CP/en
 .\.venv\Scripts\python.exe -B -m scripts.evaluate.evaluate_retrieval
 .\.venv\Scripts\python.exe -B -m scripts.evaluate.evaluate_retrieval --compare
 ```
-
-Optional: `--rerank` requires a local copy of `BAAI/bge-reranker-v2-m3` in `models/bge-reranker-v2-m3/`. It rescores the first 20 hybrid RRF hits.
 
 ## Optional Telegram bot
 

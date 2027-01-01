@@ -1,0 +1,17 @@
+{
+  "device": "cuda:0",
+  "hardware": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "torch": "2.5.1+cu121",
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "limit": 8192,
+  "article_level": {
+    "count": 3,
+    "max_tokens": 1957,
+    "sha256": "3c0e9a85d3e0106ee25789b54999b10dfaa56a0f8fda789c2177195c68ae66f8"
+  },
+  "clause_level": {
+    "count": 18,
+    "max_tokens": 419,
+    "sha256": "15187f191854d53e1ba549c267caa198a827b77980bcf10290290f3f20947daa"
+  }
+}

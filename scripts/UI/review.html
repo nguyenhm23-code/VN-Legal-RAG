@@ -5,7 +5,12 @@
 <title>Đối chiếu OCR · Luật lao động</title>
 <link rel="stylesheet" href="/static/review.css">
 <script defer src="/static/review.js"></script>
-<header><a href="/">← Hỏi đáp</a><h1>Đối chiếu OCR</h1><select id="doc" aria-label="Tài liệu"></select><span id="progress"></span></header>
+<header>
+  <a href="/">← Hỏi đáp</a><h1>Đối chiếu OCR</h1>
+  <button id="upload" disabled>Tải PDF lên</button>
+  <input id="pdf" type="file" accept=".pdf,application/pdf" hidden>
+  <select id="doc" aria-label="Tài liệu"></select><span id="progress"></span>
+</header>
 <nav>
   <button id="prev" aria-label="Trang trước">‹</button>
   <label>Trang <input id="page" type="number" min="1"></label><span id="total"></span>
@@ -19,10 +24,12 @@
       <button id="zoom" title="Vừa chiều rộng">100%</button>
       <button id="plus" aria-label="Phóng to">+</button>
     </div>
-    <div id="viewer"><div id="paper"><img id="scan" alt="Trang PDF gốc"><div id="box" hidden></div></div></div>
+    <div id="viewer"><div id="paper"><img id="scan" alt="Trang PDF gốc" hidden><div id="box" hidden></div></div></div>
   </section>
   <section>
-    <div class="bar"><h2>Văn bản OCR</h2><span id="count"></span></div>
+    <div class="bar"><h2>Văn bản OCR</h2><span id="count"></span>
+      <button id="undo" hidden>Hoàn tác bỏ dòng</button>
+    </div>
     <div id="lines"></div>
   </section>
 </main>

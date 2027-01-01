@@ -4,14 +4,13 @@ import argparse
 import json
 import math
 import re
-import os
 import unicodedata
 from collections import Counter
 
 import numpy as np
 
-from scripts.rag.embedding import ROOT, STRATEGIES, VARIANT_ID, encode_texts, load_model
-from scripts.rag.vector_store import cosine_search, load_index
+from scripts.rag.embedding import STRATEGIES, VARIANT_ID, encode_texts, load_model
+from scripts.rag.vector_store import cosine_search, load_index, load_scored_chunks
 
 
 def tokenize(text):
@@ -79,6 +78,20 @@ def reciprocal_rank_fusion(dense_ranked, bm25_ranked, top_k=5, rank_constant=60)
     return sorted(scores.items(), key=lambda item: (-item[1], item[0]))[:top_k]
 
 
+def search_chunks(index_ids, query, query_vector, top_k=3):
+    """Fuse dense and BM25 rankings across all selected documents."""
+    rows = load_scored_chunks(index_ids, query_vector)
+    if not rows:
+        return []
+
+    chunks = [chunk for _, chunk, _ in rows]
+    dense_ranked = [(i, score) for i, (_, _, score) in enumerate(rows)]
+    dense_ranked.sort(key=lambda item: item[1], reverse=True)
+    bm25_ranked = BM25Index(chunks).search(query, top_k=len(chunks))
+    ranked = reciprocal_rank_fusion(dense_ranked, bm25_ranked, top_k)
+    return [(rows[i][0], chunks[i]) for i, _ in ranked]
+
+
 def minmax_normalize(scores):
     minimum, maximum = scores.min(), scores.max()
     if maximum == minimum:
@@ -112,51 +125,16 @@ def weighted_score_fusion(dense_ranked, bm25_ranked, top_k=5, alpha=0.5):
     return results[:top_k]
 
 
-RERANK_MODEL = "BAAI/bge-reranker-v2-m3"
-RERANK_DEPTH = 20
-
-
-def load_reranker():
-    os.environ["USE_TF"] = "0"
-    os.environ["USE_TORCH"] = "1"
-    import torch
-    from sentence_transformers import CrossEncoder
-
-    device = "cuda" if torch.cuda.is_available() else "cpu"
-    dtype = torch.float16 if device == "cuda" else torch.float32
-    return CrossEncoder(
-        str(ROOT / "models" / RERANK_MODEL.split("/")[-1]),
-        device=device, local_files_only=True, trust_remote_code=False,
-        automodel_args={"torch_dtype": dtype},
-    )
-
-
-def rerank(model, query, ranked, chunks):
-    """Rescore the RRF shortlist, keeping the original order for ties and the tail."""
-    candidates = ranked[:RERANK_DEPTH]
-    if not candidates:
-        return []
-    pairs = [(query, chunks[index]["content"]) for index, _ in candidates]
-    scores = model.predict(pairs, batch_size=4, show_progress_bar=False)
-    if len(scores) != len(pairs) or not np.isfinite(scores).all():
-        raise ValueError("Invalid reranker scores")
-    rescored = [(index, float(score)) for (index, _), score in zip(candidates, scores)]
-    return sorted(rescored, key=lambda item: item[1], reverse=True) + ranked[RERANK_DEPTH:]
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--variant", default=VARIANT_ID)
     parser.add_argument("--strategy", choices=STRATEGIES, default="clause_level")
-    parser.add_argument("--method", choices=("dense", "bm25", "hybrid"), default="dense")
+    parser.add_argument("--method", choices=("dense", "bm25", "hybrid"), default="hybrid")
     parser.add_argument("--fusion", choices=("rrf", "weighted"), default="rrf", help="Hybrid fusion method")
     parser.add_argument("--alpha", type=float, default=0.5, help="Dense weight for weighted fusion")
     parser.add_argument("--query", required=True)
     parser.add_argument("--top-k", type=int, default=5)
-    parser.add_argument("--rerank", action="store_true", help="Rescore the first 20 hybrid RRF results")
     args = parser.parse_args()
-    if args.rerank and (args.method != "hybrid" or args.fusion != "rrf" or args.top_k > RERANK_DEPTH):
-        parser.error("--rerank requires --method hybrid --fusion rrf and --top-k <= 20")
     if args.top_k < 1:
         parser.error("--top-k must be positive")
     if not 0 <= args.alpha <= 1:
@@ -174,10 +152,7 @@ def main():
             dense_ranked = cosine_search(index_id, query_vectors[0], top_k=len(chunks))
             bm25_ranked = BM25Index(chunks).search(args.query, top_k=len(chunks))
             if args.fusion == "rrf":
-                depth = RERANK_DEPTH if args.rerank else args.top_k
-                ranked = reciprocal_rank_fusion(dense_ranked, bm25_ranked, depth)
-                if args.rerank:
-                    ranked = rerank(load_reranker(), args.query, ranked, chunks)[:args.top_k]
+                ranked = reciprocal_rank_fusion(dense_ranked, bm25_ranked, args.top_k)
             else:
                 ranked = weighted_score_fusion(dense_ranked, bm25_ranked, args.top_k, args.alpha)
         else:

@@ -2,9 +2,9 @@
 
 # VN-Legal-RAG
 
-VN-Legal-RAG là ứng dụng web hỏi đáp về pháp luật lao động Việt Nam. Bạn chọn một hoặc nhiều văn bản đã lập chỉ mục, đặt câu hỏi rồi mở từng đoạn trích dưới câu trả lời để đối chiếu với bản gốc.
+**VN-Legal-RAG** là chatbot giúp bạn tra cứu pháp luật lao động Việt Nam bằng cách đặt câu hỏi. Bạn có thể tìm trong một hoặc nhiều văn bản tiếng Việt hoặc tiếng Anh và mở từng đoạn trích để kiểm tra căn cứ của câu trả lời.
 
-Ví dụ, chọn bản tiếng Anh của Nghị định 145/2020/NĐ-CP và hỏi **Doanh nghiệp phải lập sổ quản lý lao động trong bao lâu kể từ khi bắt đầu hoạt động?** Bạn có thể mở nguồn bên dưới câu trả lời để kiểm tra điều, khoản quy định thời hạn.
+Chẳng hạn, khi hỏi *“Doanh nghiệp mới thành lập phải lập sổ quản lý lao động trong bao lâu?”*, bạn có thể xem ngay điều, khoản được trích dẫn để kiểm tra thời hạn và mốc bắt đầu tính.
 
 ## Chạy ứng dụng web
 
@@ -30,12 +30,6 @@ Mở [giao diện web](http://127.0.0.1:8000/) hoặc [tài liệu API](http://1
 | 145/2020/NĐ-CP | Điều kiện lao động và quan hệ lao động | PDF · Cổng Chính phủ | PDF · Apolat Legal |
 
 Bộ tài liệu phục vụ nghiên cứu lịch sử và chỉ bao quát một số văn bản. Khi áp dụng cho một thời điểm cụ thể, hãy kiểm tra bản gốc tiếng Việt và hiệu lực của từng quy định tại thời điểm đó. Bản dịch tiếng Anh dùng để tham khảo. Xem [thông tin văn bản](metadata/documents.json) và [nguồn, đường dẫn, mã SHA-256](metadata/sources.json).
-
-## Cách hệ thống trả lời
-
-1. [`scripts/UI/`](scripts/UI/) lấy danh sách index cấp khoản qua `GET /api/documents` rồi gửi câu hỏi và các `index_ids` đã chọn tới `POST /api/ask`.
-2. [FastAPI](scripts/backend/main.py) kiểm tra lựa chọn và dùng BGE-M3 trên máy để mã hóa câu hỏi. [pgvector](scripts/rag/vector_store.py) xếp hạng đoạn trích theo khoảng cách cosine trong các index đã chọn.
-3. [`generation.py`](scripts/rag/generation.py) gửi câu hỏi và tối đa ba đoạn trích tới Gemini. API trả câu trả lời, nội dung đã truy xuất, số điều và khoản nếu có, cùng link văn bản gốc. Nhiều đoạn có thể thuộc cùng một văn bản.
 
 ## Cài đặt lần đầu
 
@@ -153,15 +147,19 @@ Tải lại trang để thấy lựa chọn mới. Để tạo lại dữ liệu
 
 ### Đối chiếu PDF quét
 
-Với PDF quét, hãy đối chiếu sau khi chạy `scripts.parse` và trước khi chạy `scripts.rag.extraction`. Chạy FastAPI bằng lệnh ở trên với một tiến trình rồi mở [Đối chiếu OCR](http://127.0.0.1:8000/ocr-review).
+Chạy FastAPI bằng lệnh ở trên với một tiến trình rồi mở [Đối chiếu OCR](http://127.0.0.1:8000/ocr-review). Bạn có hai cách mở tài liệu.
 
-1. Chọn tài liệu và trang. Bấm vào một dòng bên phải để xem vùng ảnh tương ứng trên PDF. Sửa chữ ngay tại dòng đó hoặc bấm ↶ để lấy lại dòng gốc.
-2. Bấm **Lưu bản sửa** để lưu nháp cả trang. Bước tách cấu trúc vẫn dùng OCR gốc cho trang nháp.
-3. Bấm **Đánh dấu đã kiểm tra** để duyệt trang hiện tại và dùng các dòng đã sửa khi tách cấu trúc.
+- **Tài liệu có sẵn** — Sau khi chạy `scripts.parse`, chọn tài liệu và trang để đối chiếu trước khi chạy `scripts.rag.extraction`.
+- **PDF mới** — Bấm **Tải PDF lên** và chọn PDF không có mật khẩu (tối đa 25 MiB và 100 trang). Khi OCR xong, ứng dụng tự mở trang đầu. Ứng dụng lưu PDF vào `data/raw/uploads/` và file JSON chứa kết quả OCR vào `data/processed/parsed/uploads/` với cùng mã riêng `upload-…`. Bước tách cấu trúc đọc file trực tiếp trong `data/processed/parsed/` nên PDF tải lên hiện chưa được đưa vào hệ thống hỏi đáp.
 
-Bản sửa nằm trong `data/processed/ocr_reviews/` theo mã SHA-256 của file parsed. Khi mã này thay đổi, bản cũ được giữ riêng và bạn cần duyệt lại phiên bản mới.
+1. Bấm vào một dòng bên phải để xem vùng ảnh tương ứng trên PDF. Sửa chữ ngay tại dòng đó hoặc bấm **↶** để lấy lại chữ OCR gốc.
+2. Bấm **×** để ẩn cả ô. Bấm **Hoàn tác bỏ dòng** để hiện lại dòng vừa bỏ gần nhất. Sau khi tải lại trang, thao tác hoàn tác sẽ khôi phục chữ OCR gốc.
+3. Bấm **Lưu bản sửa** để lưu nháp trang hiện tại. Bước tách cấu trúc vẫn dùng OCR gốc cho trang nháp.
+4. Bấm **Đánh dấu đã kiểm tra** để duyệt trang hiện tại. Với tài liệu trong hệ thống hỏi đáp, bước tách cấu trúc áp dụng các dòng đã sửa (`changes`). **Các dòng đã ẩn bằng × vẫn dùng chữ OCR gốc** vì bước này chưa xử lý danh sách mã dòng đã bỏ (`removed`).
 
-Chạy lại `scripts.rag.extraction` rồi `scripts.rag.chunking` với cùng `--variant`. Trang đã duyệt dùng bản sửa, các trang khác dùng OCR gốc. Nếu gặp lỗi thứ tự điều, khoản hoặc tiêu đề, mở trang báo lỗi, đối chiếu, lưu duyệt rồi chạy lại. Bước chia chunk sẽ dừng nếu bản duyệt đã thay đổi kể từ lần tách cấu trúc. Muốn cập nhật kết quả hỏi đáp, cần tạo lại embedding và cập nhật chỉ mục theo quy trình của dự án.
+Ứng dụng lưu bản đối chiếu theo từng trang trong `data/processed/ocr_reviews/<variant_id>/<sha256>.json`. Mỗi trang có nội dung đã sửa, mã dòng đã bỏ (nếu có) và trạng thái duyệt (`approved`). Mã SHA-256 được tính từ file JSON do bước phân tích tài liệu tạo ra. Khi mã thay đổi, ứng dụng giữ bản duyệt cũ và bạn cần duyệt lại phiên bản mới.
+
+Với tài liệu trong hệ thống hỏi đáp, chạy lại `scripts.rag.extraction` rồi `scripts.rag.chunking` với cùng `--variant`. Trang đã duyệt dùng bản sửa, các trang khác dùng OCR gốc. Nếu gặp lỗi thứ tự điều, khoản hoặc tiêu đề, mở trang báo lỗi, đối chiếu, lưu duyệt rồi chạy lại. Bước chia chunk sẽ dừng nếu bản duyệt đã thay đổi kể từ lần tách cấu trúc. Muốn cập nhật kết quả hỏi đáp, cần tạo lại embedding và cập nhật chỉ mục theo quy trình của dự án.
 
 ## Truy xuất và đánh giá
 
@@ -179,8 +177,6 @@ Dùng [câu hỏi và căn cứ mẫu](evaluation/ground-truth/145-2020-ND-CP/en
 .\.venv\Scripts\python.exe -B -m scripts.evaluate.evaluate_retrieval
 .\.venv\Scripts\python.exe -B -m scripts.evaluate.evaluate_retrieval --compare
 ```
-
-Tùy chọn `--rerank` cần bản local của `BAAI/bge-reranker-v2-m3` trong `models/bge-reranker-v2-m3/` để chấm điểm lại 20 kết quả đầu của hybrid RRF.
 
 ## Bot Telegram tùy chọn
 

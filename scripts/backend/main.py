@@ -11,7 +11,8 @@ from pydantic import BaseModel, Field, StrictInt, field_validator
 
 from scripts.rag.embedding import ROOT, encode_texts, load_model
 from scripts.rag.generation import GenerationError, generate_answer
-from scripts.rag.vector_store import list_indexes, search_chunks
+from scripts.rag.retrieval import search_chunks
+from scripts.rag.vector_store import list_indexes
 from .review import router as review_router
 
 app = FastAPI(title="VN Legal RAG")
@@ -111,7 +112,7 @@ def ask(payload: Question, request: Request) -> Answer:
             raise HTTPException(422, "Câu hỏi vượt giới hạn mã hóa.") from error
 
     try:
-        rows = search_chunks(payload.index_ids, vectors[0])
+        rows = search_chunks(payload.index_ids, payload.question, vectors[0])
     except psycopg.Error as error:
         raise HTTPException(503, "Không thể truy vấn tài liệu.") from error
     if not rows:
