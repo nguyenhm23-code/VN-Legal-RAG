@@ -4,8 +4,6 @@
 
 **VN-Legal-RAG** là chatbot giúp bạn tra cứu pháp luật lao động Việt Nam bằng cách đặt câu hỏi. Bạn có thể tìm trong một hoặc nhiều văn bản tiếng Việt hoặc tiếng Anh và mở từng đoạn trích để kiểm tra căn cứ của câu trả lời.
 
-Chẳng hạn, khi hỏi *“Doanh nghiệp mới thành lập phải lập sổ quản lý lao động trong bao lâu?”*, bạn có thể xem ngay điều, khoản được trích dẫn để kiểm tra thời hạn và mốc bắt đầu tính.
-
 ## Chạy ứng dụng web
 
 Sau khi cài đặt, mở Docker Desktop và chạy các lệnh sau trong PowerShell tại thư mục gốc dự án. Nếu PostgreSQL đã chạy, bạn chỉ cần lệnh thứ hai.
@@ -33,20 +31,18 @@ Bộ tài liệu phục vụ nghiên cứu lịch sử và chỉ bao quát một
 
 ## Cài đặt lần đầu
 
-Chuẩn bị Windows PowerShell, Git, Python 3.10, Docker Desktop có Compose và API key Gemini. Sau khi clone, chạy lần lượt các khối lệnh tại thư mục gốc dự án. Ví dụ dùng PyTorch cho CPU. Nếu dùng CUDA, thay lệnh cài PyTorch CPU bằng bản tương thích với GPU.
+Chuẩn bị Windows PowerShell, Git, Python 3.10, Docker Desktop có Compose và API key Gemini. Sau khi clone, chạy lần lượt các khối lệnh tại thư mục gốc dự án.
 
 ### 1. Clone và cài thư viện
-
-Checksum của index có sẵn yêu cầu file JSON chứa các đoạn trích dùng xuống dòng CRLF. Lệnh sau áp dụng cấu hình này riêng cho bản clone mới.
 
 ```powershell
 git clone -c core.autocrlf=true https://github.com/nguyenhm23-code/VN-Legal-RAG.git
 cd VN-Legal-RAG
 py -3.10 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
-.\.venv\Scripts\python.exe -m pip install numpy==2.2.6 sentence-transformers==3.4.1 transformers==4.48.3 huggingface-hub==0.36.0
-.\.venv\Scripts\python.exe -m pip install fastapi==0.128.0 uvicorn==0.40.0 pydantic==2.11.10 "psycopg[binary]>=3.2,<4" python-dotenv==1.1.1
+.\.venv\Scripts\python.exe -m pip install -r requirement.txt
 ```
+
+[requirement.txt](requirement.txt) cố định phiên bản PyTorch ở 2.5.1. Nếu cần bản CPU hoặc CUDA cụ thể, hãy cài bản PyTorch 2.5.1 tương ứng vào `.venv` trước khi chạy lệnh pip ở trên.
 
 ### 2. Cấu hình PostgreSQL và Gemini
 
@@ -71,7 +67,7 @@ Chờ dịch vụ `db` báo `healthy`. PostgreSQL nhận kết nối local qua c
 
 ### 3. Tải BGE-M3
 
-Ứng dụng cần model local để mã hóa câu hỏi mới ngay cả khi có sẵn vector tài liệu. Lệnh dưới tải đúng phiên bản model ghi trong index. Trọng số chiếm khoảng 2,2 GB.
+BGE-M3 tạo vector cho các đoạn trích và câu hỏi. Lệnh dưới tải khoảng 2,2 GB trọng số về máy.
 ```powershell
 @'
 import json
@@ -96,22 +92,17 @@ model_info = {"repo_id": repo_id, "revision": revision, "weights_file": "pytorch
 '@ | .\.venv\Scripts\python.exe -B -
 ```
 
-### 4. Nhập index mẫu
+### 4. Tạo index
 
-Repo có sẵn vector của bản tiếng Anh Nghị định 145/2020/NĐ-CP. Lệnh nhập kiểm tra checksum và thứ tự đoạn trích, tạo extension pgvector cùng các bảng rồi nạp hai index vào PostgreSQL.
-
-```powershell
-.\.venv\Scripts\python.exe -B -m scripts.rag.embedding --import-existing
-```
-
-Kết quả dự kiến gồm 115 vector cấp điều và 381 vector cấp khoản. Nếu checksum sai, tạo lại vector từ các đoạn trích local bằng lệnh sau.
+Repo có sẵn các đoạn trích JSON của cả 5 văn bản tiếng Anh. Lệnh sau dùng BGE-M3 để tạo vector cấp điều và cấp khoản rồi lưu vào PostgreSQL. Có thể bỏ qua các bước parse, extraction và chunking.
 
 ```powershell
-.\.venv\Scripts\python.exe -B -m scripts.rag.embedding --batch-size 4
+.\.venv\Scripts\python.exe -B -m scripts.rag.embedding
 ```
+
+Mặc định, BGE-M3 xử lý 5 đoạn trích mỗi lượt. Nếu thiếu bộ nhớ GPU, thêm `--batch-size 1` vào cuối lệnh.
 
 ### 5. Mở web và đặt câu hỏi
-
 
 ```powershell
 .\.venv\Scripts\python.exe -B -m uvicorn scripts.backend.main:app --reload
@@ -119,33 +110,9 @@ Kết quả dự kiến gồm 115 vector cấp điều và 381 vector cấp kho�
 
 Mở [danh sách tài liệu](http://127.0.0.1:8000/api/documents) và tìm `145-2020-ND-CP-en`. Trên [trang chủ](http://127.0.0.1:8000/), chọn bản đó, nhập câu hỏi mẫu ở đầu trang rồi nhấn **Gửi câu hỏi**. Bấm từng nguồn để đọc đoạn trích và mở văn bản gốc.
 
-Nếu danh sách trống, kiểm tra URL cơ sở dữ liệu và bước nhập index cấp khoản. Nếu Gemini gặp lỗi, xem thông báo trên web, kiểm tra mạng của máy chủ và cấu hình Gemini. Khởi động lại Uvicorn sau khi sửa `.env`.
+Nếu danh sách trống, kiểm tra URL cơ sở dữ liệu và index cấp khoản. Nếu Gemini gặp lỗi, xem thông báo trên web, kiểm tra mạng của máy chủ và cấu hình Gemini. Khởi động lại Uvicorn sau khi sửa `.env`.
 
-## Lập chỉ mục cho văn bản khác
-
-Mỗi mã phiên bản gồm mã văn bản và mã ngôn ngữ. Danh sách trên web lấy index cấp khoản mới nhất có dữ liệu và metadata tương ứng. Bước nhập mẫu thêm một lựa chọn. Để thêm bản tiếng Anh của Bộ luật Lao động 2019, mở PowerShell thứ hai tại thư mục gốc và chạy:
-
-```powershell
-.\.venv\Scripts\python.exe -m pip install PyMuPDF==1.26.7 beautifulsoup4==4.13.5 tiktoken==0.8.0
-$variant = "45-2019-QH14-en"
-.\.venv\Scripts\python.exe -B -m scripts.parse --variant $variant
-.\.venv\Scripts\python.exe -B -m scripts.rag.extraction --variant $variant
-.\.venv\Scripts\python.exe -B -m scripts.rag.chunking --variant $variant
-.\.venv\Scripts\python.exe -B -m scripts.rag.embedding --variant $variant
-```
-
-Tải lại trang để thấy lựa chọn mới. Để tạo lại dữ liệu mẫu từ file gốc, dùng cùng các lệnh với `$variant = "145-2020-ND-CP-en"`. Nếu thiếu bộ nhớ GPU, thêm `--batch-size 1` vào lệnh embedding.
-
-| Bước | Đầu ra |
-| --- | --- |
-| [`scripts.parse`](scripts/parse/) | `data/processed/parsed/` · đơn vị văn bản kèm vị trí nguồn |
-| [`extraction`](scripts/rag/extraction.py) | `data/processed/structured/` · chương, điều, khoản và điểm |
-| [`chunking`](scripts/rag/chunking.py) | `data/processed/chunks/` · đoạn cấp điều và cấp khoản kèm ngữ cảnh và số token |
-| [`embedding`](scripts/rag/embedding.py) | PostgreSQL · vector BGE-M3 1.024 chiều cùng metadata |
-
-Đọc file DOC tiếng Việt cần Windows, Microsoft Word và `pywin32`. Khi bỏ tham số `--variant`, `scripts.parse` xử lý toàn bộ nguồn, kể cả các PDF quét cần `models/tessdata/vie.traineddata`.
-
-### Đối chiếu PDF quét
+## Đối chiếu PDF quét
 
 Chạy FastAPI bằng lệnh ở trên với một tiến trình rồi mở [Đối chiếu OCR](http://127.0.0.1:8000/ocr-review). Bạn có hai cách mở tài liệu.
 

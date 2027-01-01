@@ -1,0 +1,19 @@
+# Embeddings and retrieval
+torch==2.5.1
+numpy==2.2.6
+sentence-transformers==3.4.1
+transformers==4.48.3
+huggingface-hub==0.36.0
+
+# API and PostgreSQL
+fastapi==0.128.0
+uvicorn==0.40.0
+pydantic==2.11.10
+psycopg[binary]>=3.2,<4
+python-dotenv==1.1.1
+
+# Document parsing and chunking
+PyMuPDF==1.26.7
+beautifulsoup4==4.13.5
+tiktoken==0.8.0
+pywin32==311; sys_platform == "win32"

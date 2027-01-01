@@ -16,6 +16,13 @@ from scripts.rag.vector_store import initialize, save_index
 
 ROOT = Path(__file__).resolve().parents[2]
 VARIANT_ID = "145-2020-ND-CP-en"
+DEFAULT_VARIANTS = (
+    "10-2012-QH13-en",
+    "05-2015-ND-CP-en",
+    "148-2018-ND-CP-en",
+    "45-2019-QH14-en",
+    VARIANT_ID,
+)
 MODEL_DIR = ROOT / "models" / "bge-m3"
 CHUNKS_DIR = ROOT / "data" / "processed" / "chunks"
 INDEX_DIR = ROOT / "data" / "processed" / "index" / "bge-m3"
@@ -130,11 +137,11 @@ def build_index(strategy, model, revision, batch_size, variant=VARIANT_ID):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--strategy", choices=STRATEGIES, help="Embed just one strategy")
-    parser.add_argument("--batch-size", type=int, default=4)
+    parser.add_argument("--batch-size", type=int, default=5)
     parser.add_argument("--import-existing", action="store_true", help="Import existing JSON and NPY indexes")
-    parser.add_argument("--variant", nargs="+", default=[VARIANT_ID], help="Text variants to embed")
+    parser.add_argument("--variant", nargs="+", help="Text variants to embed (default: all five English documents)")
     args = parser.parse_args()
-    if args.import_existing and args.variant != [VARIANT_ID]:
+    if args.import_existing and args.variant and args.variant != [VARIANT_ID]:
         parser.error("Legacy indexes are available only for the original pilot")
     if args.batch_size < 1:
         parser.error("--batch-size must be positive")
@@ -146,7 +153,7 @@ def main():
             import_index(strategy)
     else:
         model, revision = load_model()
-        for variant in dict.fromkeys(args.variant):
+        for variant in dict.fromkeys(args.variant or DEFAULT_VARIANTS):
             print(variant)
             for strategy in strategies:
                 build_index(strategy, model, revision, args.batch_size, variant)

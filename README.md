@@ -4,8 +4,6 @@
 
 **VN-Legal-RAG** is a chatbot that helps you explore Vietnamese labour law by asking questions. You can search one or more documents in Vietnamese or English and open each excerpt to see which provisions support the answer.
 
-For example, ask *“How long does a newly established business have to set up its employee management register?”* You can then open the cited article and clause to check the deadline and when the clock starts.
-
 ## Run the web app
 
 After setup, start Docker Desktop and run these commands in PowerShell at the repository root. If PostgreSQL is already running, only the second command is needed.
@@ -33,20 +31,18 @@ This historical research collection covers selected legislation. Check the Vietn
 
 ## First-time setup
 
-Use Windows PowerShell, Git, Python 3.10, Docker Desktop with Compose and a Gemini API key. Run the following blocks in order from the repository root after cloning. The example uses CPU PyTorch. For CUDA, install a compatible PyTorch build instead of the CPU wheel.
+Use Windows PowerShell, Git, Python 3.10, Docker Desktop with Compose and a Gemini API key. After cloning, run the following commands in order from the repository root.
 
 ### 1. Clone and install dependencies
-
-The bundled index checksums expect CRLF line endings for the chunk JSON files. Set this for the new clone only.
 
 ```powershell
 git clone -c core.autocrlf=true https://github.com/nguyenhm23-code/VN-Legal-RAG.git
 cd VN-Legal-RAG
 py -3.10 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
-.\.venv\Scripts\python.exe -m pip install numpy==2.2.6 sentence-transformers==3.4.1 transformers==4.48.3 huggingface-hub==0.36.0
-.\.venv\Scripts\python.exe -m pip install fastapi==0.128.0 uvicorn==0.40.0 pydantic==2.11.10 "psycopg[binary]>=3.2,<4" python-dotenv==1.1.1
+.\.venv\Scripts\python.exe -m pip install -r requirement.txt
 ```
+
+[requirement.txt](requirement.txt) pins PyTorch to 2.5.1. If you need a specific CPU or CUDA build, install that build of PyTorch 2.5.1 in `.venv` before running the pip command above.
 
 ### 2. Configure PostgreSQL and Gemini
 
@@ -71,7 +67,7 @@ Wait for service `db` to become healthy. PostgreSQL listens locally on port `554
 
 ### 3. Download BGE-M3
 
-The app uses the local model even with precomputed vectors because each new question needs an embedding. This download uses the revision recorded in the index and needs about 2.2 GB for the weights.
+BGE-M3 embeds both document chunks and questions. The download requires about 2.2 GB for the weights.
 ```powershell
 @'
 import json
@@ -96,22 +92,17 @@ model_info = {"repo_id": repo_id, "revision": revision, "weights_file": "pytorch
 '@ | .\.venv\Scripts\python.exe -B -
 ```
 
-### 4. Import the sample index
+### 4. Build index
 
-The repository includes precomputed vectors for the English version of Decree 145/2020/NĐ-CP. The importer checks file hashes and chunk order, creates the pgvector extension and tables, and loads both indexes into PostgreSQL.
-
-```powershell
-.\.venv\Scripts\python.exe -B -m scripts.rag.embedding --import-existing
-```
-
-Expect 115 article vectors and 381 clause vectors. If the checksum fails, rebuild from the local chunks with the following command.
+The repository includes JSON chunks for all five English documents. This command uses BGE-M3 to embed articles and clauses and stores the vectors in PostgreSQL. You can skip parsing, extraction and chunking.
 
 ```powershell
-.\.venv\Scripts\python.exe -B -m scripts.rag.embedding --batch-size 4
+.\.venv\Scripts\python.exe -B -m scripts.rag.embedding
 ```
+
+The default batch size is 5 chunks. If GPU memory is limited, append `--batch-size 1` to the command.
 
 ### 5. Start the server and ask a question
-
 
 ```powershell
 .\.venv\Scripts\python.exe -B -m uvicorn scripts.backend.main:app --reload
@@ -119,33 +110,9 @@ Expect 115 article vectors and 381 clause vectors. If the checksum fails, rebuil
 
 Open [the document list](http://127.0.0.1:8000/api/documents) and look for `145-2020-ND-CP-en`. At [the home page](http://127.0.0.1:8000/), select that version, enter the example question above and submit. Expand a source to read its text and follow the original link.
 
-If the list is empty, check the database URL and the clause-level import. If generation fails, check the message on screen, the server’s network access and the Gemini settings. Restart Uvicorn after editing `.env`.
+If the list is empty, check the database URL and the clause-level index. If generation fails, check the message on screen, the server’s network access and the Gemini settings. Restart Uvicorn after editing `.env`.
 
-## Index more documents
-
-Each variant ID combines a document ID and a language code. The catalogue shows the latest nonempty clause index for each variant with matching metadata. The sample import adds one selectable variant. To add the English Labour Code 2019, run these commands in a second PowerShell window at the project root.
-
-```powershell
-.\.venv\Scripts\python.exe -m pip install PyMuPDF==1.26.7 beautifulsoup4==4.13.5 tiktoken==0.8.0
-$variant = "45-2019-QH14-en"
-.\.venv\Scripts\python.exe -B -m scripts.parse --variant $variant
-.\.venv\Scripts\python.exe -B -m scripts.rag.extraction --variant $variant
-.\.venv\Scripts\python.exe -B -m scripts.rag.chunking --variant $variant
-.\.venv\Scripts\python.exe -B -m scripts.rag.embedding --variant $variant
-```
-
-Refresh the page to see the new selection. To rebuild the pilot from raw data, use the same commands with `$variant = "145-2020-ND-CP-en"`. Use `--batch-size 1` on the embedding command if GPU memory is limited.
-
-| Stage | Output |
-| --- | --- |
-| [`scripts.parse`](scripts/parse/) | `data/processed/parsed/` · text units with source locations |
-| [`extraction`](scripts/rag/extraction.py) | `data/processed/structured/` · chapters, articles, clauses and points |
-| [`chunking`](scripts/rag/chunking.py) | `data/processed/chunks/` · articles and clauses with their legal context and token counts |
-| [`embedding`](scripts/rag/embedding.py) | PostgreSQL · 1,024-dimensional BGE-M3 vectors and metadata |
-
-Parsing the Vietnamese DOC requires Windows, Microsoft Word and `pywin32`. Running `scripts.parse` without a variant processes all sources, including scanned PDFs that require `models/tessdata/vie.traineddata`.
-
-### Review scanned PDFs
+## Review scanned PDFs
 
 Run the local FastAPI app with one worker and open [OCR review](http://127.0.0.1:8000/ocr-review). Choose how to open a document.
 
